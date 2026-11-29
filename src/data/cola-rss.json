@@ -1,5 +1,15 @@
 [
   {
+    "id": "global-voices-1cmlkm7",
+    "titulo": "Historias familiares mantienen vivo el pasado democrático y la memoria de la represión soviética de Georgia",
+    "resumen": "En la región de Guria, una organización ayuda a recuperar una historia que los soviéticos intentaron borrar.",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/11/29/historias-familiares-mantienen-vivo-el-pasado-democratico-y-la-memoria-de-la-represion-sovietica-de-georgia/",
+    "fecha": "2026-11-29T06:00:47.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-b9q5fr",
     "titulo": "Tener 19 años en los Estados Unidos: tres trabajos y un futuro incierto",
     "resumen": "Parte de «Una violencia demasiado grande para ser vista(https://www.deepl.com/?tag=a-violence-too-large-to-see)», una reflexión sobre la realidad económica a la que se enfrenta una nueva generación y sus consecuencias para las aspiraciones…",
@@ -1187,16 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/11/kiev-entre-explosiones-y-apagones-otra-noche-de-guerra/",
     "fecha": "2026-11-19T13:28:18.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-a21rpl",
-    "titulo": "Un molino agroecológico en plena Pampa Húmeda y el cooperativismo que produce alimentos sanos",
-    "resumen": "Existe un molino que genera entusiasmo en el partido bonaerense de Lincoln. No es un molino cualquiera: es de producción agroecológica y uno de los últimos logros de un grupo de productores y vecinos que, inspirados en otras experiencias…",
-    "seccion": "politica",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/un-molino-agroecologico-en-plena-pampa-humeda-y-el-cooperativismo-que-produce-alimentos-sanos/",
-    "fecha": "2026-11-19T10:52:01.000Z",
     "estado": "pendiente"
   }
 ]
