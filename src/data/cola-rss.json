@@ -1,5 +1,55 @@
 [
   {
+    "id": "the-conversation-espana-10ipi2v",
+    "titulo": "Las elecciones en clase de Historia: contextos y procesos, claves de la ciudadanía crítica",
+    "resumen": "La formación ciudadana(https://dialnet.unirioja.es/servlet/libro?codigo=866077)“ (también llamada \"educación cívica” o “educación para la ciudadanía”) es imprescindible para una sociedad respetuosa y responsable con sus derechos y…",
+    "seccion": "cultura",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/las-elecciones-en-clase-de-historia-contextos-y-procesos-claves-de-la-ciudadania-critica-297459",
+    "fecha": "2026-11-30T11:28:43.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1kdi54c",
+    "titulo": "La conversación docente: aprender con las elecciones",
+    "resumen": "Terminaron las votaciones, pero el proceso electoral continúa. Se ultiman los recuentos, se analizan los resultados, se negocian pactos. Las elecciones se siguen colando en las aulas. En La Selección del 16 de…",
+    "seccion": "politica",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/la-conversacion-docente-aprender-con-las-elecciones-297856",
+    "fecha": "2026-11-30T10:45:05.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1i9wijz",
+    "titulo": "¿Pueden los huertos escolares regenerativos reforzar la seguridad alimentaria en Camerún?",
+    "resumen": "Los huertos escolares están ayudando a aliviar la inseguridad alimentaria, y además brindan oportunidades de aprendizaje y empoderan a los miembros de la comunidad",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/11/30/pueden-los-huertos-escolares-regenerativos-reforzar-la-seguridad-alimentaria-en-camerun/",
+    "fecha": "2026-11-30T07:00:19.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1x8wyxr",
+    "titulo": "Carta de prisionero político azerbaiyano revela mortales consecuencias del silencio",
+    "resumen": "La actitud de la administración de Trump de hacer la vista gorda ante las graves violaciones de los derechos humanos en Azerbaiyán es mortal para presos políticos",
+    "seccion": "derechos",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/11/30/carta-de-prisionero-politico-azerbaiyano-revela-mortales-consecuencias-del-silencio/",
+    "fecha": "2026-11-30T06:00:10.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-d57ed9",
+    "titulo": "Los últimos osos andinos del extremo sur: en busca de la memoria genética de una especie",
+    "resumen": "En un radio de apenas 65 kilómetros de selva de montaña, entre las provincias argentinas de Salta y Jujuy, con apenas entre dos y cuatro individuos confirmados por la genética(https://doi.org/10.2192/URSUS-D-14-00020.1), vive la población…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/los-ultimos-osos-andinos-del-extremo-sur-en-busca-de-la-memoria-genetica-de-una-especie-295317",
+    "fecha": "2026-11-30T05:24:42.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1u6m4vf",
     "titulo": "Culminó la Sexta asamblea del Foro Humanista Mundial: “Ya están soplando los vientos de los nuevos tiempos.”",
     "resumen": "Con un poderoso llamado a abrir el futuro mediante la acción concreta en la base social se cerró este domingo 29 la Sexta Asamblea del Foro Humanista Mundial.",
@@ -1147,56 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/11/20/bangladesh-considera-endurecer-legislacion-en-ciberseguridad-debido-a-la-violencia-generada-con-ia-contra-las-mujeres/",
     "fecha": "2026-11-20T06:00:25.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1kak69k",
-    "titulo": "Perú: Gobierno detiene a artistas populares bajo la figura de “terrorismo”",
-    "resumen": "La Dirección contra el terrorismo (Dircote) inició una serie de detenciones este jueves 19 de noviembre, en Cusco y Lima, bajo el marco de investigaciones por presunta afiliación a una organización terrorista. Los dos artistas de hip hop…",
-    "seccion": "cultura",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/peru-gobierno-detiene-a-artistas-populares-bajo-la-figura-de-terrorismo/",
-    "fecha": "2026-11-20T04:44:44.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1pfe0vh",
-    "titulo": "Estados Unidos nunca ha sido aliado de Chile (IX)",
-    "resumen": "Como señaló Gonzalo Vial, “el caso Alsop enfrió las relaciones Chile-Estados Unidos. Se advirtió en la Cuarta Conferencia Interamericana –Buenos Aires, 1910- . Los norteamericanos (sic), por mano brasileña, pretendían obtener una especie…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/estados-unidos-nunca-ha-sido-aliado-de-chile-ix/",
-    "fecha": "2026-11-20T03:02:13.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-jt4rup",
-    "titulo": "Invitación a formar parte de los Talleres FRI",
-    "resumen": "Como resultado de las Jornadas FRI-ICAP realizadas en la ciudad de Santa Clara-Cuba en octubre de 2026, FORUM RED INTERCULTURAL, convoca a su red de colaboradores a participar en el primer Taller FRI.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/invitacion-a-formar-parte-de-los-talleres-fri/",
-    "fecha": "2026-11-19T22:23:43.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1i794d6",
-    "titulo": "Mario Aguilar reelecto como Presidente del Colegio de Profesoras y Profesores de Chile",
-    "resumen": "El Comité Electoral Nacional (CEN) del Colegio de Profesoras y Profesores de Chile, mediante la Circular N° 20/2026, de fecha 18 de noviembre, dio a conocer la nómina de candidatas y candidatos presuntamente electos para integrar el…",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/mario-aguilar-reelecto-como-presidente-del-colegio-de-profesoras-y-profesores-de-chile/",
-    "fecha": "2026-11-19T20:50:11.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-12elueb",
-    "titulo": "Milei y la dolarización en una sociedad precarizada",
-    "resumen": "La aprobación del libertario presidente argentino Javier Milei se ubicó esta semana en 36,2%, mientras que el 60,6% desaprueba su desempeño y el 3,2% no sabe o prefiere no contestar, según la última encuesta de Latam Pulse Argentina. La…",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/milei-y-la-dolarizacion-en-una-sociedad-precarizada/",
-    "fecha": "2026-11-19T20:48:59.000Z",
     "estado": "pendiente"
   }
 ]
