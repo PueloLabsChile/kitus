@@ -1,5 +1,25 @@
 [
   {
+    "id": "pressenza-1u6m4vf",
+    "titulo": "Culminó la Sexta asamblea del Foro Humanista Mundial: “Ya están soplando los vientos de los nuevos tiempos.”",
+    "resumen": "Con un poderoso llamado a abrir el futuro mediante la acción concreta en la base social se cerró este domingo 29 la Sexta Asamblea del Foro Humanista Mundial.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/11/culmino-la-sexta-asamblea-del-foro-humanista-mundial-ya-estan-soplando-los-vientos-de-los-nuevos-tiempos/",
+    "fecha": "2026-11-29T23:17:26.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1cbahc5",
+    "titulo": "No hay bandos en lo humano, solo se hace camino al andar",
+    "resumen": "«Ya hay un español que quiere",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/11/no-hay-bandos-en-lo-humano-solo-se-hace-camino-al-andar/",
+    "fecha": "2026-11-29T23:10:18.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-st0ku",
     "titulo": "Explicación del proyecto FRI, Cátedra Varona e Identidad Cultural.",
     "resumen": "Los siguientes videos recogen las palabras de Yeniselis González Mederos, que expuso los objetivos del proyecto Fórum Red Intercultural, del cual detenta su coordinación en Cuba.",
@@ -1177,26 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/11/milei-y-la-dolarizacion-en-una-sociedad-precarizada/",
     "fecha": "2026-11-19T20:48:59.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-skc4el",
-    "titulo": "Marcia Scantlebury: «El problema del gobierno que tenemos ahora es que desconoce el valor de lo intangible»",
-    "resumen": "Tras ser reconocida en la categoría Trayectoria del Premio Libertad de Expresión José Carrasco…",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/marcia-scantlebury-el-problema-del-gobierno-que-tenemos-ahora-es-que-desconoce-el-valor-de-lo-intangible/",
-    "fecha": "2026-11-19T19:58:06.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-rwjvbv",
-    "titulo": "Los robots sociales están abandonando los laboratorios y entrando en nuestro imaginario",
-    "resumen": "Un robot humanoide supera la velocidad de Usain Bolt(https://www.rtve.es/noticias/20260822/robot-chino-bate-record-mundial-usain-bolt-100-metros-prueba-previa-a-juegos-mundiales-robots/17199091.shtml) en una prueba para los Juegos…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/los-robots-sociales-estan-abandonando-los-laboratorios-y-entrando-en-nuestro-imaginario-294080",
-    "fecha": "2026-11-19T17:40:46.000Z",
     "estado": "pendiente"
   }
 ]
