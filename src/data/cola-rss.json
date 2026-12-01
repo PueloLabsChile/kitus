@@ -1,5 +1,85 @@
 [
   {
+    "id": "pressenza-v4whmx",
+    "titulo": "El genocidio debe parar ya. por una palestina libre",
+    "resumen": "EL GENOCIDIO DEBE PARAR YA. POR UNA PALESTINA LIBRE.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/el-genocidio-debe-parar-ya-por-una-palestina-libre/",
+    "fecha": "2026-12-01T02:22:27.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-str7z",
+    "titulo": "Encuéntame en las Ondas: cultura, memoria, noviolencia y encuentro entre pueblos",
+    "resumen": "El programa Encuéntame en las Ondas, de Radio Guiniguada, vuelve a abrir sus micrófonos a la cultura, la literatura, la música, el cine, la reflexión social y las experiencias humanas que conectan Canarias con otros lugares del mundo. En…",
+    "seccion": "cultura",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/encuentame-en-las-ondas-cultura-memoria-noviolencia-y-encuentro-entre-pueblos/",
+    "fecha": "2026-12-01T01:05:19.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-lr5o6o",
+    "titulo": "El humanismo en las diferentes culturas: momentos y actitudes humanistas desde las culturas ancestrales",
+    "resumen": "Mesa temática «El humanismo en las diferentes culturas», Centro de Estudios Humanistas de las Américas (CEHA)",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/el-humanismo-en-las-diferentes-culturas-momentos-y-actitudes-humanistas-desde-las-culturas-ancestrales/",
+    "fecha": "2026-12-01T00:51:29.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-wtf1pm",
+    "titulo": "Frente a la impunidad, la justicia y los derechos humanos no caben cálculos políticos",
+    "resumen": "El Partido Humanista de Chile expresa su profunda preocupación y condena ética y política tras el rechazo en la Cámara de Diputadas y Diputados de la acusación constitucional contra el ministro de Justicia y Derechos Humanos, Fernando…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/11/frente-a-la-impunidad-la-justicia-y-los-derechos-humanos-no-caben-calculos-politicos/",
+    "fecha": "2026-11-30T23:49:52.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1a16e8m",
+    "titulo": "Camino a la transición en Venezuela: Un relato sobre el papel crucial del poder judicial",
+    "resumen": "Los venezolanos se unen en torno al llamado a un poder judicial independiente en la transición hacia la democracia",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/11/30/camino-a-la-transicion-en-venezuela-un-relato-sobre-el-papel-crucial-del-poder-judicial/",
+    "fecha": "2026-11-30T22:00:50.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-gc2o7s",
+    "titulo": "¿Puede la mirada ayudarnos a detectar antes el autismo?",
+    "resumen": "El autismo puede dar señales muy pronto, aunque reconocerlas no siempre resulta sencillo. Se estima que aproximadamente uno de cada 130 niños(https://pubmed.ncbi.nlm.nih.gov/39933560/) está dentro del espectro autista a nivel mundial.",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/puede-la-mirada-ayudarnos-a-detectar-antes-el-autismo-295363",
+    "fecha": "2026-11-30T16:59:30.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-vj7jam",
+    "titulo": "Los márgenes récord de las refinerías no traerán más refinerías: el gasóleo seguirá caro en 2027",
+    "resumen": "El petróleo se ha abaratado en los últimos meses, pero el gasóleo no. ¿La razón?: sobra crudo, pero faltan refinerías para convertirlo en combustible. La pregunta ahora es otra: ¿cuánto va a durar esta situación?",
+    "seccion": "economia",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/los-margenes-record-de-las-refinerias-no-traeran-mas-refinerias-el-gasoleo-seguira-caro-en-2027-296992",
+    "fecha": "2026-11-30T16:49:30.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-16db8yi",
+    "titulo": "El reto de refrigerar los centros de datos que alimentan a la inteligencia artificial",
+    "resumen": "Cada vez que compartimos una fotografía en redes sociales, realizamos una búsqueda en Google o interactuamos con ChatGPT, ponemos en funcionamiento centros de datos remotos que requieren grandes cantidades de…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/el-reto-de-refrigerar-los-centros-de-datos-que-alimentan-a-la-inteligencia-artificial-296422",
+    "fecha": "2026-11-30T16:45:43.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "the-conversation-espana-10ipi2v",
     "titulo": "Las elecciones en clase de Historia: contextos y procesos, claves de la ciudadanía crítica",
     "resumen": "La formación ciudadana(https://dialnet.unirioja.es/servlet/libro?codigo=866077)“ (también llamada \"educación cívica” o “educación para la ciudadanía”) es imprescindible para una sociedad respetuosa y responsable con sus derechos y…",
@@ -1117,86 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/11/elvis-sigue-vivo/",
     "fecha": "2026-11-21T00:58:43.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1rv90s0",
-    "titulo": "Pescadores y artistas de Sorsogon montan una exposición por la protección costera",
-    "resumen": "GUBAT, Sorsogon (Filipinas) — Pescadores, artistas locales y activistas ambientales están poniendo el foco en las amenazas ambientales y climáticas que afronta la bahía de Gubat, en la región de Bicol, al sureste de la isla de Luzón. Entre…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/pescadores-y-artistas-de-sorsogon-montan-una-exposicion-por-la-proteccion-costera/",
-    "fecha": "2026-11-20T19:13:48.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1ovtxis",
-    "titulo": "De ‘perder el tiempo’ con ‘GTA V’ a pedir el día libre por ‘GTA VI’",
-    "resumen": "Estas líneas se escriben el 20 de noviembre de 2026 y ayer, día del lanzamiento del esperadísimo GTA VI, hubo gente que se pidió el día libre. Lo curioso es que puede que alguno se lo haya pedido hace más de un año. El 6 de noviembre de…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/de-perder-el-tiempo-con-gta-v-a-pedir-el-dia-libre-por-gta-vi-297085",
-    "fecha": "2026-11-20T17:20:04.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-rkok92",
-    "titulo": "Mapuches defienden el territorio, mientras la política de Estado es negar los derechos indígenas",
-    "resumen": "La ocupación tradicional indígena en tierras fiscales es una fuente permanente de conflictos en la provincia de Río Negro, a pesar de que tiene cuarenta años una ley específica que contempla la protección de la población rural originaria…",
-    "seccion": "derechos",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/mapuches-defienden-el-territorio-mientras-la-politica-de-estado-es-negar-los-derechos-indigenas/",
-    "fecha": "2026-11-20T14:53:29.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1ihfn65",
-    "titulo": "Ámbar Pérez-García gana la primera edición del concurso ‘Mi investigación en cinco minutos’ de ÍNSULA",
-    "resumen": "Cinco minutos para contar años de investigación. Ese era el reto del concurso regional Mi investigación en cinco minutos, que ha estrenado edición en el festival de divulgación científica ÍNSULA, en el Gabinete Literario de Las Palmas de…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/ambar-perez-garcia-gana-la-primera-edicion-del-concurso-mi-investigacion-en-cinco-minutos-de-insula-296978",
-    "fecha": "2026-11-20T13:45:22.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-fmoaf7",
-    "titulo": "¿Es el objetivo de electrificación del 35% para 2035 de la COP31 la solución para reducir emisiones?",
-    "resumen": "La Presidencia de la última Conferencia de las Naciones Unidas sobre el Cambio Climático (la COP31), celebrada en Antalya (Turquía) del 9 al 20 de noviembre de 2026, lanzó al comienzo del evento el Compromiso Global de Electrificación ’35…",
-    "seccion": "derechos",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/es-el-objetivo-de-electrificacion-del-35-para-2035-de-la-cop31-la-solucion-para-reducir-emisiones-296896",
-    "fecha": "2026-11-20T11:28:12.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1ph90iu",
-    "titulo": "El debate Sánchez-Feijóo: nada de fundamento durante 45 minutos",
-    "resumen": "Hay que empezar por el ridículo, porque el ridículo es lo que mejor resume la noche. Mientras dos candidatos a presidir un país discutían, una parte de la prensa —la que se reclama seria— dedicó párrafos enteros a descifrar si el fucsia de…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/el-debate-sanchez-feijoo-nada-de-fundamento-durante-45-minutos/",
-    "fecha": "2026-11-20T08:09:01.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-cm3sh9",
-    "titulo": "Cuando los chatbots se convierten en «motores de respuestas»: IA, geopolítica y verdad",
-    "resumen": "La información equivocada pero creíble es la más peligrosa",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/20/cuando-los-chatbots-se-convierten-en-motores-de-respuestas-ia-geopolitica-y-verdad/",
-    "fecha": "2026-11-20T06:00:54.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1cmrdgs",
-    "titulo": "Bangladesh considera endurecer legislación en ciberseguridad debido a la violencia generada con IA contra las mujeres",
-    "resumen": "La vigilancia estatal y el control de la libertad de expresión en línea tienen una larga historia en el país",
-    "seccion": "derechos",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/20/bangladesh-considera-endurecer-legislacion-en-ciberseguridad-debido-a-la-violencia-generada-con-ia-contra-las-mujeres/",
-    "fecha": "2026-11-20T06:00:25.000Z",
     "estado": "pendiente"
   }
 ]
