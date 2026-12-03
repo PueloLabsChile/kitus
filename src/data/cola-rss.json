@@ -1,5 +1,105 @@
 [
   {
+    "id": "the-conversation-espana-1e3s4ec",
+    "titulo": "‘Palencia, Tierra de Ciencia’: un encuentro con escarabajos, vino y vida extraterrestre para impulsar la ciencia local",
+    "resumen": "En el encuentro Palencia, Tierra de Ciencia circuló entre el público un frasco con aromas de café y otro con excrementos de escarabajo. También hubo ramas de jara y hablamos de técnicas de neuromarketing para leer nuestras emociones…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/palencia-tierra-de-ciencia-un-encuentro-con-escarabajos-vino-y-vida-extraterrestre-para-impulsar-la-ciencia-local-298274",
+    "fecha": "2026-12-03T16:56:00.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-xdylsl",
+    "titulo": "Leche entera o desnatada: ¿hemos estado quitando la grasa equivocada?",
+    "resumen": "Durante décadas, millones de consumidores han acudido al supermercado convencidos de que elegir un cartón de leche desnatada era una pequeña victoria para su salud(https://www.mdpi.com/2304-8158/15/21/3926). Menos grasa, menos calorías y…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/leche-entera-o-desnatada-hemos-estado-quitando-la-grasa-equivocada-298213",
+    "fecha": "2026-12-03T16:47:36.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-8kp53l",
+    "titulo": "Lola Pons, filóloga: “En público, las mujeres callamos más que los hombres”",
+    "resumen": "Lola Pons, catedrática de la Universidad de Sevilla e historiadora de la Lengua, charló con los donantes de The Conversation sobre su último libro, ‘El dedo en los…",
+    "seccion": "derechos",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/lola-pons-filologa-en-publico-las-mujeres-callamos-mas-que-los-hombres-297947",
+    "fecha": "2026-12-03T16:42:52.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-q0v6d",
+    "titulo": "Un gobierno que gasta 1,5 billones de dólares para la guerra en cambio no encuentra recursos para proteger a sus hijos",
+    "resumen": "Mientras Estados Unidos destina decenas de miles de millones de dólares a operaciones militares en el extranjero, las familias afectadas por los tiroteos escolares siguen luchando por obtener respuestas, rendición de cuentas y apoyo en…",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/un-gobierno-que-gasta-15-billones-de-dolares-para-la-guerra-en-cambio-no-encuentra-recursos-para-proteger-a-sus-hijos/",
+    "fecha": "2026-12-03T14:36:07.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1nucivk",
+    "titulo": "‘Walid Daqqa’: de la novela juvenil al valor de los nacimientos",
+    "resumen": "El pasado domingo 22 de noviembre, en el ‘Circolo Arci «Forme Canoniche»‘ (via Maestra, 53, en Pino d’Asti), —la antigua casa rectoral del pueblo, reconvertida en centro cultural y conocida como «la Canonica»—; se celebró un encuentro de…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/walid-daqqa-de-la-novela-juvenil-al-valor-de-los-nacimientos/",
+    "fecha": "2026-12-03T13:46:40.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-k60e47",
+    "titulo": "La diplomacia bielorrusa sitúa a Minsk en el centro de un gran acuerdo en Europa",
+    "resumen": "La diplomacia bielorrusa, mediante sus contactos públicos con Polonia y el que, según se ha informado, mantiene con Lituania, busca que ambos países veten la prórroga de las sanciones de la UE o que, al menos, se abran algunas excepciones…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-diplomacia-bielorrusa-situa-a-minsk-en-el-centro-de-un-gran-acuerdo-en-europa/",
+    "fecha": "2026-12-03T12:39:09.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "agencia-tierra-viva-13dxuv9",
+    "titulo": "El agronegocio y la costumbre de envenenar: murió un joven por intoxicación en provincia de Buenos Aires",
+    "resumen": "Elías Fleitas falleció luego de una grave intoxicación. Tenía 18 años, vivía en la localidad bonaerense de Ayacucho, se encontraba en estado de vulnerabilidad social y vivía en parte de la venta de elementos de plásticos, entre ellos de…",
+    "seccion": "internacional",
+    "medio": "Agencia Tierra Viva",
+    "enlace": "https://agenciatierraviva.com.ar/el-agronegocio-y-la-costumbre-de-envenenar-murio-un-joven-por-intoxicacion-en-provincia-de-buenos-aires/",
+    "fecha": "2026-12-03T10:08:33.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-c2bp0g",
+    "titulo": "Un chatbot de IA puede explicarte tus derechos, pero ¿puede hacer justicia?",
+    "resumen": "Poder acceder a la información no equivale a obtener justicia",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/03/un-chatbot-de-ia-puede-explicarte-tus-derechos-pero-puede-hacer-justicia/",
+    "fecha": "2026-12-03T07:00:32.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1proves",
+    "titulo": "Gigantes tecnológicos, IA y la expansión silenciosa de la vigilancia digital en Nigeria",
+    "resumen": "¿Cuánto controlamos nuestra información personal en un mundo cada vez más moldeado por la IA?",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/03/gigantes-tecnologicos-ia-y-la-expansion-silenciosa-de-la-vigilancia-digital-en-nigeria/",
+    "fecha": "2026-12-03T06:00:39.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-izhcwo",
+    "titulo": "La escuela como territorio de protección y resistencia.",
+    "resumen": "Por Rodrigo Muñoz C., antropólogo.",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-escuela-como-territorio-de-proteccion-y-resistencia/",
+    "fecha": "2026-12-03T03:56:40.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-11bi7jh",
     "titulo": "La Red de Ecología social, economía y cambio climático presente en la VI Asamblea del Foro Humanista Mundial – FHM",
     "resumen": "Los días 28 y 29 de noviembre la Red que impulsa la Mesa de Ecología de Ecología social y cambio climático del FHM participó de la Asamblea del VI FHM convocada bajo el lema: “Abrir el Futuro, el cambio es posible y depende de la acción…",
@@ -1097,106 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/tras-dos-sustos-bepicolombo-llega-a-mercurio-294005",
     "fecha": "2026-11-23T12:31:49.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-199jdlw",
-    "titulo": "Formosa: punto de mira de Naciones Unidas",
-    "resumen": "El proyecto gran simio lleva a naciones unidas la situación de los pueblos indígenas en Formosa (Argentina), denunciando la vulneración de los derechos humanos fundamentales que afectan a comunidades indígenas y del trato indigno y…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/formosa-punto-de-mira-de-naciones-unidas/",
-    "fecha": "2026-11-23T10:48:32.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1gc14us",
-    "titulo": "Actuación de Elías Yuniesky en las Jornadas FRI-ICAP",
-    "resumen": "Elías Yuniesky Cabriales Sáez-Wilkie (también conocido artísticamente como Elías Wilkie) es un trovador, cantautor, escritor y profesor de Filosofía originario de Santa Clara, Cuba.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/actuacion-de-elias-yuniesky-en-las-jornadas-fri-icap/",
-    "fecha": "2026-11-23T07:05:13.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-hsmgqe",
-    "titulo": "Fuerzas complementarias: Por qué el activismo necesita del arte para impulsar la acción",
-    "resumen": "«Una acción llamativa, un poco de humor o una escena inesperada pueden llamar la atención»",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/23/fuerzas-complementarias-por-que-el-activismo-necesita-del-arte-para-impulsar-la-accion/",
-    "fecha": "2026-11-23T07:00:09.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1en6hpp",
-    "titulo": "COP31: ¿siguen teniendo sentido las conferencias climáticas si no nos ponemos de acuerdo?",
-    "resumen": "La reciente Conferencia de las Naciones Unidas sobre el Cambio Climático (la COP31), que ha tenido lugar en Antalya (Turquía), ha terminado sin la aprobación de ningún documento final. Es la primera vez que ocurre desde la cumbre de…",
-    "seccion": "derechos",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/cop31-siguen-teniendo-sentido-las-conferencias-climaticas-si-no-nos-ponemos-de-acuerdo-296851",
-    "fecha": "2026-11-23T06:50:23.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-r64x74",
-    "titulo": "En Moldavia, adolescentes aprenden sobre democracia y elecciones con un aplicativo",
-    "resumen": "El aplicativo ofrece lecciones cortas e interactivas, con cuestionarios, tarjetas de estudio y otros formatos accesibles en tres idiomas.",
-    "seccion": "politica",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/23/en-moldavia-adolescentes-aprenden-sobre-democracia-y-elecciones-con-un-aplicativo/",
-    "fecha": "2026-11-23T06:00:08.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-7x3k0x",
-    "titulo": "Presentaron oficialmente el filme “Silo, un silencio ensordecedor”",
-    "resumen": "Referentes culturales, artistas y vecinos, un emblemático teatro de la Ciudad de Mendoza fue el escenario elegido esta semana para dar el puntapié inicial a “Silo, un silencio ensordecedor”",
-    "seccion": "cultura",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/presentaron-oficialmente-el-filme-silo-un-silencio-ensordecedor/",
-    "fecha": "2026-11-22T23:55:02.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-9w7t7p",
-    "titulo": "Académicos abogan por profundizar cooperación entre China y América Latina y el Caribe para el desarrollo compartido",
-    "resumen": "Académicos de China y América Latina y el Caribe coincidieron este sábado en la importancia de profundizar la cooperación, intercambiar experiencias y generar conocimiento conjunto para impulsar el desarrollo y explorar caminos de…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/academicos-abogan-por-profundizar-cooperacion-entre-china-y-america-latina-y-el-caribe-para-el-desarrollo-compartido/",
-    "fecha": "2026-11-22T23:25:56.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1nbr07o",
-    "titulo": "28-29 Noviembre, Sexta Asamblea Abierta del Foro Humanista Mundial: Una cita con el futuro.",
-    "resumen": "Activistas de más de 50 países de todos los continentes se darán cita este 28 y 29 de Noviembre en la Sexta Asamblea Abierta del Foro Humanista Mundial.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/28-29-noviembre-sexta-asamblea-del-foro-humanista-mundial-una-cita-con-el-futuro/",
-    "fecha": "2026-11-22T20:11:09.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-uerf68",
-    "titulo": "El suicidio ruidoso de las células: cuando morir no es el final",
-    "resumen": "Podría parecer paradójico que la supervivencia de un organismo dependa de la muerte de sus propias células. Sin embargo, es así y, además, se trata de una dependencia esencial. Para mantener un balance de reposición celular en los tejidos…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/el-suicidio-ruidoso-de-las-celulas-cuando-morir-no-es-el-final-283416",
-    "fecha": "2026-11-22T19:38:31.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-r13kvs",
-    "titulo": "¿Suicidio o asesinato? Resuelva este caso y aprenderá cómo trabaja la criminalística",
-    "resumen": "En las series policiacas, al forense le basta una mirada al cadáver para saber qué ocurrió. En la vida real, esa primera mirada es justo la más peligrosa. Una escena puede contar una historia coherente, convincente… y falsa.",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/suicidio-o-asesinato-resuelva-este-caso-y-aprendera-como-trabaja-la-criminalistica-294287",
-    "fecha": "2026-11-22T19:36:34.000Z",
     "estado": "pendiente"
   }
 ]
