@@ -1,5 +1,85 @@
 [
   {
+    "id": "the-conversation-espana-pkq3ba",
+    "titulo": "‘Slopaganda’, palabra del año: anatomía de la nueva manipulación digital",
+    "resumen": "La palabra del año de la Universidad de Oxford es “slopaganda”(https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/), una expresión que se refiere a la propaganda de baja calidad producida con inteligencia artificial…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/slopaganda-palabra-del-ano-anatomia-de-la-nueva-manipulacion-digital-298183",
+    "fecha": "2026-12-04T08:24:00.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-degj9x",
+    "titulo": "Las mujeres chinas solteras están reescribiendo el guion del matrimonio",
+    "resumen": "Las mujeres chinas desafían las presiones sobre el matrimonio y redefinen qué significa ser soltera.",
+    "seccion": "derechos",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/04/las-mujeres-chinas-solteras-estan-reescribiendo-el-guion-del-matrimonio/",
+    "fecha": "2026-12-04T06:00:29.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1pacpkf",
+    "titulo": "Feria Co-existir en Paz:  vamos por la XI edición",
+    "resumen": "Por: Carmen Alcívar / Fotos: (Iván Ajoví)",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/feria-co-existir-en-paz-vamos-por-la-xi-edicion/",
+    "fecha": "2026-12-04T03:36:15.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1cfgmcm",
+    "titulo": "¿Está Latinoamérica preparada para envejecer?",
+    "resumen": "Los expertos dicen que la tendencia a sociedades predominantemente de más edad podría desencadenar graves crisis en los próximos años",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/03/latinoamerica-esta-preparada-para-envejecer/",
+    "fecha": "2026-12-03T22:00:47.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-moo5ws",
+    "titulo": "El fascismo es una tentación de todos los pueblos, nadie está exento",
+    "resumen": "La historia enseña que el fascismo no es una tendencia propia solo de algunos pueblos. Los italianos no eran genéticamente fascistas, y tampoco los eran los alemanes. Por lo demás, solo sus antepasados, unos nazifascistas o unos…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/el-fascismo-es-una-tentacion-de-todos-los-pueblos-nadie-esta-exento/",
+    "fecha": "2026-12-03T20:17:07.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-z16err",
+    "titulo": "Cooperación entre China y África: El capital circula, la gente espera",
+    "resumen": "Varios países africanos han firmado acuerdos que se limitan a pasaportes diplomáticos y de servicio",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/03/cooperacion-entre-china-y-africa-el-capital-circula-la-gente-espera/",
+    "fecha": "2026-12-03T20:00:34.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1opnbdz",
+    "titulo": "En noviembre, la inflación se contiene pero no borra el efecto de las subidas de los meses anteriores",
+    "resumen": "Una pareja puede tener dos buenos sueldos y dedicar el sábado a comparar ofertas de supermercado. La compra sigue a su alcance, pero los dos notan cuánto se ha encarecido. La promoción del yogur ha ascendido a asunto de interés familiar.",
+    "seccion": "economia",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/en-noviembre-la-inflacion-se-contiene-pero-no-borra-el-efecto-de-las-subidas-de-los-meses-anteriores-297512",
+    "fecha": "2026-12-03T18:43:18.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1w0m7xt",
+    "titulo": "Lo que cuentan las reseñas online: qué hace excepcional la experiencia de comer en un restaurante con estrella Michelin",
+    "resumen": "Comer en un restaurante es mucho más que disfrutar del sabor de sus platos. En la experiencia gastronómica intervienen todos los sentidos: el gusto, la vista, el olfato, el oído e incluso el tacto. Además, cada persona vive la experiencia…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/lo-que-cuentan-las-resenas-online-que-hace-excepcional-la-experiencia-de-comer-en-un-restaurante-con-estrella-michelin-298165",
+    "fecha": "2026-12-03T18:43:13.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "the-conversation-espana-1e3s4ec",
     "titulo": "‘Palencia, Tierra de Ciencia’: un encuentro con escarabajos, vino y vida extraterrestre para impulsar la ciencia local",
     "resumen": "En el encuentro Palencia, Tierra de Ciencia circuló entre el público un frasco con aromas de café y otro con excrementos de escarabajo. También hubo ramas de jara y hablamos de técnicas de neuromarketing para leer nuestras emociones…",
@@ -27,6 +107,16 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/lola-pons-filologa-en-publico-las-mujeres-callamos-mas-que-los-hombres-297947",
     "fecha": "2026-12-03T16:42:52.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "dialogue-earth-1uw4nhx",
+    "titulo": "Destino desconocido: la demorada construcción de una carretera en la Amazonía boliviana",
+    "resumen": "Cuando llueve en el norte amazónico boliviano —especialmente entre noviembre y abril— la única vía que permite la conexión terrestre entre los departamentos de Pando y Beni se convierte en una pista de lodo. Los vehículos, tanto grandes…",
+    "seccion": "internacional",
+    "medio": "Dialogue Earth",
+    "enlace": "https://dialogue.earth/es/bosques/destino-desconocido-demorada-construccion-carretera-amazonia-boliviana/",
+    "fecha": "2026-12-03T15:32:26.000Z",
     "estado": "pendiente"
   },
   {
@@ -1107,96 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/11/peru-mujeres-de-la-etnia-awajun-denuncian-impunidad-es-violencia-justicia-para-condorcanqui/",
     "fecha": "2026-11-24T03:22:57.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1xor1pt",
-    "titulo": "Dra. Delia Espinoza: “El terruqueo es recurrente por un sector de malos políticos sin argumentos”",
-    "resumen": "La figura del “terruqueo” (derivado del adjetivo “terruco”, terrorista) se va extendiendo paulatinamente en el día a día de los peruanos, no solo por las detenciones a ciudadanos de a pie, sino por el término de “terrorismo urbano” que ha…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/dra-delia-espinoza-el-terruqueo-es-recurrente-por-un-sector-de-malos-politicos-sin-argumentos/",
-    "fecha": "2026-11-23T23:38:59.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1193vnd",
-    "titulo": "Chúpalo, Kast: el grito que se volvió país",
-    "resumen": "La irreverencia como lenguaje de una sociedad que no ha perdido el sentido del humor ni la memoria.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/chupalo-kast-el-grito-que-se-volvio-pais/",
-    "fecha": "2026-11-23T22:34:49.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1iyzvc2",
-    "titulo": "¿La COP31 fracasó? «Ob-La-Di, Ob-La-Da», la vida continúa, pero el planeta no puede seguir esperando",
-    "resumen": "Un día como hoy, hace exactamente 58 años, el 22 de noviembre de 1968, los Beatles lanzaron su legendario Álbum Blanco. Dos de sus canciones nos invitan a reflexionar sobre el futuro de la humanidad, justo cuando la COP31, celebrada en…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/la-cop31-fracaso-ob-la-di-ob-la-da-la-vida-continua-pero-el-planeta-no-puede-seguir-esperando/",
-    "fecha": "2026-11-23T21:10:45.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-az5yzb",
-    "titulo": "Una pequeña victoria contra la distopía nuclear",
-    "resumen": "El 19 de noviembre, los líderes de las 3 mayores potencias nucleares del planeta, a saber, China, Estados Unidos y Rusia, después de una reunión de 80 minutos, acordaron una Declaración conjunta hacia la paz. Contiene 4 artículos, pero en…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/una-pequena-victoria-contra-la-distopia-nuclear/",
-    "fecha": "2026-11-23T20:11:10.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1c1jppl",
-    "titulo": "Trabajar en una empresa sostenible no evita el agotamiento de sus empleados",
-    "resumen": "Algo está cambiando en la relación de las personas con el trabajo. No de forma ruidosa, sino silenciosa y sostenida. Cada vez más empleados han redibujado sus prioridades: el equilibrio, la familia, los viajes, los amigos. El trabajo sigue…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/trabajar-en-una-empresa-sostenible-no-evita-el-agotamiento-de-sus-empleados-286984",
-    "fecha": "2026-11-23T17:23:25.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1xba10i",
-    "titulo": "¿Dudas sobre la inteligencia artificial? Anthropic sale a bolsa en plena tormenta bursátil de las tecnológicas",
-    "resumen": "El jueves 19 de noviembre Anthropic empezó a cotizar en el Nasdaq. Había vendido 980 millones de acciones a 83 dólares, por encima del rango de 70 a 78 dólares(https://diarioti.com/anthropic-debuta-bolsa-mayor-salida-historia/127103)…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/dudas-sobre-la-inteligencia-artificial-anthropic-sale-a-bolsa-en-plena-tormenta-bursatil-de-las-tecnologicas-297212",
-    "fecha": "2026-11-23T17:23:20.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-7zvvzy",
-    "titulo": "El urbanismo con perspectiva de género, ¿hace realmente las ciudades más seguras?",
-    "resumen": "Imagine que sale de trabajar por la noche y tiene dos caminos para volver a casa. En uno debe cruzar un parque frondoso, mal iluminado y casi vacío (10 minutos de trayecto). En el otro va por una calle con farolas, tiendas abiertas y gente…",
-    "seccion": "derechos",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/el-urbanismo-con-perspectiva-de-genero-hace-realmente-las-ciudades-mas-seguras-296617",
-    "fecha": "2026-11-23T17:17:15.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1o2fnp2",
-    "titulo": "Suplemento cultural: la cocina de Adrià (y de algunos hombres más)",
-    "resumen": "Una versión de este texto se publicó por primera vez en nuestro boletín Suplemento cultural, un resumen quincenal de la actualidad cultural y una selección de los mejores artículos de historia, literatura, cine, arte o música. Si quiere…",
-    "seccion": "cultura",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/suplemento-cultural-la-cocina-de-adria-y-de-algunos-hombres-mas-297113",
-    "fecha": "2026-11-23T12:51:45.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-a2k0pr",
-    "titulo": "Tras dos sustos, ¡BepiColombo llega a Mercurio!",
-    "resumen": "Tras ocho años de viaje y casi 10 000 millones de kilómetros, la misión europeo-japonesa BepiColombo entró el 21 de noviembre en órbita de…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/tras-dos-sustos-bepicolombo-llega-a-mercurio-294005",
-    "fecha": "2026-11-23T12:31:49.000Z",
     "estado": "pendiente"
   }
 ]
