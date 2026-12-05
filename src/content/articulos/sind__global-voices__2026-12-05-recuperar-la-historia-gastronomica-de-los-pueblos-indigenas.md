@@ -13,6 +13,8 @@ fuenteUrl: "https://es.globalvoices.org/"
 original: "https://es.globalvoices.org/2026/12/05/recuperar-la-historia-gastronomica-de-los-pueblos-indigenas-de-nepal/"
 licencia: "CC BY-SA 4.0"
 licenciaUrl: "https://creativecommons.org/licenses/by-sa/4.0/deed.es"
+portada: "/uploads/sind-global-voices-81rh84.webp"
+creditoPortada: "Foto: Global Voices"
 ---
 *El relato gastronómico dominante de Nepal pasa por alto la diversidad de las historias regionales y las tradiciones culinarias de las comunidades indígenas.*
 
