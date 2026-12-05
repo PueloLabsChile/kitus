@@ -1,5 +1,35 @@
 [
   {
+    "id": "agencia-tierra-viva-1v08dcv",
+    "titulo": "Para dar vuelta la taba: tierra, territorio y soberanía plurinacional",
+    "resumen": "Más de 170.000 familias campesinas fueron expulsadas de sus hogares en los últimos 40 años. El mismo periodo en el que la tierra se concentró cada vez en menos manos: el 40 por ciento de la tierra cultivable pertenece a 1.200…",
+    "seccion": "derechos",
+    "medio": "Agencia Tierra Viva",
+    "enlace": "https://agenciatierraviva.com.ar/para-dar-vuelta-la-taba-tierra-territorio-y-soberania-plurinacional/",
+    "fecha": "2026-12-04T20:40:58.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1ld5m70",
+    "titulo": "COPEHU Italia en el Foro por una Educación Noviolenta: reconciliar para educar en la noviolencia",
+    "resumen": "El 21 y 22 de noviembre, COPEHU Italia participó en Roma en el III Foro Nacional de las Escuelas por una Educación Noviolenta(https://edumana.it/terzoforumscuoleeducazionenonviolenta/), donde propuso el taller experiencial «La…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/copehu-italia-en-el-foro-por-una-educacion-noviolenta-reconciliar-para-educar-en-la-noviolencia/",
+    "fecha": "2026-12-04T18:55:05.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1bvrdme",
+    "titulo": "Yeniselis González invitada al programa radial «Hablemos», de la Emisora Cubana CMHW",
+    "resumen": "En la tarde del 1 de diciembre de 2026, Yeniselis González, coordinadora de Fórum Red Intercultural, participó en la Revista Cultural «Hablemos», un emblemático espacio de la radio villaclareña dedicado a la promoción del arte y la cultura…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/yeniselis-gonzalez-invitada-al-programa-radial-hablemos-de-la-emisora-cubana-cmhw/",
+    "fecha": "2026-12-04T18:32:41.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "agencia-tierra-viva-1nq61ol",
     "titulo": "Cooperativa Punha: hilar trabajo y memoria para cuidar el territorio",
     "resumen": "La cordillera de los Andes se alza imponente sobre un pueblo en silencio. En las calles de Abra Pampa (norte de Jujuy) solo se escuchan los pasos de quien camina sobre las piedritas de las veredas. Los árboles son pocos; a nadie le falta…",
@@ -1167,36 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/gafas-inteligentes-y-nuevas-formas-de-violencia-obstetrica-entran-en-la-consulta-297440",
     "fecha": "2026-11-24T16:51:50.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-15og5hg",
-    "titulo": "El valor del cuidado",
-    "resumen": "Reproducimos la intervención de la psicóloga Elsa Sierra durante la última edición de la Universidad de Verano del Humanismo Universalista, que tuvo lugar el pasado septiembre en el Parque Toledo.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/el-valor-del-cuidado/",
-    "fecha": "2026-11-24T15:52:19.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-exytwy",
-    "titulo": "La Corte Internacional de Justicia condena a Myanmar por el genocidio de los rohingya",
-    "resumen": "La Corte Internacional de Justicia ha declarado hoy, 19 de noviembre de 2026, a Myanmar culpable de genocidio contra los rohingya, una minoría musulmana de Myanmar, durante las «operaciones de seguridad» de 2016-2017 llevadas a cabo por el…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/la-corte-internacional-de-justicia-condena-a-myanmar-por-el-genocidio-de-los-rohingya/",
-    "fecha": "2026-11-24T15:12:52.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "dialogue-earth-10q2jk0",
-    "titulo": "La COP31 mostró grietas en las negociaciones climáticas, pero no en la cooperación",
-    "resumen": "A mitad de la segunda semana de la COP31, la conferencia climática de la ONU en Antalya, Turquía, con tensas negociaciones en marcha, ministros de Ambiente se…",
-    "seccion": "derechos",
-    "medio": "Dialogue Earth",
-    "enlace": "https://dialogue.earth/es/clima/cop31-mostro-grietas-negociaciones-climaticas-pero-no-cooperacion/",
-    "fecha": "2026-11-24T11:08:54.000Z",
     "estado": "pendiente"
   }
 ]
