@@ -1,5 +1,55 @@
 [
   {
+    "id": "pressenza-qwdj6d",
+    "titulo": "Homagno Generoso en el Hospital Infantil “José Luis Miranda”",
+    "resumen": "Una comitiva de Fórum Red Intercultural acompaña a la filial villaclareña de la Sociedad Cultural “José Martí” en la entrega del reconocimiento Homagno Generoso en el Hospital Infantil “José Luis Miranda” de Villa Clara.",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/homagno-generoso-en-el-hospital-infantil-jose-luis-miranda/",
+    "fecha": "2026-12-05T08:09:29.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-81rh84",
+    "titulo": "Recuperar la historia gastronómica de los pueblos indígenas de Nepal",
+    "resumen": "El relato gastronómico dominante de Nepal pasa por alto la diversidad de las historias regionales y las tradiciones culinarias de las comunidades indígenas.",
+    "seccion": "derechos",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/05/recuperar-la-historia-gastronomica-de-los-pueblos-indigenas-de-nepal/",
+    "fecha": "2026-12-05T06:00:57.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1j6ul1o",
+    "titulo": "Del fin de la Historia a la «fase final» de la IA",
+    "resumen": "Por: Germán Osmar González",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/del-fin-de-la-historia-a-la-fase-final-de-la-ia/",
+    "fecha": "2026-12-05T05:20:34.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-9vwvcu",
+    "titulo": "Estados Unidos nunca ha sido aliado de Chile (VI)",
+    "resumen": "Otro importante conflicto que enfrentó a Estados Unidos con Chile en la segunda década del siglo pasado fue uno muy poco conocido. Se desarrolló en torno al intento del presidente Woodrow Wilson (1913-1921) de generar un tratado…",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/chile-tratado-panamericano-woodrow-wilson/",
+    "fecha": "2026-12-05T05:05:14.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-gbkvw7",
+    "titulo": "Chancay es una realidad. Concón sigue esperando una decisión soberana",
+    "resumen": "Dos ciudades costeras del Pacífico sudamericano representan dos grandes oportunidades de desarrollo e integración con Asia y dos maneras de ejercer la soberanía nacional. Chancay, en Perú, es hoy una realidad en la economía tradicional y…",
+    "seccion": "economia",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/puerto-de-chancay-cable-submarino-chile-china/",
+    "fecha": "2026-12-05T04:51:43.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "agencia-tierra-viva-1v08dcv",
     "titulo": "Para dar vuelta la taba: tierra, territorio y soberanía plurinacional",
     "resumen": "Más de 170.000 familias campesinas fueron expulsadas de sus hogares en los últimos 40 años. El mismo periodo en el que la tierra se concentró cada vez en menos manos: el 40 por ciento de la tierra cultivable pertenece a 1.200…",
@@ -1147,56 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/la-pobreza-energetica-no-se-combate-solo-con-ayudas-economicas-tambien-con-alfabetizacion-sobre-facturas-y-consumo-294532",
     "fecha": "2026-11-24T21:09:27.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-3he4cp",
-    "titulo": "El exilio interior: el castigo de la proscripción o ‘muerte civil’ ha vuelto al XXI",
-    "resumen": "Es un supuesto pero ha sucedido ya demasiadas veces. … Un profesor emérito de civilizaciones orientales —que también es periodista de investigación— regresa a su ciudad después de entrevistar a una autoridad de Irán, de Irak o de Rusia…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/el-exilio-interior-el-castigo-de-la-proscripcion-o-muerte-civil-ha-vuelto-al-xxi/",
-    "fecha": "2026-11-24T19:08:58.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1eidam8",
-    "titulo": "Cómo evitar estereotipos y mensajes erróneos en los carteles contra la violencia de género",
-    "resumen": "Ya está aquí un nuevo 25N (Día Internacional de la Eliminación de la Violencia contra las Mujeres) y las diferentes instituciones del Estado lanzan sus carteles contra esta lacra social. Estas campañas y las imágenes asociadas a ellas…",
-    "seccion": "derechos",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/como-evitar-estereotipos-y-mensajes-erroneos-en-los-carteles-contra-la-violencia-de-genero-297334",
-    "fecha": "2026-11-24T16:59:50.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-11ug39n",
-    "titulo": "Cuando el líder es imprescindible: el regreso de Jensen Huang a Nvidia y los límites de la ética empresarial",
-    "resumen": "El pasado 12 de noviembre, Nvidia anunció la dimisión de su fundador y consejero delegado(https://www.rtve.es/noticias/20261112/nvidia-futuro-jensen-huang/17310046.shtml), Jensen Huang, tras conocerse informaciones sobre comportamientos…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/cuando-el-lider-es-imprescindible-el-regreso-de-jensen-huang-a-nvidia-y-los-limites-de-la-etica-empresarial-295319",
-    "fecha": "2026-11-24T16:59:23.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-1aezret",
-    "titulo": "Vía libre para desalojos exprés y un Congreso a medida del extractivismo",
-    "resumen": "Finalmente, se sancionó la Ley de Inviolabilidad de la Propiedad Privada. El Senado la convirtió en ley, luego de múltiples avatares que tuvieron su epicentro en la extranjerización de la tierra. La derogación de un artículo del polémico…",
-    "seccion": "derechos",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/via-libre-para-desalojos-expres-y-un-congreso-a-medida-del-extractivismo/",
-    "fecha": "2026-11-24T16:54:54.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1bdcabm",
-    "titulo": "Gafas inteligentes y nuevas formas de violencia obstétrica entran en la consulta",
-    "resumen": "Una mujer acude a una consulta ginecológica(https://www.clarin.com/sociedad/decia-nenita-atendio-lentes-inteligentes-ginecologo-desato-escandalo-cordoba-solo-multado0q2wGXim0Ye.html) relacionada con relacionada con la conservación de…",
-    "seccion": "derechos",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/gafas-inteligentes-y-nuevas-formas-de-violencia-obstetrica-entran-en-la-consulta-297440",
-    "fecha": "2026-11-24T16:51:50.000Z",
     "estado": "pendiente"
   }
 ]
