@@ -1,5 +1,45 @@
 [
   {
+    "id": "pressenza-1ez8ovr",
+    "titulo": "Muere en Rusia una veterana que dejó en 1945 su firma con un lápiz labial en el Reichstag",
+    "resumen": "La mujer mantuvo frescos los recuerdos sobre la victoria del Ejército Rojo sobre la Alemania nazi hasta sus 101 años.",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/muere-en-rusia-una-veterana-que-dejo-en-1945-su-firma-con-un-lapiz-labial-en-el-reichstag/",
+    "fecha": "2026-12-06T21:33:23.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-q3drht",
+    "titulo": "Descubre Irán: Jorasán del Norte, un mosaico cultural de rico patrimonio",
+    "resumen": "Las comunidades kurmanyi, turca, turcomana, tat y persa de Jorasán del Norte reflejan siglos de migraciones, coexistencia e intercambio cultural que enriquecen el valioso patrimonio de la región.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/descubre-iran-jorasan-del-norte-un-mosaico-cultural-de-rico-patrimonio/",
+    "fecha": "2026-12-06T21:28:48.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-h0hhoc",
+    "titulo": "Cuba y Brasil, hermanados también por su cinematografía",
+    "resumen": "Brasil y Cuba son países hermanos, una condición que también se refleja en sus cinematografías, afirmó hoy la secretaria de Audiovisual del Ministerio de Cultura de Brasil, Joelma Oliveira Gonzaga.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/cuba-y-brasil-hermanados-tambien-por-su-cinematografia/",
+    "fecha": "2026-12-06T21:24:20.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-hjffxe",
+    "titulo": "A horcajadas en la luz – Parte 1: El primitivo que aprendió a mirar el cielo",
+    "resumen": "“Del primigenio, que sobrevivió al animal, que recordó, habló, enterró a sus muertos y terminó inventando sentido”",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/a-horcajadas-en-la-luz-parte-1/",
+    "fecha": "2026-12-06T21:13:16.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-17ghc0c",
     "titulo": "Laura Rodríguez: memoria viva, no violencia activa y dignidad en los derechos humanos",
     "resumen": "En el marco del Día Internacional de los Derechos Humanos, la figura de Laura Rodríguez Riccomini vuelve a interpelar el presente político y social de Chile.",
@@ -1157,46 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/reza-por-mi-estrategias-publicitarias-en-las-lapidas-de-la-edad-media-294726",
     "fecha": "2026-11-25T17:16:28.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-wsiylm",
-    "titulo": "Niñas, madres y abuelas: cuando la vida se adelanta",
-    "resumen": "En agosto de 1999, en Rotherham, Inglaterra, una niña de apenas 12 años dio a luz. Su madre, que tenía solamente 26 años, se convirtió en una de las abuelas más jóvenes de Gran Bretaña.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/ninas-madres-y-abuelas-cuando-la-vida-se-adelanta/",
-    "fecha": "2026-11-25T14:49:27.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1mo3xjw",
-    "titulo": "No eran 56, eran 1.886: la aritmética del poder y la responsabilidad política",
-    "resumen": "Hay cifras que no son simplemente números. Son verdaderas radiografías del poder. Y cuando esas cifras aparecen en medio de una controversia política, lo que queda al descubierto no es solamente un error de cálculo, sino la dimensión de…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/no-eran-56-eran-1-886-la-aritmetica-del-poder-y-la-responsabilidad-politica/",
-    "fecha": "2026-11-25T14:23:19.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-mrg0he",
-    "titulo": "Las violencias transmutan, ¿y nuestras respuestas?",
-    "resumen": "Cada 25 de noviembre volvemos a hablar de las violencias contra las mujeres, de los avances alcanzados y de los desafíos pendientes. Sin embargo, las violencias también transmutan, se complejizan y encuentran nuevos espacios donde…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/las-violencias-transmutan-y-nuestras-respuestas/",
-    "fecha": "2026-11-25T14:22:34.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-12y3u0v",
-    "titulo": "Elisa García Mingo, socióloga española: “Las plataformas tecnológicas son cómplices al 100% de un diseño que monetiza y viraliza el machismo”",
-    "resumen": "por Eva Débia Oyarzún, www.evadebia.com",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/elisa-garcia-mingo-sociologa-espanola-las-plataformas-tecnologicas-son-complices-al-100-de-un-diseno-que-monetiza-y-viraliza-el-machismo/",
-    "fecha": "2026-11-25T14:10:23.000Z",
     "estado": "pendiente"
   }
 ]
