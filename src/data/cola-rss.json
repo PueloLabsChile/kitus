@@ -1,5 +1,15 @@
 [
   {
+    "id": "global-voices-1rx2fdq",
+    "titulo": "Iniciativas en curso para lograr que en la Corte Penal Internacional reconozca el ecocidio",
+    "resumen": "Los activistas quieren establecer un marco legal para proteger el ambiente y sancionar a los responsables de contaminarlo",
+    "seccion": "derechos",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/06/iniciativas-en-curso-para-lograr-que-en-la-corte-penal-internacional-reconozca-el-ecocidio/",
+    "fecha": "2026-12-06T06:00:00.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1a9qqui",
     "titulo": "20.ª Cumbre de los Premios Nobel de la Paz: que la IA trabaje para proteger la vida y eliminar las armas",
     "resumen": "Al término de la 20.ª Cumbre de los Premios Nobel de la Paz, celebrada en Roma y en la Ciudad del Vaticano del 1 al 4 de diciembre de 2026, se presentó la Declaración final. El texto, dedicado a la inteligencia artificial, pide a los…",
@@ -1187,16 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/11/25/analisis-de-la-trampa-del-reclutamiento-detras-de-la-guerra-de-rusia/",
     "fecha": "2026-11-25T06:00:11.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-shdsud",
-    "titulo": "Francia – Argelia: ¿el fin de la influencia francesa en Argelia?",
-    "resumen": "Bajo los litigios por la inmigración, el Sáhara Occidental y el comercio late un giro geopolítico más profundo: la determinación de Argelia de recuperar el control de sus decisiones económicas y diplomáticas, y la dificultad de Francia…",
-    "seccion": "economia",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/francia-argelia-el-fin-de-la-influencia-francesa-en-argelia/",
-    "fecha": "2026-11-25T01:49:59.000Z",
     "estado": "pendiente"
   }
 ]
