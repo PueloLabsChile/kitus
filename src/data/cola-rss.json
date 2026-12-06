@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-1a9qqui",
+    "titulo": "20.ª Cumbre de los Premios Nobel de la Paz: que la IA trabaje para proteger la vida y eliminar las armas",
+    "resumen": "Al término de la 20.ª Cumbre de los Premios Nobel de la Paz, celebrada en Roma y en la Ciudad del Vaticano del 1 al 4 de diciembre de 2026, se presentó la Declaración final. El texto, dedicado a la inteligencia artificial, pide a los…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/20-a-cumbre-de-los-premios-nobel-de-la-paz-que-la-ia-trabaje-para-proteger-la-vida-y-eliminar-las-armas/",
+    "fecha": "2026-12-05T22:53:16.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-sowb7h",
+    "titulo": "Accra Reset: promover la autonomía financiera de Áfricaacra",
+    "resumen": "Reducir la dependencia de la ayuda internacional y promover la autonomía financiera de África poniendo en valor los recursos del continente: ese es el llamamiento lanzado hoy en Accra, capital de Ghana, por representantes políticos y…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/accra-reset-promover-la-autonomia-financiera-de-africaacra/",
+    "fecha": "2026-12-05T22:34:10.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1rt0pkv",
+    "titulo": "Entrevista a Beatriz Aguirre: «Todo ha cambiado, veo la luz al final del túnel»",
+    "resumen": "Estuvimos en la ciudad de Sao Paulo justamente después del triunfo de Lula en la segunda vuelta electoral. Se respiraba en todas partes una alegría desbordante, el pueblo se había empoderado y tenía conciencia de estar determinando el…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/entrevista-a-beatriz-aguirre-todo-ha-cambiado-veo-la-luz-al-final-del-tunel/",
+    "fecha": "2026-12-05T21:38:05.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-qwdj6d",
     "titulo": "Homagno Generoso en el Hospital Infantil “José Luis Miranda”",
     "resumen": "Una comitiva de Fórum Red Intercultural acompaña a la filial villaclareña de la Sociedad Cultural “José Martí” en la entrega del reconocimiento Homagno Generoso en el Hospital Infantil “José Luis Miranda” de Villa Clara.",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/11/francia-argelia-el-fin-de-la-influencia-francesa-en-argelia/",
     "fecha": "2026-11-25T01:49:59.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-7jrbr9",
-    "titulo": "Presentación del proyecto Monte Soy en las Jornadas FRI-ICAP",
-    "resumen": "Monte Soy es una iniciativa sociocultural y artística de la Asociación Hermanos Saíz (AHS) en la provincia de Villa Clara, Cuba, enfocada en llevar el arte joven a comunidades rurales, de difícil acceso o en transformación.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/presentacion-del-proyecto-monte-soy-en-las-jornadas-fri-icap/",
-    "fecha": "2026-11-24T22:30:38.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-b964fh",
-    "titulo": "La trastienda de la campaña: por qué a Sánchez y a Feijóo les conviene que el 29-N parezca un duelo",
-    "resumen": "Apenas kilómetro y medio separaba el pasado domingo 22 de noviembre en Murcia las dos versiones de lo que está siendo la última semana de la campaña electoral antes de las elecciones del 29-N. En la plaza del Cardenal Belluga, el candidato…",
-    "seccion": "politica",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/la-trastienda-de-la-campana-por-que-a-sanchez-y-a-feijoo-les-conviene-que-el-29-n-parezca-un-duelo-297356",
-    "fecha": "2026-11-24T21:10:10.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1o1sorb",
-    "titulo": "La pobreza energética no se combate solo con ayudas económicas, también con alfabetización sobre facturas y consumo",
-    "resumen": "En 2026, la factura eléctrica sigue disparándose en España. Las estimaciones sitúan la factura de noviembre un 38 % por encima de la de hace un año y como la más cara desde junio de…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/la-pobreza-energetica-no-se-combate-solo-con-ayudas-economicas-tambien-con-alfabetizacion-sobre-facturas-y-consumo-294532",
-    "fecha": "2026-11-24T21:09:27.000Z",
     "estado": "pendiente"
   }
 ]
