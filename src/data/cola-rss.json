@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-17ghc0c",
+    "titulo": "Laura Rodríguez: memoria viva, no violencia activa y dignidad en los derechos humanos",
+    "resumen": "En el marco del Día Internacional de los Derechos Humanos, la figura de Laura Rodríguez Riccomini vuelve a interpelar el presente político y social de Chile.",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/laura-rodriguez-memoria-viva-no-violencia-activa-y-dignidad-en-los-derechos-humanos/",
+    "fecha": "2026-12-06T16:55:30.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-mteh05",
+    "titulo": "La Conferencia de Examen del TPAN adopta una declaración y decisiones: esto es lo que hay que saber",
+    "resumen": "¡Vaya semanita! La Conferencia de Examen del TPAN acaba de concluir (aunque aún nos quedan unas pocas ‘declaraciones de clausura’, consolidar los documentos…) con la adopción de una declaración…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-conferencia-de-examen-del-tpan-adopta-una-declaracion-y-decisiones-esto-es-lo-que-hay-que-saber/",
+    "fecha": "2026-12-06T14:11:26.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-izlcld",
+    "titulo": "La recta crítica y el poder: ensayo sobre la eventual demostración de la hipótesis de Riemann",
+    "resumen": "I. Una nota de cuatro páginas, un día después de la campana de Nasdaq",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-recta-critica-y-el-poder-ensayo-sobre-la-eventual-demostracion-de-la-hipotesis-de-riemann/",
+    "fecha": "2026-12-06T09:52:18.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-1rx2fdq",
     "titulo": "Iniciativas en curso para lograr que en la Corte Penal Internacional reconozca el ecocidio",
     "resumen": "Los activistas quieren establecer un marco legal para proteger el ambiente y sancionar a los responsables de contaminarlo",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/11/elisa-garcia-mingo-sociologa-espanola-las-plataformas-tecnologicas-son-complices-al-100-de-un-diseno-que-monetiza-y-viraliza-el-machismo/",
     "fecha": "2026-11-25T14:10:23.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1vmt69v",
-    "titulo": "Voting rights for AI? The research behind an unsettling idea",
-    "resumen": "AI researchers are giving increasing attention to the idea of AI models becoming conscious. The implications are potentially huge: a conscious AI model would no longer be a tool we can use as we wish, but a being with moral status and…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/voting-rights-for-ai-the-research-behind-an-unsettling-idea-295036",
-    "fecha": "2026-11-25T09:56:12.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1bakj1h",
-    "titulo": "La justicia es la infraestructura que el mundo sigue olvidando",
-    "resumen": "El mundo no puede construir economías prósperas, sociedades pacíficas ni democracias resilientes mientras niega las necesidades de justicia de sus habitantes.",
-    "seccion": "economia",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/25/la-justicia-es-la-infraestructura-que-el-mundo-sigue-olvidando/",
-    "fecha": "2026-11-25T07:00:06.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-f0qlbz",
-    "titulo": "Análisis de la trampa del reclutamiento detrás de la guerra de Rusia",
-    "resumen": "No hay justicia para los trabajadores de Bangladesh reclutados para la guerra de Rusia",
-    "seccion": "economia",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/25/analisis-de-la-trampa-del-reclutamiento-detras-de-la-guerra-de-rusia/",
-    "fecha": "2026-11-25T06:00:11.000Z",
     "estado": "pendiente"
   }
 ]
