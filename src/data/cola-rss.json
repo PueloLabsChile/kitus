@@ -1,5 +1,65 @@
 [
   {
+    "id": "pressenza-1ad0fe0",
+    "titulo": "Cobre (última parte)",
+    "resumen": "Cuál es la composición típica de una tonelada de concentrado de cobre:",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/cobre-ultima-parte/",
+    "fecha": "2026-12-07T14:14:29.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-15cntpa",
+    "titulo": "Ollas populares, cara solidaria ante la crisis social argentina",
+    "resumen": "Por Daniel Gutman",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/ollas-populares-cara-solidaria-ante-la-crisis-social-argentina/",
+    "fecha": "2026-12-07T14:03:43.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1558lb",
+    "titulo": "Noche de presentación de libros en Mendoza",
+    "resumen": "En el recién inaugurado Centro de Formación Humanista ubicado en calle Mitre 1465, en pleno centro de la ciudad argentina de Mendoza, tuvo lugar el jueves pasado la presentación de dos libros de la autora chilena Pía Figueroa.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/noche-de-presentacion-de-libros-en-mendoza/",
+    "fecha": "2026-12-07T13:02:31.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-khoanb",
+    "titulo": "Standing Together: ¿una nueva base para la democracia?",
+    "resumen": "El miércoles por la noche, 2 de diciembre, en All Souls en Lexington Avenue en Manhattan, el congresista electo Brad Lander se unió a Rula Daood y Alon-Lee Green, dos figuras principales de Standing Together, para una conversación que…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/standing-together-una-nueva-base-para-la-democracia/",
+    "fecha": "2026-12-07T12:32:12.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-ohbv2x",
+    "titulo": "Por qué las medidas de Japón contra el odio se no están a la altura",
+    "resumen": "Japón aún debe presentar el proyecto de ley de protección de derechos humanos y crear una institución nacional independiente de derechos humanos",
+    "seccion": "derechos",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/07/por-que-las-medidas-de-japon-contra-el-odio-se-no-estan-a-la-altura/",
+    "fecha": "2026-12-07T07:00:32.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1nmm4x3",
+    "titulo": "Vendedores ambulantes de medicina cubren peligrosamente brechas en atención médica de Haití",
+    "resumen": "La actual situación de seguridad ha agravado la crisis del sistema de salud del país",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/07/vendedores-ambulantes-de-medicina-cubren-peligrosamente-brechas-en-atencion-medica-de-haiti/",
+    "fecha": "2026-12-07T06:00:43.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1ez8ovr",
     "titulo": "Muere en Rusia una veterana que dejó en 1945 su firma con un lápiz labial en el Reichstag",
     "resumen": "La mujer mantuvo frescos los recuerdos sobre la victoria del Ejército Rojo sobre la Alemania nazi hasta sus 101 años.",
@@ -1137,66 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/11/25/global-voices-condena-los-ataques-a-faktoje-servicio-de-verificacion-de-datos-albanes/",
     "fecha": "2026-11-25T22:00:40.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1oals8m",
-    "titulo": "Ultima madrugada con Fidel",
-    "resumen": "Por Rafael Pla León.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/ultima-madrugada-con-fidel-2/",
-    "fecha": "2026-11-25T20:41:19.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1b1b1lr",
-    "titulo": "En Senegal, la justicia avanza en los juzgados, pero no en las altas esferas del Estado",
-    "resumen": "El 6 de abril de 2026, en las cárceles de Senegal había 15,912 reclusos para una capacidad de 10,912 reos.",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/25/en-senegal-la-justicia-avanza-en-las-cortes-pero-no-en-las-altas-esferas-del-estado/",
-    "fecha": "2026-11-25T20:00:35.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "dialogue-earth-10lz1qw",
-    "titulo": "El movimiento rural brasileño que trabaja con China para fabricar tractores",
-    "resumen": "Los agricultores familiares brasileños pronto podrían estar comprando los tractores económicos que tanto necesitan de una fuente inesperada: una alianza entre fabricantes chinos y uno de los movimientos sociales más conocidos de Brasil.",
-    "seccion": "internacional",
-    "medio": "Dialogue Earth",
-    "enlace": "https://dialogue.earth/es/negocios/mst-movimiento-rural-brasileno-trabaja-con-china-fabricar-tractores/",
-    "fecha": "2026-11-25T17:34:51.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-cr1yev",
-    "titulo": "Hierro en los océanos: cuando tan poco importa tanto",
-    "resumen": "Los océanos capturan alrededor de un 30 % del CO₂ producido por las actividades humanas(https://static.un.org/es/conf/ocean/background.shtml). Con este gas realiza la fotosíntesis el…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/hierro-en-los-oceanos-cuando-tan-poco-importa-tanto-292704",
-    "fecha": "2026-11-25T17:17:53.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-oyqg48",
-    "titulo": "‘Matocalipsis’: la (presunta) solución de la hipótesis de Riemann por una IA complica el panorama de las matemáticas",
-    "resumen": "Los matemáticos no ganamos para sustos. Ciertamente llevamos algún tiempo usando plataformas de inteligencia artificial, ChatGPT la más popular de ellas, pero, al menos en mi caso, mayoritariamente para fines menores (dime qué árbol es…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/matocalipsis-la-presunta-solucion-de-la-hipotesis-de-riemann-por-una-ia-complica-el-panorama-de-las-matematicas-297303",
-    "fecha": "2026-11-25T17:17:20.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-6dl80o",
-    "titulo": "‘Reza por mí’: estrategias publicitarias en las lápidas de la Edad Media",
-    "resumen": "Este artículo forma parte de una serie de textos que estudian la muerte en la Edad Media desde el punto de vista de la historia del arte y parten de un proyecto de investigación(https://portalcientifico.unileon.es/proyectos/889645/detalle)…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/reza-por-mi-estrategias-publicitarias-en-las-lapidas-de-la-edad-media-294726",
-    "fecha": "2026-11-25T17:16:28.000Z",
     "estado": "pendiente"
   }
 ]
