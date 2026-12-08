@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-qzka66",
+    "titulo": "100 millones de dólares sin explicación: el debate pendiente sobre la ayuda de Chile a Ucrania",
+    "resumen": "El eventual compromiso económico con Ucrania abre una interrogante que va mucho más allá de la política exterior: ¿quién decide el destino de los recursos públicos chilenos y qué mecanismos de transparencia existen para fiscalizar estos…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/100-millones-de-dolares-sin-explicacion-el-debate-pendiente-sobre-la-ayuda-de-chile-a-ucrania/",
+    "fecha": "2026-12-07T22:12:59.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-i05x05",
+    "titulo": "CPHIA 2026 : la souveraineté sanitaire africaine se jouera dans les budgets",
+    "resumen": "A 24 años de la Declaración de Abuya, solo tres países africanos destinan el 15% de su presupuesto a la salud.",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/07/cphia-2026-la-souverainete-sanitaire-africaine-se-jouera-dans-les-budgets/",
+    "fecha": "2026-12-07T21:00:38.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-12rbdk8",
+    "titulo": "Elecciones generales en España, noviembre 2026",
+    "resumen": "El Partido Humanista celebró el viernes 27 de noviembre un encuentro abierto en el Centro Cultural Lavapiés, Madrid, con el propósito de compartir su visión de la sociedad, dar a conocer las principales propuestas de su programa electoral…",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/elecciones-generales-en-espana-noviembre-2026/",
+    "fecha": "2026-12-07T20:41:29.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1ad0fe0",
     "titulo": "Cobre (última parte)",
     "resumen": "Cuál es la composición típica de una tonelada de concentrado de cobre:",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/11/la-masacre-silenciosa-de-las-personas-lgbtqia-en-centroamerica-entre-asesinatos-e-impunidad/",
     "fecha": "2026-11-26T01:12:43.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-18nkkcc",
-    "titulo": "Denuncia penal contra autoridades del INTA: contaminación,  censura y venenos en la sangre",
-    "resumen": "Tras la exoneración de la investigadora del INTA(https://agenciatierraviva.com.ar/perseguir-y-censurar-a-la-ciencia-el-inta-echa-y-exonera-a-su-mayor-investigadora-en-agrotoxicos/) Virginia Aparicio, las repercusiones en torno al censurado…",
-    "seccion": "derechos",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/denuncia-penal-contra-autoridades-del-inta-contaminacion-censura-y-venenos-en-la-sangre/",
-    "fecha": "2026-11-26T00:02:52.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-jcw2df",
-    "titulo": "Continentes y Contenidos #41 19/11/2026 Juicio político en Paraguay",
-    "resumen": "Con el comunicador de COnexión Paraguay Aldo Pelli hablamos de las crisis política que vive su país a raíz del juicio político contra el ex presidente Santiago Peña por la crisis del Ueno Bank.",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/continentes-y-contenidos-41-19-11-2026-juicio-politico-en-paraguay/",
-    "fecha": "2026-11-25T22:55:10.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1ndo3wy",
-    "titulo": "Global Voices condena los ataques a Faktoje, servicio de verificación de datos albanés",
-    "resumen": "Faktoje es un miembro respetado de la comunidad de verificación de información internacional",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/25/global-voices-condena-los-ataques-a-faktoje-servicio-de-verificacion-de-datos-albanes/",
-    "fecha": "2026-11-25T22:00:40.000Z",
     "estado": "pendiente"
   }
 ]
