@@ -1,5 +1,25 @@
 [
   {
+    "id": "pressenza-19q8oz8",
+    "titulo": "Proyectar la seguridad de Japón: de la visión para 2040 al portafolio estratégico",
+    "resumen": "El cuarto artículo(https://www.pressenza.com/es/2026/11/la-politica-exterior-de-takaichi-a-la-luz-de-tres-dimensiones-de-la-seguridad/) de esta serie señalaba el peso excesivo de la seguridad del Estado y de la disuasión militar en la…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/proyectar-la-seguridad-de-japon-de-la-vision-para-2040-al-portafolio-estrategico/",
+    "fecha": "2026-12-08T12:44:04.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-3nj1z",
+    "titulo": "Una victoria contra la impunidad: la Corte indonesia ordena la reforma de la Ley de Justicia Militar",
+    "resumen": "La Corte dictaminó que los soldados que cometieron ofensas criminales deberían ser juzgados en cortes civiles",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/08/una-victoria-contra-la-impunidad-la-corte-indonesia-ordena-la-reforma-de-la-ley-de-justicia-militar/",
+    "fecha": "2026-12-08T06:00:46.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-qzka66",
     "titulo": "100 millones de dólares sin explicación: el debate pendiente sobre la ayuda de Chile a Ucrania",
     "resumen": "El eventual compromiso económico con Ucrania abre una interrogante que va mucho más allá de la política exterior: ¿quién decide el destino de los recursos públicos chilenos y qué mecanismos de transparencia existen para fiscalizar estos…",
@@ -1177,26 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/11/26/de-una-vida-tranquila-al-terror-de-las-pandillas-armadas-historia-del-municipio-de-kenscoff-en-haiti/",
     "fecha": "2026-11-26T07:00:50.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1p6svr0",
-    "titulo": "En Macao, condenan a exlegislador a 12 años y medio de prisión en juicio a puertas cerradas",
-    "resumen": "El representante legal internacional de Au Kam San calificó el juicio de «farsa» y denunció la existencia de «acusaciones fabricadas».",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/26/en-macao-condenan-a-exlegislador-a-12-anos-y-medio-de-prision-en-juicio-a-puertas-cerradas/",
-    "fecha": "2026-11-26T06:00:49.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1yb1f7t",
-    "titulo": "La masacre silenciosa de las personas LGBTQIA+ en Centroamérica: entre asesinatos e impunidad",
-    "resumen": "Sólo en Honduras se registraron 56 muertes violentas en los primeros diez meses de 2026, y más del 90% de los delitos han quedado impunes desde 2009. También en Guatemala y El Salvador, la violencia homofóbica y transfóbica involucra a las…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/la-masacre-silenciosa-de-las-personas-lgbtqia-en-centroamerica-entre-asesinatos-e-impunidad/",
-    "fecha": "2026-11-26T01:12:43.000Z",
     "estado": "pendiente"
   }
 ]
