@@ -1,5 +1,65 @@
 [
   {
+    "id": "pressenza-1jjhzis",
+    "titulo": "Pensar la sociedad desde la espiritualidad",
+    "resumen": "Por Daniel Ramírez",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/pensar-la-sociedad-desde-la-espiritualidad/",
+    "fecha": "2026-12-09T13:40:56.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-b7g7mh",
+    "titulo": "Centenario de Rafael Azcona, el guionista que debutó apuntando hacia el problema de la vivienda",
+    "resumen": "Se cumplen cien años del nacimiento de Rafael Azcona, probablemente el guionista español más conocido de la historia del cine.",
+    "seccion": "cultura",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/centenario-de-rafael-azcona-el-guionista-que-debuto-apuntando-hacia-el-problema-de-la-vivienda-295041",
+    "fecha": "2026-12-09T06:27:12.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-12zfehh",
+    "titulo": "Economía colaborativa, ¿por qué alquilar en vez de comprar?",
+    "resumen": "Durante mucho tiempo, comprar un producto ha sido la forma habitual de disfrutarlo. Hoy existen alternativas: podemos utilizar un coche durante unos minutos, alquilar ropa para una ocasión especial o acceder temporalmente a bienes que no…",
+    "seccion": "economia",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/economia-colaborativa-por-que-alquilar-en-vez-de-comprar-294704",
+    "fecha": "2026-12-09T06:26:30.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1yrzoyd",
+    "titulo": "Responsabilidad de los Estados frente al cambio climático: ¿qué dicen los tribunales internacionales?",
+    "resumen": "Las Naciones Unidas han advertido de que la Tierra se enfrenta a una triple crisis planetaria(https://www.un.org/sg/es/content/sg/2022-04-22): el cambio climático, la pérdida de biodiversidad y la contaminación. De estas amenazas, el…",
+    "seccion": "derechos",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/responsabilidad-de-los-estados-frente-al-cambio-climatico-que-dicen-los-tribunales-internacionales-297726",
+    "fecha": "2026-12-09T06:26:17.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-8fci1p",
+    "titulo": "Crecer desarraigado en Camerún tras 10 años de conflicto",
+    "resumen": "Más de 223,700 niños han abandonado la escuela en las regiones Noroeste y Suroeste de Camerún, mientras que 2463 establecimientos educativos no están operativos.",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/09/crecer-desarraigado-en-camerun-tras-10-anos-de-conflicto/",
+    "fecha": "2026-12-09T06:00:27.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-m4kcbt",
+    "titulo": "(Perú) Fenómeno El Niño: Lluvia de millones que exige transparencia",
+    "resumen": "El Fenómeno El Niño (FEN), que actualmente azota al país, es enfrentado por el Estado peruano con partidas presupuestarias millonarias, créditos suplementarios y bonos de emergencia para mitigar las pérdidas que podrían restar hasta 2,2%…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/peru-fenomeno-el-nino-lluvia-de-millones-que-exige-transparencia/",
+    "fecha": "2026-12-09T04:29:10.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-cgeo75",
     "titulo": "COP 31: ¿fracaso del multilateralismo? Bolivia ante la crisis climática",
     "resumen": "La COP 31 de Antalya concluyó el domingo 22 de noviembre de 2026 tras extenderse dos días más de lo previsto, para quienes hemos participado como negociadores en estos espacios sabemos que las prórrogas son habituales; sin embargo, lo…",
@@ -1137,66 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/11/27/en-montenegro-ciudadanos-contribuyen-a-tener-un-pais-mas-limpio/",
     "fecha": "2026-11-27T06:00:38.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-yqx5ry",
-    "titulo": "Perú: Congreso aprueba Presupuesto Fiscal 2027 mientras ciudadanía exige transparencia y buen manejo",
-    "resumen": "El pasado 20 de noviembre, el Congreso bicameral aprobó el Presupuesto del Sector Público para el año fiscal 2027 que asciende a S/. 266,506 millones de soles y que prioriza los sectores de economía, educación, salud y seguridad…",
-    "seccion": "economia",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/peru-congreso-aprueba-presupuesto-fiscal-2027-mientras-ciudadania-exige-transparencia-y-buen-manejo/",
-    "fecha": "2026-11-27T04:18:04.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-3316vy",
-    "titulo": "El Dios del dinero, la estafa más grande de la historia",
-    "resumen": "Vivimos finalmente en un mundo donde los gobiernos no pueden operar sin préstamos constantes de los bancos. Los préstamos nunca se pueden pagar completamente debido a los pagos de intereses que tienen. En muchos casos, los gobiernos tienen…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/el-dios-del-dinero-la-estafa-mas-grande-de-la-historia/",
-    "fecha": "2026-11-26T21:24:24.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-1owj39a",
-    "titulo": "Proteger el agua y celebrar la vida: \"Somos el territorio, somos el cerro Famatina\"",
-    "resumen": "Este libro es parte de la historia viva de un movimiento que traspasa los límites provinciales, recorre el país y se expande por el mundo, por cada lugar de nuestra Madre Tierra habitado por personas que trabajan, estudian y miran su…",
-    "seccion": "derechos",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/proteger-el-agua-y-celebrar-la-vida-somos-el-territorio-somos-el-cerro-famatina/",
-    "fecha": "2026-11-26T20:22:10.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-r504s2",
-    "titulo": "El sindicato de enseñanza STEILAS recurre la nueva orden foral de evaluación de FP",
-    "resumen": "La privatización encubierta de la educación pública no es cosa solo de Navarra: avanza en toda España. STEILAS, primera fuerza sindical en la enseñanza pública navarra, recurre la nueva orden foral de evaluación de FP, que consolida un…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/el-sindicato-de-ensenanza-steilas-recurre-la-nueva-orden-foral-de-evaluacion-de-fp/",
-    "fecha": "2026-11-26T17:22:07.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1ewnuv4",
-    "titulo": "Multas o imposibilidad de obtener un pasaporte: así funciona el voto obligatorio en el mundo",
-    "resumen": "El 29 de noviembre España celebra elecciones generales. Millones de ciudadanos acudirán a las urnas, pero muchos otros se quedarán en casa. En la mayoría de las democracias, votar constituye un derecho y los electores eligen a sus…",
-    "seccion": "politica",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/multas-o-imposibilidad-de-obtener-un-pasaporte-asi-funciona-el-voto-obligatorio-en-el-mundo-297096",
-    "fecha": "2026-11-26T17:09:21.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-xldti5",
-    "titulo": "¿Cómo votan las personas con discapacidad?",
-    "resumen": "El próximo 29 de noviembre, España tiene una cita con la democracia(https://theconversation.com/el-29-n-entre-ceuta-y-la-vivienda-las-dos-batallas-que-decidiran-las-elecciones-293567). Todas las personas mayores de edad con derecho a voto…",
-    "seccion": "politica",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/como-votan-las-personas-con-discapacidad-297208",
-    "fecha": "2026-11-26T17:09:18.000Z",
     "estado": "pendiente"
   }
 ]
