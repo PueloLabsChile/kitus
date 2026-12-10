@@ -1,5 +1,95 @@
 [
   {
+    "id": "the-conversation-espana-vwnvnz",
+    "titulo": "La selección: un día para reflexionar",
+    "resumen": "Me gustaría tratar la jornada de reflexión antes de las elecciones generales. No se preocupen que no voy a hablarles de política. Voy a hablarles de la idea de poder tener una jornada entera a nuestra disposición para darle al coco. Y voy…",
+    "seccion": "politica",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/la-seleccion-un-dia-para-reflexionar-297683",
+    "fecha": "2026-12-10T18:32:24.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1r84kgh",
+    "titulo": "Tratados como mercancía. El dossier de la ONU sobre los prisioneros del frente ruso",
+    "resumen": "Evans Kibet, prisionero keniano en Ucrania. Le habían prometido un trabajo. Se encontró en el frente, por Rusia. Ha decidido contarlo.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/tratados-como-mercancia-el-dossier-de-la-onu-sobre-los-prisioneros-del-frente-ruso/",
+    "fecha": "2026-12-10T18:31:27.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1gmc1sz",
+    "titulo": "Suplemento cultural: cómo retratar una plaga",
+    "resumen": "Una versión de este texto se publicó por primera vez en nuestro boletín Suplemento cultural, un resumen quincenal de la actualidad cultural y una selección de los mejores artículos de historia, literatura, cine, arte o música. Si quiere…",
+    "seccion": "cultura",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/suplemento-cultural-como-retratar-una-plaga-298312",
+    "fecha": "2026-12-10T18:24:03.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-en8jjv",
+    "titulo": "La selección: no estamos dejando que los delfines se escuchen",
+    "resumen": "Recuerdo que, cuando era niña, alguna vez jugué en la piscina a intentar hablar bajo el agua mientras mi interlocutor, también sumergido, se esforzaba en averiguar qué estaba diciendo. No era fácil. Había que pronunciar exageradamente sin…",
+    "seccion": "politica",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/la-seleccion-no-estamos-dejando-que-los-delfines-se-escuchen-298401",
+    "fecha": "2026-12-10T18:18:56.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1t0el32",
+    "titulo": "Ucrania: como ocurrió en Italia durante el Ventennio, el fascismo llega a cambiar hasta los nombres de las personas",
+    "resumen": "En Ucrania, si dices «alfabeto cirílico» siempre aparece alguien que te puntualiza que se llama «alfabeto ucraniano». En Italia, el fascismo en el poder «italianizó» todos los nombres de las ciudades y de las localidades geográficas…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/ucrania-como-ocurrio-en-italia-durante-el-ventennio-el-fascismo-llega-a-cambiar-hasta-los-nombres-de-las-personas/",
+    "fecha": "2026-12-10T16:26:25.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-pp8uc3",
+    "titulo": "La refundación ética y espiritual de la humanidad",
+    "resumen": "Por Daniel Ramírez",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-refundacion-etica-y-espiritual-de-la-humanidad/",
+    "fecha": "2026-12-10T16:10:36.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-vlfrnx",
+    "titulo": "A 78 años de la Declaración Universal, los DDHH son más urgentes que nunca",
+    "resumen": "Los humanistas exigimos la implementación inmediata del enfoque de derechos como único marco válido para los presupuestos nacionales y las políticas públicas, asegurando un piso de calidad de vida para todos los seres humanos.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/a-78-anos-de-la-declaracion-universal-los-ddhh-son-mas-urgentes-que-nunca/",
+    "fecha": "2026-12-10T14:07:01.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "agencia-tierra-viva-15rr5ky",
+    "titulo": "Ley de Vandalismo Rural: más criminalización a las comunidades en los conflictos por la tierra",
+    "resumen": "El Senado aprobó la Ley de Vandalismo Rural. La normativa fue impulsada a partir de la demanda de entidades agropecuarias. La ley, que incorpora dos nuevos delitos al Código Penal y aumenta las penas de otros, generará nuevos riesgos de…",
+    "seccion": "internacional",
+    "medio": "Agencia Tierra Viva",
+    "enlace": "https://agenciatierraviva.com.ar/ley-de-vandalismo-rural-mas-criminalizacion-a-las-comunidades-en-los-conflictos-por-la-tierra/",
+    "fecha": "2026-12-10T12:52:11.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1rdiiq9",
+    "titulo": "Legalización de la injusticia: Israel leigitima el apartheid, el genocidio y la impunidad",
+    "resumen": "Las leyes de Israel están pensadas para afianzar la dominación étnica, y los tribunales internacionales están bajo ataque sin darse cuenta",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/10/legalizacion-de-la-injusticia-israel-leigitima-el-apartheid-el-genocidio-y-la-impunidad/",
+    "fecha": "2026-12-10T06:00:45.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-vpwiwg",
     "titulo": "Perú: Avances de la lucha contra el cáncer en riesgo",
     "resumen": "El proceso de reorganización del sector salud, oficializado por el gobierno a través del D.S. N° 014-2026-SA, anuncia reformas que pondrían en riesgo los avances en la lucha contra el cáncer, enfermedad que afecta a más de 185 mil peruanos…",
@@ -1107,96 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/11/nueva-york-un-juez-bloquea-temporalmente-el-impuesto-a-las-segundas-viviendas-de-los-super-ricos/",
     "fecha": "2026-11-29T18:01:06.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-r7t4li",
-    "titulo": "La democracia no se agota en las urnas: crónica de una jornada",
-    "resumen": "Crónica del 29N sin entrar en partidismos ni a fango político",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/la-democracia-no-se-agota-en-las-urnas-cronica-de-una-jornada/",
-    "fecha": "2026-11-29T16:15:16.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1cmlkm7",
-    "titulo": "Historias familiares mantienen vivo el pasado democrático y la memoria de la represión soviética de Georgia",
-    "resumen": "En la región de Guria, una organización ayuda a recuperar una historia que los soviéticos intentaron borrar.",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/29/historias-familiares-mantienen-vivo-el-pasado-democratico-y-la-memoria-de-la-represion-sovietica-de-georgia/",
-    "fecha": "2026-11-29T06:00:47.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-b9q5fr",
-    "titulo": "Tener 19 años en los Estados Unidos: tres trabajos y un futuro incierto",
-    "resumen": "Parte de «Una violencia demasiado grande para ser vista(https://www.deepl.com/?tag=a-violence-too-large-to-see)», una reflexión sobre la realidad económica a la que se enfrenta una nueva generación y sus consecuencias para las aspiraciones…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/tener-19-anos-en-los-estados-unidos-tres-trabajos-y-un-futuro-incierto/",
-    "fecha": "2026-11-28T20:42:32.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-9z5w3f",
-    "titulo": "Odesa, otro crimen de guerra… ¿Acaso nos estaremos acostumbrando?",
-    "resumen": "llegó ya la mañana del 23 de noviembre; salgo por la calle Europa, y que descubro ser adyacente al Teatro de la Ópera y, por tanto, a el que era mi hotel. La calle se llamaba antaño «calle Catalina», en honor de Catalina II la Grande…",
-    "seccion": "cultura",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/odesa-otro-crimen-de-guerra-acaso-nos-estaremos-acostumbrando/",
-    "fecha": "2026-11-28T12:26:03.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1czyl2o",
-    "titulo": "«¿Quién puede vivir con un 20% de sueldo?»: SATSE Navarra protesta por las plazas parciales de Enfermería",
-    "resumen": "Nos llega a la Redacción de Pressenza, la convocatoria de concentración y posterior lectura de comunicado del Sindicato de Enfermería de Navarra (SATSE), que reproducimos a continuación. Se ha respetado íntegro el comunicado que se va a…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/2765792/",
-    "fecha": "2026-11-28T09:45:07.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-13o553",
-    "titulo": "El soñador que quiere dar a conocer al mundo la literatura nepalí",
-    "resumen": "«Ya no vemos a la literatura nepalí aislada por límites geográficos»",
-    "seccion": "cultura",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/28/el-sonador-que-quiere-dar-a-conocer-al-mundo-la-literatura-nepali/",
-    "fecha": "2026-11-28T06:00:31.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-f8e1a5",
-    "titulo": "(Perú) Triunfo de la población organizada: Derogan Ley del Colegio Profesional de Artistas",
-    "resumen": "La acción organizada de cientos de artistas del Perú, en defensa de los derechos culturales, logró luego de muchas jornadas de lucha, la derogatoria de la Ley N° 32645 de Creación del Colegio Profesional de Artistas del Perú, mediante la…",
-    "seccion": "cultura",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/peru-triunfo-de-la-poblacion-organizada-derogan-ley-del-colegio-profesional-de-artistas/",
-    "fecha": "2026-11-28T02:29:09.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-8i5aw6",
-    "titulo": "Colombia, entre el apagón y el incendio",
-    "resumen": "El país se oscurece bajo la política incendiaria de su actual presidente.",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/colombia-entre-el-apagon-y-el-incendio/",
-    "fecha": "2026-11-27T22:31:39.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1wnakq3",
-    "titulo": "El mundo sabe que las armas nucleares son peligrosas. ¿Ahora qué?",
-    "resumen": "Parte de “ El mundo como zona libre de armas nucleares(https://www.pressenza.com/es/tag/the-world-as-a-nuclear-free-zone/)” — Más allá del reconocimiento de la amenaza nuclear a la construcción de una alternativa.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/el-mundo-sabe-que-las-armas-nucleares-son-peligrosas-ahora-que/",
-    "fecha": "2026-11-27T22:25:17.000Z",
     "estado": "pendiente"
   }
 ]
