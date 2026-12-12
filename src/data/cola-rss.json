@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-1v27i4s",
+    "titulo": "Recuerdo y futuro de Laura Rodríguez",
+    "resumen": "Parque por la Paz Villa Grimaldi, 10 de diciembre de 2026",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/recuerdo-y-futuro-de-laura-rodriguez/",
+    "fecha": "2026-12-12T18:38:29.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1opvv50",
+    "titulo": "Homenaje a Laura Rodríguez Riccomini",
+    "resumen": "Queridas amigas y amigos, compañeras y compañeros que nos acompañan",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/homenaje-a-laura-rodriguez-riccomini/",
+    "fecha": "2026-12-12T18:25:09.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-rq1g3d",
+    "titulo": "Cuando falla la ruta, ¿qué salva los alimentos? El rol estratégico de los envases en Chile",
+    "resumen": "En un país largo y geográficamente exigente como Chile, los alimentos recorren cientos de kilómetros y pasan varios días en rutas y puntos de venta antes de llegar a la mesa. Una caja de fruta, una bolsa de pulpa de tomate o un envase de…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/cuando-falla-la-ruta-que-salva-los-alimentos-el-rol-estrategico-de-los-envases-en-chile/",
+    "fecha": "2026-12-12T17:45:48.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-1nzr8v6",
     "titulo": "COP 31 fracasó, ¿qué camino deben seguir los pequeños Estados insulares en desarrollo?",
     "resumen": "«Quienes que más han contribuido a esta crisis deben pagar lo que les corresponde»",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/el-genocidio-debe-parar-ya-por-una-palestina-libre/",
     "fecha": "2026-12-01T02:22:27.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-str7z",
-    "titulo": "Encuéntame en las Ondas: cultura, memoria, noviolencia y encuentro entre pueblos",
-    "resumen": "El programa Encuéntame en las Ondas, de Radio Guiniguada, vuelve a abrir sus micrófonos a la cultura, la literatura, la música, el cine, la reflexión social y las experiencias humanas que conectan Canarias con otros lugares del mundo. En…",
-    "seccion": "cultura",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/encuentame-en-las-ondas-cultura-memoria-noviolencia-y-encuentro-entre-pueblos/",
-    "fecha": "2026-12-01T01:05:19.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-lr5o6o",
-    "titulo": "El humanismo en las diferentes culturas: momentos y actitudes humanistas desde las culturas ancestrales",
-    "resumen": "Mesa temática «El humanismo en las diferentes culturas», Centro de Estudios Humanistas de las Américas (CEHA)",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/el-humanismo-en-las-diferentes-culturas-momentos-y-actitudes-humanistas-desde-las-culturas-ancestrales/",
-    "fecha": "2026-12-01T00:51:29.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-wtf1pm",
-    "titulo": "Frente a la impunidad, la justicia y los derechos humanos no caben cálculos políticos",
-    "resumen": "El Partido Humanista de Chile expresa su profunda preocupación y condena ética y política tras el rechazo en la Cámara de Diputadas y Diputados de la acusación constitucional contra el ministro de Justicia y Derechos Humanos, Fernando…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/11/frente-a-la-impunidad-la-justicia-y-los-derechos-humanos-no-caben-calculos-politicos/",
-    "fecha": "2026-11-30T23:49:52.000Z",
     "estado": "pendiente"
   }
 ]
