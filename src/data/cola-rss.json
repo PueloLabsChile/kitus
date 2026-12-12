@@ -1,5 +1,35 @@
 [
   {
+    "id": "global-voices-1nzr8v6",
+    "titulo": "COP 31 fracasó, ¿qué camino deben seguir los pequeños Estados insulares en desarrollo?",
+    "resumen": "«Quienes que más han contribuido a esta crisis deben pagar lo que les corresponde»",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/12/cop-31-fracaso-que-camino-deben-seguir-los-pequenos-estados-insulares-en-desarrollo/",
+    "fecha": "2026-12-12T06:00:42.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-wp640i",
+    "titulo": "Del dicho al hecho",
+    "resumen": "Durante siglos hemos repetido frases que consideramos verdaderas enseñanzas de vida. Pero ¿cuántas de ellas, en lugar de ayudarnos a crecer, nos han enseñado a discriminar, desconfiar y sentenciar el destino de los demás?",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/del-dicho-al-hecho/",
+    "fecha": "2026-12-12T04:30:14.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-q9s01p",
+    "titulo": "La dignidad humana no es un costo de producción",
+    "resumen": "El sueldo mínimo y la jornada laboral de 40 horas semanales son, ante todo, políticas públicas de contenido moral y ético. Una persona que dedica gran parte de su vida a trabajar tiene derecho a generar los ingresos suficientes para…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-dignidad-humana-no-es-un-costo-de-produccion/",
+    "fecha": "2026-12-12T04:10:10.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1flj6fr",
     "titulo": "Estados Unidos nunca ha sido aliado de Chile (XII)",
     "resumen": "El gobierno chileno fijó claramente su neutralidad una vez que se desató la Primera Guerra Mundial en agosto de 1914, ya que sus sectores dirigentes tenían estrechos lazos históricos con las tres principales potencias europeas en…",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/11/frente-a-la-impunidad-la-justicia-y-los-derechos-humanos-no-caben-calculos-politicos/",
     "fecha": "2026-11-30T23:49:52.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1a16e8m",
-    "titulo": "Camino a la transición en Venezuela: Un relato sobre el papel crucial del poder judicial",
-    "resumen": "Los venezolanos se unen en torno al llamado a un poder judicial independiente en la transición hacia la democracia",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/30/camino-a-la-transicion-en-venezuela-un-relato-sobre-el-papel-crucial-del-poder-judicial/",
-    "fecha": "2026-11-30T22:00:50.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-gc2o7s",
-    "titulo": "¿Puede la mirada ayudarnos a detectar antes el autismo?",
-    "resumen": "El autismo puede dar señales muy pronto, aunque reconocerlas no siempre resulta sencillo. Se estima que aproximadamente uno de cada 130 niños(https://pubmed.ncbi.nlm.nih.gov/39933560/) está dentro del espectro autista a nivel mundial.",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/puede-la-mirada-ayudarnos-a-detectar-antes-el-autismo-295363",
-    "fecha": "2026-11-30T16:59:30.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-vj7jam",
-    "titulo": "Los márgenes récord de las refinerías no traerán más refinerías: el gasóleo seguirá caro en 2027",
-    "resumen": "El petróleo se ha abaratado en los últimos meses, pero el gasóleo no. ¿La razón?: sobra crudo, pero faltan refinerías para convertirlo en combustible. La pregunta ahora es otra: ¿cuánto va a durar esta situación?",
-    "seccion": "economia",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/los-margenes-record-de-las-refinerias-no-traeran-mas-refinerias-el-gasoleo-seguira-caro-en-2027-296992",
-    "fecha": "2026-11-30T16:49:30.000Z",
     "estado": "pendiente"
   }
 ]
