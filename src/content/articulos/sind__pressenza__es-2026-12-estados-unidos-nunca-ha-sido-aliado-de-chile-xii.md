@@ -1,0 +1,45 @@
+---
+titulo: "Estados Unidos nunca ha sido aliado de Chile (XII)"
+bajada: "El gobierno chileno fijó claramente su neutralidad una vez que se desató la Primera Guerra Mundial en agosto de 1914, ya que sus sectores dirigentes tenían estrechos lazos históricos con las tres principales potencias europeas en…"
+seccion: politica
+autor: medios-aliados
+fecha: 2026-12-12
+fechaIncorporacion: 2026-12-12T03:43:59.894Z
+etiquetas: ["Pressenza"]
+portada: "/uploads/sind-pressenza-1flj6fr.jpg"
+creditoPortada: "Foto: Pressenza"
+origen: sindicada
+firma: "Felipe Portales"
+fuente: "Pressenza"
+fuenteUrl: "https://www.pressenza.com/es/"
+original: "https://www.pressenza.com/es/2026/12/estados-unidos-nunca-ha-sido-aliado-de-chile-xii/"
+licencia: "CC BY 4.0"
+licenciaUrl: "https://creativecommons.org/licenses/by/4.0/deed.es"
+---
+**El gobierno chileno fijó claramente su neutralidad una vez que se desató la Primera Guerra Mundial en agosto de 1914, ya que sus sectores dirigentes tenían estrechos lazos históricos con las tres principales potencias europeas en conflicto: Reino Unido, Francia y Alemania. Por un lado, tenían una relación económica de fuerte dependencia con el Reino Unido y de nexos con su Marina, además de una significativa colonia británica integrada en su interior. Asimismo, tenía una muy fuerte admiración cultural con Francia, y en lo político de sus sectores más de izquierda. **
+
+Y por el otro, tenían una muy buena relación con Alemania, con un ejército “formado” bajo moldes prusianos, luego de la guerra civil de 1891, y con un Instituto Pedagógico de la Universidad de Chile con gran influencia germana. También había una muy importante colonia alemana, particularmente en el sur. Además, la Iglesia y los sectores conservadores en general eran también más proclives a Alemania, a la luz de los fuertes conflictos habidos entre el Estado republicano laico y la Iglesia en Francia. Y, por cierto, influía mucho también, en los diversos sectores, la postura de claro respaldo a Chile en la Guerra del Pacífico por parte de Alemania, cuyo gobierno bloqueó una postura europea en favor de Perú, promovida por Francia y el Reino Unido, e insinuada por Estados Unidos.
+
+En este contexto, se produjo la decisiva irrupción de Estados Unidos en la Primera Guerra Mundial el 7 de abril de 1917, la que fue precedida por la ruptura de relaciones diplomáticas con Alemania a comienzos de febrero, producto de que este país estableció “zonas de bloqueo” en las costas europeas, atribuyéndose la facultad de atacar con sus submarinos barcos mercantes, incluso de países neutrales. Además, el gobierno de Estados Unidos (de Woodrow Wilson), luego de su ruptura, en forma desusada y prepotente le envió comunicaciones a todas las cancillerías americanas inquiriendo que actitud adoptarían al respecto.
+
+El gobierno chileno le contestó que el país “ha definido su situación expresando al Imperio Alemán, en nota 8 del corriente que, a su juicio, dicha declaración importa una restricción de los derechos de los neutrales, que no podrá acatar, porque contraría principios desde antiguo consagrados en beneficio de los países ajenos a las contiendas armadas. Y porque, además, defiriendo (sic) a ella, se apartaría de la línea de estricta neutralidad que ha seguido durante el actual conflicto europeo” (*La Nación*; 10-2-1917). Es decir, reafirmó su neutralidad y sus vínculos diplomáticos con Alemania, sin perjuicio de su rechazo a la medida anunciada por ésta.
+
+El diario *La Nación* recién creado -fundado por el político liberal de izquierda Eliodoro Yáñez- se manifestó entusiastamente a favor de la reafirmación de la neutralidad expresada por el gobierno; y de modo muy crítico a Estados Unidos y Alemania: “La diversidad natural y comprensible de intereses en las dos Américas, no creará, hoy por hoy, lazos sólidos de unión (…) La política imperialista que ejercen los Estados Unidos (…) ha sido y será siempre una amenaza velada, en mayor o menor grado, para la integridad y con ello el poder de la América Latina, como ha sido también una amenaza para el poder y la integridad de los pueblos latinos de Europa, la política imperialista de los germanos (…) ¿Cuál podrá, así, ser la norma de conducta que deberá seguir el espíritu chileno en el conflicto que acaba de producirse? La más pura y legítima neutralidad” (Ibid.).
+
+A su vez, el conservador *El Diario Ilustrado*, alabó también la declaración chilena aunque demostrando su clara simpatía por Alemania: “No vamos por el momento, ni mucho menos, a suspender las relaciones diplomáticas con Alemania y sus aliadas (…) Seguimos, como antes, cultivando la mejor amistad con las naciones centrales que, de seguro, no verán en nuestra decisión ningún síntoma inamistoso, sino una divergencia de criterio en un importante tópico de derecho público” (9-2-1917). En cambio, *El Mercurio*, si bien aprobó formalmente la reafirmación de la neutralidad de la Cancillería, ¡se manifestó partidario de “secundar” la política de Estados Unidos!: “La acción de nuestra Cancillería (…) podría ser altamente eficaz para hallar la cooperación de todos los demás gobiernos de la América y secundar de este modo la acción más amplia que naturalmente corresponde a los Estados Unidos como la nación más poderosa entre los escasos estados neutrales que va dejando la vorágine de la gran guerra” (9-2-1917).
+
+Más tarde, a comienzos de abril, como producto de que un barco mercante estadounidense fue hundido por submarinos alemanes, Estados Unidos le declaró la guerra a Alemania, ¡y volvió a dirigir! “una nota circular a todas las Cancillerías de América pidiéndoles que fijaran en el acto su posición frente a esta actitud trascendental!” (Mario Barros Van Buren.- *Historia Diplomática de Chile 1541-1938*;  Edit. Andrés Bello, Santiago, 1990; p. 700). El gobierno chileno, sin perjuicio de manifestar su solidaridad con Estados Unidos frente a su dolorosa pérdida, reafirmó su neutralidad frente al conflicto.
+
+Frente a ello, las reacciones de los diversos sectores de opinión fue similar a las de febrero. Así, *El Diario Ilustrado *apoyó claramente la reafirmación de la neutralidad chilena: “No existen para nosotros los motivos especiales que han arrastrado a los Estados unidos a tomar parte en la contienda (…) El gobierno ha interpretado bien las ideas de la opinión pública. Un gobierno no puede comprometer a su país en una guerra, que siempre comportará grandes cargas y sacrificios, por simples sentimientos de solidaridad” (12-4-1917).
+
+*La Nación* incluso se manifestó partidario de efectuar un Congreso de países sudamericanos que buscara la neutralidad de todos ellos: “Hemos manifestado hasta la saciedad que Chile necesita mantenerse neutral. Creemos haber sido el diario que con más fuerza ha dado al concepto de neutralidad chilena su verdadero alcance, pues hemos dicho y sostenido que es indispensable que nuestra Cancillería se empeñe ante los demás países de América para que todos ellos se mantengan neutrales” (11-5-1917).
+
+A su vez *El Mercurio*, si bien se manifestó a favor de la postura gubernamental, la interpretó manifestando que “la opinión de nuestro Gobierno, sobre la actitud de Estados Unidos, fue de franca adhesión y puso de relieve la unidad completa de sentimientos en los anhelos de paz y en el propósito de defensa de los derechos amenazados”; y que “todo el mundo ha comprendido que esta fórmula de contestación no debilita las declaraciones anteriores, que nuestro Gobierno mantiene su protesta contra Alemania y participa siempre de los sentimientos que obligan a los Estados Unidos a dar el primer paso, la ruptura de las relaciones diplomáticas (sic) con aquella nación” (13-4-1917). Y más aún, en un artículo firmado por “Julian World”… aparecido en el mismo ejemplar, junto con hacer muy duras críticas a Alemania, se decía que “la reciente declaración de guerra de la gran República del norte cierra el círculo de hierro que jaquea a la Cuádruple Alianza presidida por Alemania y proclama definitivamente para las generaciones actuales y futuras, la naturaleza moral de la causa que sostienen los grupos de naciones en lucha” (Ibid.).
+
+Finalmente, la gran mayoría de los Estados latinoamericanos se inclinaron ante la presión estadounidense, declarándole también la guerra a las Potencias Centrales. Excepciones fueron, además de Chile, Argentina, México y Paraguay. Y en sus Memorias, el Secretario de Estado, Robert Lansing señaló “que ´contrarió mucho’ a Wilson la falta de apoyo de Chile y Argentina, porque ello impidió presentar un frente unido y sólido contra el ‘autocrático gobierno del Kaiser’” (Galvarino Gallardo.- *Panamericanismo*; Edit. Nascimento, Santiago, 1941; p. 83).
+
+[Felipe Portales](https://www.pressenza.com/es/author/felipe-portales/)
+
+---
+
+*Publicado originalmente en [Pressenza](https://www.pressenza.com/es/2026/12/estados-unidos-nunca-ha-sido-aliado-de-chile-xii/) el 12 de diciembre de 2026. Reproducido por Kitus bajo licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). El texto no fue modificado.*

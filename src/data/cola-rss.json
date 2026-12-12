@@ -1,5 +1,55 @@
 [
   {
+    "id": "pressenza-1flj6fr",
+    "titulo": "Estados Unidos nunca ha sido aliado de Chile (XII)",
+    "resumen": "El gobierno chileno fijó claramente su neutralidad una vez que se desató la Primera Guerra Mundial en agosto de 1914, ya que sus sectores dirigentes tenían estrechos lazos históricos con las tres principales potencias europeas en…",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/estados-unidos-nunca-ha-sido-aliado-de-chile-xii/",
+    "fecha": "2026-12-12T03:26:20.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-tbp0dh",
+    "titulo": "La guerra autónoma deshumaniza tanto a la víctima como al verdugo",
+    "resumen": "No solo le quitamos humanidad al enemigo. Ahora le sacamos la culpa y la responsabilidad a quien mata. Y le llamamos progreso.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-guerra-autonoma-deshumaniza-tanto-a-la-victima-como-al-verdugo/",
+    "fecha": "2026-12-12T02:59:25.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-qu5pap",
+    "titulo": "Veinticinco años imaginando otra forma de vivir: la Red Renta Básica y el camino hacia un derecho universal",
+    "resumen": "A un cuarto de siglo de su fundación, la Red Renta Básica hace balance de su trayectoria en un momento crítico: tras la oportunidad perdida por el ciclo progresista y ante la nueva ofensiva reaccionaria tras el 29-N, la exigencia de una…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/veinticinco-anos-imaginando-otra-forma-de-vivir-la-red-renta-basica-y-el-camino-hacia-un-derecho-universal/",
+    "fecha": "2026-12-11T19:36:36.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-r9a64a",
+    "titulo": "Derechos humanos: la libertad de construir el futuro",
+    "resumen": "En el 78.º aniversario de la Declaración Universal de los Derechos Humanos, la Mesa de Derechos Humanos del Foro Humanista Mundial propuso una reflexión sobre los desafíos del presente y la construcción de nuevos derechos, desde una…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/derechos-humanos-la-libertad-de-construir-el-futuro/",
+    "fecha": "2026-12-11T19:27:55.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "agencia-tierra-viva-1uazgu2",
+    "titulo": "Inteligencia Artificial y data center: menos agua y más extractivismo",
+    "resumen": "Como si faltaran pocos conflictos ambientales en la historia de Chubut, el gobierno de Ignacio Torres acaba de agregar otro. Anunció que Trelew será la sede de un megacentro de datos de categoría mundial. El 30 de julio se reunió en la…",
+    "seccion": "derechos",
+    "medio": "Agencia Tierra Viva",
+    "enlace": "https://agenciatierraviva.com.ar/inteligencia-artificial-y-data-center-menos-agua-y-mas-extractivismo/",
+    "fecha": "2026-12-11T17:10:49.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-e1h7ks",
     "titulo": "Mientras Rusia trata de manipular la información, sociedad civil local enseñando a los armenios a desenvolverse con los medios",
     "resumen": "Un grupo de periodistas y activistas creó «Verify This», plataforma en la los usuarios pueden encontrar información confiable.",
@@ -1147,56 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/los-margenes-record-de-las-refinerias-no-traeran-mas-refinerias-el-gasoleo-seguira-caro-en-2027-296992",
     "fecha": "2026-11-30T16:49:30.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-16db8yi",
-    "titulo": "El reto de refrigerar los centros de datos que alimentan a la inteligencia artificial",
-    "resumen": "Cada vez que compartimos una fotografía en redes sociales, realizamos una búsqueda en Google o interactuamos con ChatGPT, ponemos en funcionamiento centros de datos remotos que requieren grandes cantidades de…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/el-reto-de-refrigerar-los-centros-de-datos-que-alimentan-a-la-inteligencia-artificial-296422",
-    "fecha": "2026-11-30T16:45:43.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-10ipi2v",
-    "titulo": "Las elecciones en clase de Historia: contextos y procesos, claves de la ciudadanía crítica",
-    "resumen": "La formación ciudadana(https://dialnet.unirioja.es/servlet/libro?codigo=866077)“ (también llamada \"educación cívica” o “educación para la ciudadanía”) es imprescindible para una sociedad respetuosa y responsable con sus derechos y…",
-    "seccion": "cultura",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/las-elecciones-en-clase-de-historia-contextos-y-procesos-claves-de-la-ciudadania-critica-297459",
-    "fecha": "2026-11-30T11:28:43.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1kdi54c",
-    "titulo": "La conversación docente: aprender con las elecciones",
-    "resumen": "Terminaron las votaciones, pero el proceso electoral continúa. Se ultiman los recuentos, se analizan los resultados, se negocian pactos. Las elecciones se siguen colando en las aulas. En La Selección del 16 de…",
-    "seccion": "politica",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/la-conversacion-docente-aprender-con-las-elecciones-297856",
-    "fecha": "2026-11-30T10:45:05.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1i9wijz",
-    "titulo": "¿Pueden los huertos escolares regenerativos reforzar la seguridad alimentaria en Camerún?",
-    "resumen": "Los huertos escolares están ayudando a aliviar la inseguridad alimentaria, y además brindan oportunidades de aprendizaje y empoderan a los miembros de la comunidad",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/30/pueden-los-huertos-escolares-regenerativos-reforzar-la-seguridad-alimentaria-en-camerun/",
-    "fecha": "2026-11-30T07:00:19.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1x8wyxr",
-    "titulo": "Carta de prisionero político azerbaiyano revela mortales consecuencias del silencio",
-    "resumen": "La actitud de la administración de Trump de hacer la vista gorda ante las graves violaciones de los derechos humanos en Azerbaiyán es mortal para presos políticos",
-    "seccion": "derechos",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/11/30/carta-de-prisionero-politico-azerbaiyano-revela-mortales-consecuencias-del-silencio/",
-    "fecha": "2026-11-30T06:00:10.000Z",
     "estado": "pendiente"
   }
 ]
