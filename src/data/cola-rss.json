@@ -1,5 +1,35 @@
 [
   {
+    "id": "global-voices-1a0owp3",
+    "titulo": "Recientes protestas en Albania generan declaraciones engañosas que trascienden fronteras y pantallas",
+    "resumen": "Distinguimos la realidad en las calles de Tirana y la ficción viral durante protestas juveniles en Albania",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/13/recientes-protestas-en-albania-generan-declaraciones-enganosas-que-trascienden-fronteras-y-pantallas/",
+    "fecha": "2026-12-13T06:00:55.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1ic9qab",
+    "titulo": "La barbarie avanza en círculos y en cada ciclo hay por donde romper y salir",
+    "resumen": "No te traigo un mapa, te traigo una cerilla",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-barbarie-avanza-en-circulos-y-en-cada-ciclo-hay-por-donde-romper-y-salir/",
+    "fecha": "2026-12-12T23:47:50.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-iczcyr",
+    "titulo": "“1959, el triunfo de la osadía revolucionaria”",
+    "resumen": "Panel “1959, el triunfo de la osadía revolucionaria” en Santa Clara.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/1959-el-triunfo-de-la-osadia-revolucionaria/",
+    "fecha": "2026-12-12T19:04:15.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1v27i4s",
     "titulo": "Recuerdo y futuro de Laura Rodríguez",
     "resumen": "Parque por la Paz Villa Grimaldi, 10 de diciembre de 2026",
@@ -1167,36 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/12/01/trinbagoense-jason-jones-obtiene-sentencia-historica-del-consejo-privado-que-declara-inconstitucionales-leyes-contra-la-sodomia/",
     "fecha": "2026-12-01T07:00:55.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-zesmeg",
-    "titulo": "Mujeres nigerinas pierden sus derechos incluso antes de llegar a un juzgado",
-    "resumen": "Las mujeres de Níger tienen dificultades para ejercer sus derechos en disputas sobre la tierra, la herencia y la custodia de los hijos",
-    "seccion": "derechos",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/01/mujeres-nigerinas-pierden-sus-derechos-incluso-antes-de-llegar-a-un-juzgado/",
-    "fecha": "2026-12-01T06:00:36.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-jfkadx",
-    "titulo": "Perú: Estado destina solo dos soles por persona para casos de contaminación por metales tóxicos",
-    "resumen": "Y con riesgo de desactivar el PEM.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/peru-estado-destina-solo-dos-soles-por-persona-para-casos-de-contaminacion-por-metales-toxicos/",
-    "fecha": "2026-12-01T04:22:28.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-v4whmx",
-    "titulo": "El genocidio debe parar ya. por una palestina libre",
-    "resumen": "EL GENOCIDIO DEBE PARAR YA. POR UNA PALESTINA LIBRE.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/el-genocidio-debe-parar-ya-por-una-palestina-libre/",
-    "fecha": "2026-12-01T02:22:27.000Z",
     "estado": "pendiente"
   }
 ]
