@@ -1,5 +1,45 @@
 [
   {
+    "id": "pressenza-tq67we",
+    "titulo": "Se presentó el libro “El nacimiento del círculo de fuego”",
+    "resumen": "El evento tuvo lugar en la ciudad de Mar del Plata, Argentina. El autor Jorge Nuñez Arzuaga, el editor Ricardo Martín y el prologuista Carlos Pérez de Villarreal dieron una charla pública. A lo largo de dieciséis relatos, el libro aborda…",
+    "seccion": "cultura",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/se-presento-el-libro-el-nacimiento-del-circulo-de-fuego/",
+    "fecha": "2026-12-13T21:50:38.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-n64wtt",
+    "titulo": "Entrevista a Federico Soria tras su paso por la ONU: «Esta es una historia con final abierto»",
+    "resumen": "Pressenza: Estamos entrevistando a Federico Soria, quien hace muy poco ha estado en las Naciones Unidas. Queríamos preguntarte, Federico, qué impacto tuvo en vos este viaje y qué es lo más importante que querés destacar. Felicitaciones por…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/entrevista-a-federico-soria-tras-su-paso-por-la-onu-esta-es-una-historia-con-final-abierto/",
+    "fecha": "2026-12-13T13:03:02.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1c4irnt",
+    "titulo": "La independencia del Perú fue un «juego de tronos» de las potencias",
+    "resumen": "- En su nuevo libro, el escritor y cineasta Augusto Tamayo analiza cómo la rivalidad entre España y Gran Bretaña, los intereses económicos, las aspiraciones individuales y el endeudamiento externo condicionaron el nacimiento de la…",
+    "seccion": "cultura",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-independencia-del-peru-fue-un-juego-de-tronos-de-las-potencias/",
+    "fecha": "2026-12-13T12:45:33.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1x21m0o",
+    "titulo": "[Perú] «Augustito en Arequipa»: un viaje familiar que se convierte en una aventura literaria para niños",
+    "resumen": "El reconocido cineasta peruano Augusto Tamayo y la destacada productora Nathalie Hendrinkx presentan un libro infantil inspirado en un viaje realizado junto a su pequeño hijo, que invita a descubrir el Perú, estimular la imaginación y…",
+    "seccion": "cultura",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/peru-augustito-en-arequipa-un-viaje-familiar-que-se-convierte-en-una-aventura-literaria-para-ninos/",
+    "fecha": "2026-12-13T12:40:42.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-1a0owp3",
     "titulo": "Recientes protestas en Albania generan declaraciones engañosas que trascienden fronteras y pantallas",
     "resumen": "Distinguimos la realidad en las calles de Tirana y la ficción viral durante protestas juveniles en Albania",
@@ -1157,46 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/la-burla-de-las-encuestas-electorales/",
     "fecha": "2026-12-01T14:21:13.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-1qqh6x3",
-    "titulo": "El campo que produce alimentos y siembra futuro",
-    "resumen": "La Unión de Trabajadores y Trabajadoras de la Tierra (UTT) cerró el año con una exposición en la que mostró que la “innovación nace de la tierra” que trabaja la agricultura campesina, indígena y familiar. El predio de la sede de la…",
-    "seccion": "economia",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/el-campo-que-produce-alimentos-y-siembra-futuro/",
-    "fecha": "2026-12-01T13:47:19.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "dialogue-earth-1mo8z04",
-    "titulo": "Mesa redonda: El próximo líder de la ONU debe poner a la acción climática en el centro de la seguridad económica",
-    "resumen": "El 31 de diciembre, António Guterres dejará su cargo como secretario general de las Naciones Unidas, tras una década de ser uno de los líderes más activos en la lucha contra la crisis climática. Aún no está claro quién lo reemplazará.",
-    "seccion": "derechos",
-    "medio": "Dialogue Earth",
-    "enlace": "https://dialogue.earth/es/clima/mesa-redonda-secretario-general-onu-accion-climatica-centro-seguridad-economica/",
-    "fecha": "2026-12-01T11:20:25.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-6n818j",
-    "titulo": "«Cartas cruzadas»",
-    "resumen": "Poemario inédito:Los mil silencios.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/cartas-cruzadas/",
-    "fecha": "2026-12-01T07:04:57.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1atofit",
-    "titulo": "Trinbagoense Jason Jones obtiene sentencia histórica del Consejo Privado que declara inconstitucionales «leyes contra la sodomía»",
-    "resumen": "Por fin, la ley se puso al nivel de la dignidad humana fundamental.",
-    "seccion": "politica",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/01/trinbagoense-jason-jones-obtiene-sentencia-historica-del-consejo-privado-que-declara-inconstitucionales-leyes-contra-la-sodomia/",
-    "fecha": "2026-12-01T07:00:55.000Z",
     "estado": "pendiente"
   }
 ]
