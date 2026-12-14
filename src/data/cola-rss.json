@@ -1,5 +1,45 @@
 [
   {
+    "id": "the-conversation-espana-s4qb71",
+    "titulo": "La conversación docente: ¿por qué nos cuesta escribir?",
+    "resumen": "“Una redacción sobre las vacaciones”; “Un cuento basado en lo que ves en la ilustración”; “Una descripción de tu juguete favorito”… Los temas para un ejercicio de escritura escolar son infinitos y todo el que se ha enfrentado a una sabe…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/la-conversacion-docente-por-que-nos-cuesta-escribir-296636",
+    "fecha": "2026-12-14T10:09:46.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1qbgd9q",
+    "titulo": "Cecilia Rikap: “Todos somos parte del capitalismo digital, pero las decisiones no son democráticas”",
+    "resumen": "En ‘Teoría de la dependencia digital’ (Caja Negra, 2026), la profesora e investigadora Cecilia Rikap explica de forma pedagógica qué es la inteligencia artificial y cómo opera. Escrito con el propósito de que pueda leerlo cualquier persona…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/cecilia-rikap-todos-somos-parte-del-capitalismo-digital-pero-las-decisiones-no-son-democraticas-299040",
+    "fecha": "2026-12-14T06:03:43.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1dtjuav",
+    "titulo": "Juristas extranjeros que desafiaron al franquismo por sus abusos contra los derechos humanos",
+    "resumen": "En 1955, solo diez años después del final de la II Guerra Mundial y de la derrota de los países fascistas que habían apoyado al régimen franquista de España, este lograba ingresar en la Organización de las Naciones…",
+    "seccion": "derechos",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/juristas-extranjeros-que-desafiaron-al-franquismo-por-sus-abusos-contra-los-derechos-humanos-292934",
+    "fecha": "2026-12-14T06:01:10.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1lwdnjr",
+    "titulo": "“¿Quién responderá?”: Joshua Wong, encarcelado activista prodemocracia de Hong Kong teme ser olvidado tras una sentencia de 10 años",
+    "resumen": "El activista admite que su estado mental se ha visto afectado negativamente por el aumento de la pena a 10 años",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/14/quien-respondera-joshua-wong-encarcelado-activista-prodemocracia-de-hong-kong-teme-ser-olvidado-tras-una-sentencia-de-10-anos/",
+    "fecha": "2026-12-14T06:00:15.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-tq67we",
     "titulo": "Se presentó el libro “El nacimiento del círculo de fuego”",
     "resumen": "El evento tuvo lugar en la ciudad de Mar del Plata, Argentina. El autor Jorge Nuñez Arzuaga, el editor Ricardo Martín y el prologuista Carlos Pérez de Villarreal dieron una charla pública. A lo largo de dieciséis relatos, el libro aborda…",
@@ -1157,46 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/europa-tiene-responsabilidades-en-el-exodo-africano/",
     "fecha": "2026-12-01T18:42:11.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-10hu9tb",
-    "titulo": "¿A qué edad se empieza a ser “mayor”? Los prejuicios que limitan a toda una generación",
-    "resumen": "Cuando hablamos de las personas mayores, solemos hacerlo como si la edad determinara lo que pueden llevar a cabo. Damos por hecho que envejecer significa perder capacidades o dejar atrás ilusiones. Y, casi sin darnos cuenta, acabamos…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/a-que-edad-se-empieza-a-ser-mayor-los-prejuicios-que-limitan-a-toda-una-generacion-296361",
-    "fecha": "2026-12-01T17:30:38.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1wclwvz",
-    "titulo": "¿Qué puede hacer el arte ‘en’ el sida?: cuerpos que recuerdan, prácticas que resisten",
-    "resumen": "En 1992, un año antes de su muerte, el artista cordobés Pepe Espaliú recorrió las calles de San Sebastián y Madrid llevado en brazos. No era un acto inocuo. La performance, denominada…",
-    "seccion": "cultura",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/que-puede-hacer-el-arte-en-el-sida-cuerpos-que-recuerdan-practicas-que-resisten-297777",
-    "fecha": "2026-12-01T17:26:01.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1bhb1jx",
-    "titulo": "Med Emre: nadie quiere un barco panza arriba (y cargado de gasóleo) en su puerto",
-    "resumen": "El Med Emre no está en el fondo del mar. Flota quilla al sol y será remolcado así hasta el puerto de…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/med-emre-nadie-quiere-un-barco-panza-arriba-y-cargado-de-gasoleo-en-su-puerto-298017",
-    "fecha": "2026-12-01T17:17:54.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-x8sb8m",
-    "titulo": "La burla de las encuestas electorales",
-    "resumen": "por Raúl Tejeros González",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-burla-de-las-encuestas-electorales/",
-    "fecha": "2026-12-01T14:21:13.000Z",
     "estado": "pendiente"
   }
 ]
