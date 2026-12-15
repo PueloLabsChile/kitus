@@ -1,5 +1,95 @@
 [
   {
+    "id": "global-voices-2dgi4s",
+    "titulo": "¿Qué vendrá después del autoritarismo en red?",
+    "resumen": "Los colaboradores de la sección «Spotlight» de octubre analizaron diversos contextos políticos, económicos y geográficos",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/15/que-vendra-despues-del-autoritarismo-en-red/",
+    "fecha": "2026-12-15T06:00:00.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1wtlve7",
+    "titulo": "La buena conversación se extrañará",
+    "resumen": "Los temas para mantener una conversación son diversos, para poder mantener una retroalimentación constante se requiere hacer preguntas cómodas para las partes presentes y que invite a revelar opiniones que callamos, que no contrastamos ni…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-buena-conversacion-se-extranara/",
+    "fecha": "2026-12-15T03:23:05.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-zi16lx",
+    "titulo": "Perú: Juristas de Iberoamérica respaldan a Roberto Sánchez y exigen garantías para la oposición peruana",
+    "resumen": "Durante el XI Encuentro del Grupo de Puebla, el Consejo Latinoamericano de Justicia y Democracia manifestó su preocupación por la politización de la justicia peruana.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/peru-juristas-de-iberoamerica-respaldan-a-roberto-sanchez-y-exigen-garantias-para-la-oposicion-peruana/",
+    "fecha": "2026-12-15T02:41:44.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-w9dfoi",
+    "titulo": "Control corporativo de las semillas amenaza autonomía de agricultores en Bolivia",
+    "resumen": "Por qué la conservación de las semillas tradicionales es esencial para proteger la soberanía alimentaria y las comunidades rurales",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/15/control-corporativo-de-las-semillas-amenaza-autonomia-de-agricultores-en-bolivia/",
+    "fecha": "2026-12-15T01:00:09.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-161vwg8",
+    "titulo": "Los derechos humanos del futuro y el futuro de los derechos humanos",
+    "resumen": "El reciente 10 de diciembre, con motivo de la celebración del Día Internacional de los Derechos Humanos, la Mesa temática homónima del Foro Humanista Mundial invitó a ponentes de diversos países a participar de un debate urgente: «Los…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/los-derechos-humanos-del-futuro-y-el-futuro-de-los-derechos-humanos/",
+    "fecha": "2026-12-14T23:31:17.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-x0m5pa",
+    "titulo": "MCTSA: Es el Estado el que viola los Derechos Humanos",
+    "resumen": "Con esta consigna el Movimiento Contra la Tortura Sebastián Acevedo interpeló a la ciudadanía y a los poderes del Estado en el marco de la conmemoración del Día Internacional de los Derechos Humanos, durante una acción realizada el pasado…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/mctsa-es-el-estado-el-que-viola-los-derechos-humanos/",
+    "fecha": "2026-12-14T23:16:06.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1h8bcce",
+    "titulo": "‘Habla, pueblo, habla’: medio siglo de la banda sonora de la ley que desmontaba el franquismo",
+    "resumen": "El 15 de diciembre de 1976 el pueblo español votó en referéndum la Ley para la Reforma Política(https://www.boe.es/buscar/doc.php?id=BOE-A-1977-165) del Gobierno de Adolfo Suárez. Casi un mes antes la habían aprobado con holgura las Cortes…",
+    "seccion": "politica",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/habla-pueblo-habla-medio-siglo-de-la-banda-sonora-de-la-ley-que-desmontaba-el-franquismo-298829",
+    "fecha": "2026-12-14T17:24:34.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-15cn7qz",
+    "titulo": "Los adolescentes duermen poco: ¿cómo podemos ayudarles a conciliar el sueño?",
+    "resumen": "“Apaga ya el ordenador, que mañana hay clase”. “Un momento, que estoy terminando”. La conversación se repite en muchas casas: los padres miran la hora y el adolescente insiste en que todavía no tiene sueño. El móvil o el ordenador…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/los-adolescentes-duermen-poco-como-podemos-ayudarles-a-conciliar-el-sueno-293743",
+    "fecha": "2026-12-14T17:16:54.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1qnkcex",
+    "titulo": "La agricultura regenerativa puede dejar de ser una excepción y convertirse en un modelo viable",
+    "resumen": "La agricultura regenerativa funciona: los datos lo corroboran(https://doi.org/10.1016/j.agsy.2026.104969). Si bien es habitual que la agricultura mida su productividad en toneladas por hectárea, los agroecosistemas producen mucho más que…",
+    "seccion": "derechos",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/la-agricultura-regenerativa-puede-dejar-de-ser-una-excepcion-y-convertirse-en-un-modelo-viable-294752",
+    "fecha": "2026-12-14T17:15:36.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "the-conversation-espana-s4qb71",
     "titulo": "La conversación docente: ¿por qué nos cuesta escribir?",
     "resumen": "“Una redacción sobre las vacaciones”; “Un cuento basado en lo que ves en la ilustración”; “Una descripción de tu juguete favorito”… Los temas para un ejercicio de escritura escolar son infinitos y todo el que se ha enfrentado a una sabe…",
@@ -1107,96 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/la-red-de-ecologia-social-economia-y-cambio-climatico-presente-en-la-vi-asamblea-del-foro-humanista-mundial-fhm/",
     "fecha": "2026-12-02T15:44:36.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1yxnap4",
-    "titulo": "¿Qué dice nuestro Spotify Wrapped de nosotros?",
-    "resumen": "Un año más, la plataforma digital Spotify lanza el resumen anual personalizado(https://www.spotify.com/es/wrapped/) para cada uno de sus usuarios. En él nos ofrece información sobre los minutos de escucha, nuestros artistas predilectos…",
-    "seccion": "cultura",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/que-dice-nuestro-spotify-wrapped-de-nosotros-296478",
-    "fecha": "2026-12-02T13:33:59.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-bo5ta8",
-    "titulo": "Los astrónomos presentan el mapa tridimensional más preciso de la Vía Láctea",
-    "resumen": "Nuestra galaxia, la Vía Láctea, que alberga más de 100 000 millones de estrellas y un billón de planetas, surgió del ardiente Big Bang(https://theconversation.com/que-habia-antes-del-big-bang-226971) hace más de 13 000 millones de años…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/los-astronomos-presentan-el-mapa-tridimensional-mas-preciso-de-la-via-lactea-298149",
-    "fecha": "2026-12-02T11:08:01.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-r2cm53",
-    "titulo": "La ‘gitanofobia’ es siempre el primer paso hacia la catástrofe de la civilización humana",
-    "resumen": "El Villaggio delle Rose el «Pueblo de las Rosas», fue desalojado el pasado 23 de noviembre. El lugar había nacido al amparo de una autorización del Ayuntamiento de Milán de 1999 y acogía a familias rom 2, muchas de ellas procedentes de…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-gitanofobia-es-siempre-el-primer-paso-hacia-la-catastrofe-de-la-civilizacion-humana/",
-    "fecha": "2026-12-02T10:52:25.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-sduwii",
-    "titulo": "Warren Buffett, un gigante del mundo de las inversiones, predicó el poder de la paciencia en los mercados",
-    "resumen": "Warren Buffett, el legendario inversor y presidente del conglomerado Berkshire Hathaway, ha fallecido a los 96 años.",
-    "seccion": "politica",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/warren-buffett-un-gigante-del-mundo-de-las-inversiones-predico-el-poder-de-la-paciencia-en-los-mercados-298146",
-    "fecha": "2026-12-02T09:17:39.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-45q24y",
-    "titulo": "Rompiendo el silencio: el recorrido de Pratishta desde el abuso en la infancia hasta la defensa de los derechos",
-    "resumen": "En el sur de Asia, las sobrevivientes de abuso sexual y físico suelen ser objeto de juicios y estigmatización",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/02/rompiendo-el-silencio-el-recorrido-de-pratishta-desde-el-abuso-en-la-infancia-hasta-la-defensa-de-los-derechos/",
-    "fecha": "2026-12-02T07:00:58.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1elno1z",
-    "titulo": "En Kosovo, nueva aplicación permite informar al Gobierno los problemas rápido y fácil",
-    "resumen": "Reducirá la burocracia que afecta a las instituciones estatales",
-    "seccion": "politica",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/02/en-kosovo-nueva-aplicacion-permite-informar-problemas-al-gobierno-rapido-y-facil/",
-    "fecha": "2026-12-02T06:00:07.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-k1x0uy",
-    "titulo": "María Elena Santolaya presenta Casi una historia, una novela sobre el amor, la enfermedad y la esperanza",
-    "resumen": "Ambientada en los años 30 y 40 del siglo XX, la nueva obra de la escritora chilena, publicada por Editorial Forja, entrelaza historias de amor, conflictos familiares y tuberculosis en una trama donde el dolor y la muerte conviven con la…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/maria-elena-santolaya-presenta-casi-una-historia-una-novela-sobre-el-amor-la-enfermedad-y-la-esperanza/",
-    "fecha": "2026-12-02T01:39:58.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1sd86to",
-    "titulo": "Everest: el cementerio más alto del mundo",
-    "resumen": "A 8.848,86 metros sobre el nivel del mar, donde la Tierra parece encontrarse con el cielo, el ser humano ha dejado una de las huellas más contradictorias de su existencia.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/everest-el-cementerio-mas-alto-del-mundo/",
-    "fecha": "2026-12-02T01:30:33.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-qqvopo",
-    "titulo": "Europa tiene responsabilidades en el éxodo africano",
-    "resumen": "Esquilman sus mares, explotan sus recursos, contribuyen a agravar sus desigualdades y permanecen indiferentes ante sus guerras y su pobreza. Después, cuando quienes han perdido sus medios de vida llegan a nuestras costas buscando…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/europa-tiene-responsabilidades-en-el-exodo-africano/",
-    "fecha": "2026-12-01T18:42:11.000Z",
     "estado": "pendiente"
   }
 ]
