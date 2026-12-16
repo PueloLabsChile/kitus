@@ -1,5 +1,85 @@
 [
   {
+    "id": "pressenza-1w4za5y",
+    "titulo": "¿Por qué hay tanta corrupción y poder de la delincuencia organizada en México?",
+    "resumen": "Pues es “elemental, Watson!”. Porque ese poder se ha ido creando con los años y es difícil erradicarlo de un día para otro, pero los gobiernos de la 4°Transformación han logrado mucho.",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/por-que-hay-tanta-corrupcion-y-poder-de-la-delincuencia-organizada-en-mexico/",
+    "fecha": "2026-12-15T20:30:51.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-11b0eow",
+    "titulo": "Derechos Humanos como “brújulas morales”",
+    "resumen": "La invitación tacita para compartir historias sobre cómo son vividos los derechos humanos en el cuotidiano, vuelven a situarse en el centro del debate global con el tema del 10 de diciembre, Día de los Derechos Humanos. La existencia de…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/derechos-humanos-como-brujulas-morales/",
+    "fecha": "2026-12-15T20:13:48.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-kq3ohh",
+    "titulo": "¿Armas u hospitales? ¿En qué invertimos los recursos de la humanidad?",
+    "resumen": "Desde REHUNO Salud nos hacemos eco permanente de un párrafo escrito por Silo en una de sus “Cartas a mis Amigos” que dice:",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/armas-u-hospitales-en-que-invertimos-los-recursos-de-la-humanidad/",
+    "fecha": "2026-12-15T20:10:42.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-7o2x0u",
+    "titulo": "Milei con apoyo de Trump… pero no de empresarios y trabajadores argentinos",
+    "resumen": "Quizá por presiones desde Washington, los discursos más duros del gobierno libertario argentino van dejando paso a la moderación. La explicación es simple: difícilmente podría Javier Milei sostener frentes abiertos con los grupos…",
+    "seccion": "economia",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/milei-con-apoyo-de-trump-pero-no-de-empresarios-y-trabajadores-argentinos/",
+    "fecha": "2026-12-15T18:59:08.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1uefmz0",
+    "titulo": "Cuando los algoritmos evalúan a los científicos, ¿quién garantiza su fiabilidad?",
+    "resumen": "Cada vez confiamos más en los algoritmos para evaluar la ciencia. Los utilizamos para identificar a los investigadores más influyentes, comparar universidades, distribuir recursos o elaborar rankings que evalúan el impacto científico de…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/cuando-los-algoritmos-evaluan-a-los-cientificos-quien-garantiza-su-fiabilidad-295625",
+    "fecha": "2026-12-15T16:50:53.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1i067uk",
+    "titulo": "Desde Babilonia a América, los mapas delatan nuestra visión del mundo",
+    "resumen": "“Me han dicho que hay gente a la que no le gustan los mapas, pero lo encuentro difícil de creer”, dijo Robert Louis Stevenson(https://www.lib.uchicago.edu/efts/ARTFL/mark/talks/COCH2002/mapping/stephenson.html) hace un siglo y medio. Su…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/desde-babilonia-a-america-los-mapas-delatan-nuestra-vision-del-mundo-296853",
+    "fecha": "2026-12-15T16:50:28.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-74pj94",
+    "titulo": "¿Tiene sentido que los estudiantes puntúen a sus docentes? Cómo evaluar la calidad de la enseñanza universitaria",
+    "resumen": "Cada cuatrimestre, la mayoría de los estudiantes universitarios reciben cuestionarios anónimos en los que evaluar tanto cada asignatura que ha cursado como al docente que la ha impartido: ¿ha aportado material adecuado? ¿Ha fomentado el…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/tiene-sentido-que-los-estudiantes-puntuen-a-sus-docentes-como-evaluar-la-calidad-de-la-ensenanza-universitaria-297422",
+    "fecha": "2026-12-15T16:49:23.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "dialogue-earth-1w3af0o",
+    "titulo": "Siete historias que nos enorgullece haber contado en 2026",
+    "resumen": "¿Qué significa el calor extremo para los niños que sueñan con convertirse en futbolistas profesionales en América Latina? ¿Qué sucede cuando las personas desplazadas, supuestamente por motivos de conservación, ya no pueden cultivar…",
+    "seccion": "internacional",
+    "medio": "Dialogue Earth",
+    "enlace": "https://dialogue.earth/es/clima/dialogue-earth-siete-historias-enorgullece-haber-contado-2026/",
+    "fecha": "2026-12-15T14:46:08.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-2dgi4s",
     "titulo": "¿Qué vendrá después del autoritarismo en red?",
     "resumen": "Los colaboradores de la sección «Spotlight» de octubre analizaron diversos contextos políticos, económicos y geográficos",
@@ -1117,86 +1197,6 @@
     "medio": "Dialogue Earth",
     "enlace": "https://dialogue.earth/es/bosques/destino-desconocido-demorada-construccion-carretera-amazonia-boliviana/",
     "fecha": "2026-12-03T15:32:26.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-q0v6d",
-    "titulo": "Un gobierno que gasta 1,5 billones de dólares para la guerra en cambio no encuentra recursos para proteger a sus hijos",
-    "resumen": "Mientras Estados Unidos destina decenas de miles de millones de dólares a operaciones militares en el extranjero, las familias afectadas por los tiroteos escolares siguen luchando por obtener respuestas, rendición de cuentas y apoyo en…",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/un-gobierno-que-gasta-15-billones-de-dolares-para-la-guerra-en-cambio-no-encuentra-recursos-para-proteger-a-sus-hijos/",
-    "fecha": "2026-12-03T14:36:07.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1nucivk",
-    "titulo": "‘Walid Daqqa’: de la novela juvenil al valor de los nacimientos",
-    "resumen": "El pasado domingo 22 de noviembre, en el ‘Circolo Arci «Forme Canoniche»‘ (via Maestra, 53, en Pino d’Asti), —la antigua casa rectoral del pueblo, reconvertida en centro cultural y conocida como «la Canonica»—; se celebró un encuentro de…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/walid-daqqa-de-la-novela-juvenil-al-valor-de-los-nacimientos/",
-    "fecha": "2026-12-03T13:46:40.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-k60e47",
-    "titulo": "La diplomacia bielorrusa sitúa a Minsk en el centro de un gran acuerdo en Europa",
-    "resumen": "La diplomacia bielorrusa, mediante sus contactos públicos con Polonia y el que, según se ha informado, mantiene con Lituania, busca que ambos países veten la prórroga de las sanciones de la UE o que, al menos, se abran algunas excepciones…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-diplomacia-bielorrusa-situa-a-minsk-en-el-centro-de-un-gran-acuerdo-en-europa/",
-    "fecha": "2026-12-03T12:39:09.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-13dxuv9",
-    "titulo": "El agronegocio y la costumbre de envenenar: murió un joven por intoxicación en provincia de Buenos Aires",
-    "resumen": "Elías Fleitas falleció luego de una grave intoxicación. Tenía 18 años, vivía en la localidad bonaerense de Ayacucho, se encontraba en estado de vulnerabilidad social y vivía en parte de la venta de elementos de plásticos, entre ellos de…",
-    "seccion": "internacional",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/el-agronegocio-y-la-costumbre-de-envenenar-murio-un-joven-por-intoxicacion-en-provincia-de-buenos-aires/",
-    "fecha": "2026-12-03T10:08:33.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-c2bp0g",
-    "titulo": "Un chatbot de IA puede explicarte tus derechos, pero ¿puede hacer justicia?",
-    "resumen": "Poder acceder a la información no equivale a obtener justicia",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/03/un-chatbot-de-ia-puede-explicarte-tus-derechos-pero-puede-hacer-justicia/",
-    "fecha": "2026-12-03T07:00:32.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1proves",
-    "titulo": "Gigantes tecnológicos, IA y la expansión silenciosa de la vigilancia digital en Nigeria",
-    "resumen": "¿Cuánto controlamos nuestra información personal en un mundo cada vez más moldeado por la IA?",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/03/gigantes-tecnologicos-ia-y-la-expansion-silenciosa-de-la-vigilancia-digital-en-nigeria/",
-    "fecha": "2026-12-03T06:00:39.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-izhcwo",
-    "titulo": "La escuela como territorio de protección y resistencia.",
-    "resumen": "Por Rodrigo Muñoz C., antropólogo.",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-escuela-como-territorio-de-proteccion-y-resistencia/",
-    "fecha": "2026-12-03T03:56:40.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-11bi7jh",
-    "titulo": "La Red de Ecología social, economía y cambio climático presente en la VI Asamblea del Foro Humanista Mundial – FHM",
-    "resumen": "Los días 28 y 29 de noviembre la Red que impulsa la Mesa de Ecología de Ecología social y cambio climático del FHM participó de la Asamblea del VI FHM convocada bajo el lema: “Abrir el Futuro, el cambio es posible y depende de la acción…",
-    "seccion": "economia",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-red-de-ecologia-social-economia-y-cambio-climatico-presente-en-la-vi-asamblea-del-foro-humanista-mundial-fhm/",
-    "fecha": "2026-12-02T15:44:36.000Z",
     "estado": "pendiente"
   }
 ]
