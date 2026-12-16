@@ -1,5 +1,45 @@
 [
   {
+    "id": "the-conversation-espana-1aacyuk",
+    "titulo": "Should you save the best for last? Not always, according to psychology",
+    "resumen": "Anyone who has ever tried to organise a group trip will recognise the challenge: how do you keep everyone happy and engaged from start to finish? Let’s say you’re going to Barcelona. Do you kick things off with a blockbuster like the…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/should-you-save-the-best-for-last-not-always-according-to-psychology-297944",
+    "fecha": "2026-12-16T12:33:26.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-x065e3",
+    "titulo": "Crowdfunding hype vs expert opinion: who really spots the winning startups?",
+    "resumen": "Imagine two companies asking people to invest through a crowdfunding platform. One attracts money very quickly. The other grows more slowly, but receives a better score from a panel of experts..",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/crowdfunding-hype-vs-expert-opinion-who-really-spots-the-winning-startups-297785",
+    "fecha": "2026-12-16T12:21:00.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "agencia-tierra-viva-1pgd88d",
+    "titulo": "La reserva natural Boca de las Sierras en riesgo: el Ministerio de Defensa avanza sobre un espacio comunitario",
+    "resumen": "Las sierras llevan millones de años ahí, mucho antes de que existieran las fábricas, las leyes y los límites administrativos. Hoy, el futuro de 541 hectáreas de ese patrimonio natural depende de acuerdos provisorios y decisiones políticas…",
+    "seccion": "internacional",
+    "medio": "Agencia Tierra Viva",
+    "enlace": "https://agenciatierraviva.com.ar/la-reserva-natural-boca-de-las-sierras-en-riesgo-el-ministerio-de-defensa-avanza-sobre-un-espacio-comunitario/",
+    "fecha": "2026-12-16T11:34:43.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1uazccb",
+    "titulo": "Diversificación de fondos pretendía proteger a la sociedad civil, pero no lo logró",
+    "resumen": "«La estabilidad, cuando existe, solo dura doce meses»",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/16/diversificacion-de-fondos-pretendia-proteger-a-la-sociedad-civil-pero-no-lo-logro/",
+    "fecha": "2026-12-16T06:00:35.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1w4za5y",
     "titulo": "¿Por qué hay tanta corrupción y poder de la delincuencia organizada en México?",
     "resumen": "Pues es “elemental, Watson!”. Porque ese poder se ha ido creando con los años y es difícil erradicarlo de un día para otro, pero los gobiernos de la 4°Transformación han logrado mucho.",
@@ -1157,46 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/lo-que-cuentan-las-resenas-online-que-hace-excepcional-la-experiencia-de-comer-en-un-restaurante-con-estrella-michelin-298165",
     "fecha": "2026-12-03T18:43:13.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1e3s4ec",
-    "titulo": "‘Palencia, Tierra de Ciencia’: un encuentro con escarabajos, vino y vida extraterrestre para impulsar la ciencia local",
-    "resumen": "En el encuentro Palencia, Tierra de Ciencia circuló entre el público un frasco con aromas de café y otro con excrementos de escarabajo. También hubo ramas de jara y hablamos de técnicas de neuromarketing para leer nuestras emociones…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/palencia-tierra-de-ciencia-un-encuentro-con-escarabajos-vino-y-vida-extraterrestre-para-impulsar-la-ciencia-local-298274",
-    "fecha": "2026-12-03T16:56:00.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-xdylsl",
-    "titulo": "Leche entera o desnatada: ¿hemos estado quitando la grasa equivocada?",
-    "resumen": "Durante décadas, millones de consumidores han acudido al supermercado convencidos de que elegir un cartón de leche desnatada era una pequeña victoria para su salud(https://www.mdpi.com/2304-8158/15/21/3926). Menos grasa, menos calorías y…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/leche-entera-o-desnatada-hemos-estado-quitando-la-grasa-equivocada-298213",
-    "fecha": "2026-12-03T16:47:36.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-8kp53l",
-    "titulo": "Lola Pons, filóloga: “En público, las mujeres callamos más que los hombres”",
-    "resumen": "Lola Pons, catedrática de la Universidad de Sevilla e historiadora de la Lengua, charló con los donantes de The Conversation sobre su último libro, ‘El dedo en los…",
-    "seccion": "derechos",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/lola-pons-filologa-en-publico-las-mujeres-callamos-mas-que-los-hombres-297947",
-    "fecha": "2026-12-03T16:42:52.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "dialogue-earth-1uw4nhx",
-    "titulo": "Destino desconocido: la demorada construcción de una carretera en la Amazonía boliviana",
-    "resumen": "Cuando llueve en el norte amazónico boliviano —especialmente entre noviembre y abril— la única vía que permite la conexión terrestre entre los departamentos de Pando y Beni se convierte en una pista de lodo. Los vehículos, tanto grandes…",
-    "seccion": "internacional",
-    "medio": "Dialogue Earth",
-    "enlace": "https://dialogue.earth/es/bosques/destino-desconocido-demorada-construccion-carretera-amazonia-boliviana/",
-    "fecha": "2026-12-03T15:32:26.000Z",
     "estado": "pendiente"
   }
 ]
