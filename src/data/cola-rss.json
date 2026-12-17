@@ -1,5 +1,45 @@
 [
   {
+    "id": "pressenza-rg3cg7",
+    "titulo": "Cómo aprendemos a aceptar la violencia que nunca presenciaremos",
+    "resumen": "La ejecución de Nidal Hasan devuelve urgencia a la cuestión de cómo las instituciones dan cabida a la conciencia mientras siguen matando.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/como-aprendemos-a-aceptar-la-violencia-que-nunca-presenciaremos/",
+    "fecha": "2026-12-17T18:00:04.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-hkc27y",
+    "titulo": "Por qué las bebidas 0,0 % no son la alternativa ideal al consumo de alcohol",
+    "resumen": "En los últimos años, las estanterías de los supermercados y los bares han experimentado una transformación silenciosa. Ya no se trata solo de la cerveza: ahora vemos ginebras, rones, vermuts, cócteles y vinos con la etiqueta de 0,0 %…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/por-que-las-bebidas-0-0-no-son-la-alternativa-ideal-al-consumo-de-alcohol-299144",
+    "fecha": "2026-12-17T16:34:49.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-68k3e3",
+    "titulo": "Miradas que curan: el papel invisible de los profesionales de la salud",
+    "resumen": "Miércoles, diez y veinte de la mañana. Viene a la consulta Ana, de 75 años. Empezamos hablando un poco, como hacemos siempre. Nos saludamos, comentamos que hace tiempo que no nos vemos y antes de meternos con la revisión anual, le pregunto…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/miradas-que-curan-el-papel-invisible-de-los-profesionales-de-la-salud-296315",
+    "fecha": "2026-12-17T16:34:44.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "dialogue-earth-1bev4ls",
+    "titulo": "En Colombia, la mina de cobre El Alacrán despierta temor por una ‘zona de sacrificio’",
+    "resumen": "Desde 2019, directivos de la industria minera colombiana han afirmado que el cobre puede ser la nueva “estrella” del país, tal como lo señaló Silvana Habib, entonces presidenta de la Agencia Nacional de Minería, en una entrevista concedida…",
+    "seccion": "economia",
+    "medio": "Dialogue Earth",
+    "enlace": "https://dialogue.earth/es/energia/colombia-mina-cobre-el-alacran-temor-zona-de-sacrificio/",
+    "fecha": "2026-12-17T16:14:35.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "agencia-tierra-viva-1lff32c",
     "titulo": "La revolución de las plantas no convencionales: de la huerta escuela al movimiento PANC",
     "resumen": "En el corazón de la Ciudad Autónoma de Buenos Aires existe un oasis, un refugio, un punto de encuentro y de formación horizontal convertido en una interesante experiencia pedagógica comunitaria. En tiempos de paladares que oscilan entre la…",
@@ -1157,46 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/chile-tratado-panamericano-woodrow-wilson/",
     "fecha": "2026-12-05T05:05:14.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-gbkvw7",
-    "titulo": "Chancay es una realidad. Concón sigue esperando una decisión soberana",
-    "resumen": "Dos ciudades costeras del Pacífico sudamericano representan dos grandes oportunidades de desarrollo e integración con Asia y dos maneras de ejercer la soberanía nacional. Chancay, en Perú, es hoy una realidad en la economía tradicional y…",
-    "seccion": "economia",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/puerto-de-chancay-cable-submarino-chile-china/",
-    "fecha": "2026-12-05T04:51:43.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-1v08dcv",
-    "titulo": "Para dar vuelta la taba: tierra, territorio y soberanía plurinacional",
-    "resumen": "Más de 170.000 familias campesinas fueron expulsadas de sus hogares en los últimos 40 años. El mismo periodo en el que la tierra se concentró cada vez en menos manos: el 40 por ciento de la tierra cultivable pertenece a 1.200…",
-    "seccion": "derechos",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/para-dar-vuelta-la-taba-tierra-territorio-y-soberania-plurinacional/",
-    "fecha": "2026-12-04T20:40:58.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1ld5m70",
-    "titulo": "COPEHU Italia en el Foro por una Educación Noviolenta: reconciliar para educar en la noviolencia",
-    "resumen": "El 21 y 22 de noviembre, COPEHU Italia participó en Roma en el III Foro Nacional de las Escuelas por una Educación Noviolenta(https://edumana.it/terzoforumscuoleeducazionenonviolenta/), donde propuso el taller experiencial «La…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/copehu-italia-en-el-foro-por-una-educacion-noviolenta-reconciliar-para-educar-en-la-noviolencia/",
-    "fecha": "2026-12-04T18:55:05.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1bvrdme",
-    "titulo": "Yeniselis González invitada al programa radial «Hablemos», de la Emisora Cubana CMHW",
-    "resumen": "En la tarde del 1 de diciembre de 2026, Yeniselis González, coordinadora de Fórum Red Intercultural, participó en la Revista Cultural «Hablemos», un emblemático espacio de la radio villaclareña dedicado a la promoción del arte y la cultura…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/yeniselis-gonzalez-invitada-al-programa-radial-hablemos-de-la-emisora-cubana-cmhw/",
-    "fecha": "2026-12-04T18:32:41.000Z",
     "estado": "pendiente"
   }
 ]
