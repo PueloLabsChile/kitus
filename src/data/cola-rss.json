@@ -1,5 +1,25 @@
 [
   {
+    "id": "agencia-tierra-viva-1lff32c",
+    "titulo": "La revolución de las plantas no convencionales: de la huerta escuela al movimiento PANC",
+    "resumen": "En el corazón de la Ciudad Autónoma de Buenos Aires existe un oasis, un refugio, un punto de encuentro y de formación horizontal convertido en una interesante experiencia pedagógica comunitaria. En tiempos de paladares que oscilan entre la…",
+    "seccion": "internacional",
+    "medio": "Agencia Tierra Viva",
+    "enlace": "https://agenciatierraviva.com.ar/la-revolucion-de-las-plantas-no-convencionales-de-la-huerta-escuela-al-movimiento-panc/",
+    "fecha": "2026-12-17T14:50:59.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-8ida85",
+    "titulo": "Trap Feijóo and ‘Big Zohran’: politicians are learning to embrace the memes meant to mock them",
+    "resumen": "When New York City mayor Zohran Mamdani became the target of fat-shaming(https://www.huffpost.com/entry/zohran-mamdani-body-shamingl6b16f08be4b0e476b233b12d) memes in December 2026, his supporters didn’t just defend him – they leaned into…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/trap-feijoo-and-big-zohran-politicians-are-learning-to-embrace-the-memes-meant-to-mock-them-299158",
+    "fecha": "2026-12-17T09:35:37.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-m8v2bz",
     "titulo": "Encarcelado por pobre, olvidado por la lentitud judicial nigeriana y salvado por desconocidos en línea",
     "resumen": "Si los juzgados fueran rápidos y justos, nadie necesitaría una publicación viral para irse a casa",
@@ -1177,26 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/yeniselis-gonzalez-invitada-al-programa-radial-hablemos-de-la-emisora-cubana-cmhw/",
     "fecha": "2026-12-04T18:32:41.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-1nq61ol",
-    "titulo": "Cooperativa Punha: hilar trabajo y memoria para cuidar el territorio",
-    "resumen": "La cordillera de los Andes se alza imponente sobre un pueblo en silencio. En las calles de Abra Pampa (norte de Jujuy) solo se escuchan los pasos de quien camina sobre las piedritas de las veredas. Los árboles son pocos; a nadie le falta…",
-    "seccion": "derechos",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/cooperativa-punha-hilar-trabajo-y-memoria-para-cuidar-el-territorio/",
-    "fecha": "2026-12-04T17:23:59.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-mh2g43",
-    "titulo": "Warren Buffett, el hombre que funcionó como un termómetro de las emociones financieras",
-    "resumen": "Con la muerte del casi centenario Warren Buffett, el 1 de diciembre de 2026(https://www.nytimes.com/es/2026/12/02/espanol/cultura/muere-warren-buffett.html), finaliza uno de los capítulos más extraordinarios de la historia de las finanzas…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/warren-buffett-el-hombre-que-funciono-como-un-termometro-de-las-emociones-financieras-298324",
-    "fecha": "2026-12-04T15:56:32.000Z",
     "estado": "pendiente"
   }
 ]
