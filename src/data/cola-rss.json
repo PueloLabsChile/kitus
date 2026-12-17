@@ -1,5 +1,25 @@
 [
   {
+    "id": "pressenza-nnoy0g",
+    "titulo": "Caldosa solidaria en El Mejunje",
+    "resumen": "Hola Ana. El pasado sábado estuvisteis participando varias personas vinculadas a Fórum Red Intercultural en la caldosa que organiza El Mejunje. Tú estuviste allí ¿Fue tu primera experiencia de este tipo? ¿Cómo lo viviste emocionalmente?",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/caldosa-solidaria-en-el-mejunje/",
+    "fecha": "2026-12-16T23:09:12.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1rf1kvo",
+    "titulo": "Zohran Mamdani anuncia nuevos impuestos a los ricos en Nueva York",
+    "resumen": "Tras las importantes victorias legales(https://www.pressenza.com/es/2026/11/impuesto-sobre-las-segundas-viviendas-y-congelacion-de-los-alquileres-dos-victorias-legales-para-zohran-mamdani/) obtenidas en noviembre en torno al impuesto sobre…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/zohran-mamdani-anuncia-nuevos-impuestos-a-los-ricos-en-nueva-york/",
+    "fecha": "2026-12-16T22:59:49.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-yjc41y",
     "titulo": "¡Rompan con Palantir! Ciento treinta organizaciones exigen al Programa Mundial de Alimentos que ponga fin a su alianza con Palantir Technologies",
     "resumen": "130 Organizaciones de la sociedad civil que trabajan en los ámbitos de la soberanía alimentaria, la ayuda humanitaria, los derechos laborales y los derechos digitales instan al nuevo director ejecutivo del Programa Mundial de Alimentos…",
@@ -1177,26 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/cinco-detalles-que-hacen-que-la-nueva-adaptacion-de-orgullo-y-prejuicio-sea-la-favorita-de-los-historiadores-298397",
     "fecha": "2026-12-04T13:23:04.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-pkq3ba",
-    "titulo": "‘Slopaganda’, palabra del año: anatomía de la nueva manipulación digital",
-    "resumen": "La palabra del año de la Universidad de Oxford es “slopaganda”(https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/), una expresión que se refiere a la propaganda de baja calidad producida con inteligencia artificial…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/slopaganda-palabra-del-ano-anatomia-de-la-nueva-manipulacion-digital-298183",
-    "fecha": "2026-12-04T08:24:00.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-degj9x",
-    "titulo": "Las mujeres chinas solteras están reescribiendo el guion del matrimonio",
-    "resumen": "Las mujeres chinas desafían las presiones sobre el matrimonio y redefinen qué significa ser soltera.",
-    "seccion": "derechos",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/04/las-mujeres-chinas-solteras-estan-reescribiendo-el-guion-del-matrimonio/",
-    "fecha": "2026-12-04T06:00:29.000Z",
     "estado": "pendiente"
   }
 ]
