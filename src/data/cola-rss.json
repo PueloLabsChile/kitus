@@ -1,5 +1,25 @@
 [
   {
+    "id": "global-voices-m8v2bz",
+    "titulo": "Encarcelado por pobre, olvidado por la lentitud judicial nigeriana y salvado por desconocidos en línea",
+    "resumen": "Si los juzgados fueran rápidos y justos, nadie necesitaría una publicación viral para irse a casa",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/17/encarcelado-por-pobre-olvidado-por-la-lentitud-judicial-nigeriana-y-salvado-por-desconocidos-en-linea/",
+    "fecha": "2026-12-17T06:00:51.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1ixfcv4",
+    "titulo": "Perú: Gobierno emite D.L. 1757 que permite pedir registros de llamadas sin orden judicial",
+    "resumen": "Mediante el Decreto Legislativo N° 1757 el Ejecutivo permitirá el acceso a los registros de llamadas sin orden judicial, so pretexto de la lucha contra el sicariato, secuestro y delitos vinculados a las organizaciones criminales. Diversos…",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/peru-gobierno-emite-d-l-1757-que-permite-pedir-registros-de-llamadas-sin-orden-judicial/",
+    "fecha": "2026-12-17T04:17:17.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-nnoy0g",
     "titulo": "Caldosa solidaria en El Mejunje",
     "resumen": "Hola Ana. El pasado sábado estuvisteis participando varias personas vinculadas a Fórum Red Intercultural en la caldosa que organiza El Mejunje. Tú estuviste allí ¿Fue tu primera experiencia de este tipo? ¿Cómo lo viviste emocionalmente?",
@@ -1177,26 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/warren-buffett-el-hombre-que-funciono-como-un-termometro-de-las-emociones-financieras-298324",
     "fecha": "2026-12-04T15:56:32.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-fj2lxj",
-    "titulo": "Inmigración: ¡no quieras ni generes para el otro lo que no quieres para ti, ni para los tuyos!",
-    "resumen": "Vamos a los hechos. El colapso de las citas de extranjería —la imposibilidad de conseguir turno para tomar huellas y recoger esa tarjeta que equivale a nuestro DNI—, igual que otros pasos del arraigo, la naturalización o lo que las leyes…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/inmigracion-no-quieras-ni-generes-para-el-otro-lo-que-no-quieres-para-ti-ni-para-los-tuyos/",
-    "fecha": "2026-12-04T14:18:09.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1y95dkg",
-    "titulo": "Cinco detalles que hacen que la nueva adaptación de ‘Orgullo y prejuicio’ sea la favorita de los historiadores",
-    "resumen": "He luchado en vano. No sirve de nada. No puedo reprimir mis sentimientos. Deben permitirme decirles cuánto me gusta la nueva Orgullo y prejuicio, obra de la autora y guionista Dolly Alderton.",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/cinco-detalles-que-hacen-que-la-nueva-adaptacion-de-orgullo-y-prejuicio-sea-la-favorita-de-los-historiadores-298397",
-    "fecha": "2026-12-04T13:23:04.000Z",
     "estado": "pendiente"
   }
 ]
