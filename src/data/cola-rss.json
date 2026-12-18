@@ -1,5 +1,55 @@
 [
   {
+    "id": "pressenza-1oujsnl",
+    "titulo": "Ucrania, la resistencia se teje con hilos de lana",
+    "resumen": "Su mano selecciona lentamente los hilos de lana en un cuenco. Sus dedos se sumergen en tonalidades de amarillo y rojo, apartando los hilos verdes y blancos. La maestra tejedora Iryna Shehda busca un color que combine con el azul que ya ha…",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/ucrania-la-resistencia-se-teje-con-hilos-de-lana/",
+    "fecha": "2026-12-18T02:45:44.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-102f6xp",
+    "titulo": "¿Y si Frankenstein no hubiera muerto? ‘Fanfiction’ en el aula para aprender inglés y literatura",
+    "resumen": "¿Quién no ha fantaseado alguna vez con lo que sucedería a los personajes de una novela o una serie favorita más allá de la última página o del cartel de “Fin”? Cuando un libro o película nos emociona especialmente, a menudo nos da pena que…",
+    "seccion": "cultura",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/y-si-frankenstein-no-hubiera-muerto-fanfiction-en-el-aula-para-aprender-ingles-y-literatura-277698",
+    "fecha": "2026-12-18T00:23:02.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-83x5qa",
+    "titulo": "No basta con seleccionar buenos empleados: hay que saber recibirlos para poder conservarlos",
+    "resumen": "Las empresas dedican enormes recursos a atraer talento. Concienzudos procesos de selección, con entrevistas por competencias(https://www.todofp.es/orientacion-profesional/entrevista-trabajo/entrevista-competencias.html) para evaluar las…",
+    "seccion": "politica",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/no-basta-con-seleccionar-buenos-empleados-hay-que-saber-recibirlos-para-poder-conservarlos-283511",
+    "fecha": "2026-12-18T00:22:03.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1o2b6dn",
+    "titulo": "Más prejuicio que orgullo: ¿por qué muchos fans odian la nueva miniserie de Netflix?",
+    "resumen": "Es una verdad universalmente aceptada que las adaptaciones de obras de Jane Austen siempre van a generar opiniones encontradas. Si además se trata de Orgullo y prejuicio, la novela más conocida y admirada de la escritora, el drama está…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/mas-prejuicio-que-orgullo-por-que-muchos-fans-odian-la-nueva-miniserie-de-netflix-298815",
+    "fecha": "2026-12-18T00:21:15.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-11chlr0",
+    "titulo": "La violencia trás los escenarios de fin del mundo",
+    "resumen": "Parte de “Una violencia demasiado grande para ser vista(https://www.pressenza.com/es/tag/a-violence-too-large-to-see/)” — La comercialización de narrativas catastróficas por parte de los medios de comunicación",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-violencia-tras-los-escenarios-de-fin-del-mundo/",
+    "fecha": "2026-12-17T23:54:25.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-10spws4",
     "titulo": "No Violencia y Humanismo en la Ley",
     "resumen": "Ley de Relaciones Inquilinarias y Rentas Justas",
@@ -1147,56 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/20-a-cumbre-de-los-premios-nobel-de-la-paz-que-la-ia-trabaje-para-proteger-la-vida-y-eliminar-las-armas/",
     "fecha": "2026-12-05T22:53:16.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-sowb7h",
-    "titulo": "Accra Reset: promover la autonomía financiera de Áfricaacra",
-    "resumen": "Reducir la dependencia de la ayuda internacional y promover la autonomía financiera de África poniendo en valor los recursos del continente: ese es el llamamiento lanzado hoy en Accra, capital de Ghana, por representantes políticos y…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/accra-reset-promover-la-autonomia-financiera-de-africaacra/",
-    "fecha": "2026-12-05T22:34:10.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1rt0pkv",
-    "titulo": "Entrevista a Beatriz Aguirre: «Todo ha cambiado, veo la luz al final del túnel»",
-    "resumen": "Estuvimos en la ciudad de Sao Paulo justamente después del triunfo de Lula en la segunda vuelta electoral. Se respiraba en todas partes una alegría desbordante, el pueblo se había empoderado y tenía conciencia de estar determinando el…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/entrevista-a-beatriz-aguirre-todo-ha-cambiado-veo-la-luz-al-final-del-tunel/",
-    "fecha": "2026-12-05T21:38:05.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-qwdj6d",
-    "titulo": "Homagno Generoso en el Hospital Infantil “José Luis Miranda”",
-    "resumen": "Una comitiva de Fórum Red Intercultural acompaña a la filial villaclareña de la Sociedad Cultural “José Martí” en la entrega del reconocimiento Homagno Generoso en el Hospital Infantil “José Luis Miranda” de Villa Clara.",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/homagno-generoso-en-el-hospital-infantil-jose-luis-miranda/",
-    "fecha": "2026-12-05T08:09:29.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-81rh84",
-    "titulo": "Recuperar la historia gastronómica de los pueblos indígenas de Nepal",
-    "resumen": "El relato gastronómico dominante de Nepal pasa por alto la diversidad de las historias regionales y las tradiciones culinarias de las comunidades indígenas.",
-    "seccion": "derechos",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/05/recuperar-la-historia-gastronomica-de-los-pueblos-indigenas-de-nepal/",
-    "fecha": "2026-12-05T06:00:57.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1j6ul1o",
-    "titulo": "Del fin de la Historia a la «fase final» de la IA",
-    "resumen": "Por: Germán Osmar González",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/del-fin-de-la-historia-a-la-fase-final-de-la-ia/",
-    "fecha": "2026-12-05T05:20:34.000Z",
     "estado": "pendiente"
   }
 ]
