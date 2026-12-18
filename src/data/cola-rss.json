@@ -1,5 +1,45 @@
 [
   {
+    "id": "the-conversation-espana-tmb4cs",
+    "titulo": "La selección: una buena reputación es un valor estratégico para las empresas",
+    "resumen": "Una buena reputación corporativa es una herramienta estratégica fundamental para todas las empresas, grandes y pequeñas, pues funciona como una señal positiva no solo para clientes, proveedores e inversores, sino para la sociedad en…",
+    "seccion": "politica",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/la-seleccion-una-buena-reputacion-es-un-valor-estrategico-para-las-empresas-298931",
+    "fecha": "2026-12-18T08:49:27.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-x3f8ex",
+    "titulo": "Leyes australianas de deber de diligencia digital: ¿Censura o seguridad?",
+    "resumen": "El proyecto de ley establece multas elevadas para las plataformas tecnológicas y el derecho privado a demandar por incumplimiento de obligaciones.",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/18/leyes-australianas-de-deber-de-diligencia-digital-censura-o-seguridad/",
+    "fecha": "2026-12-18T06:00:45.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-i9cuxr",
+    "titulo": "Uno no ve lo que no mira",
+    "resumen": "En el encuentro “El futuro de los derechos humanos y los derechos humanos del futuro”, convocado el pasado 10 de diciembre por la Mesa Temática de Derechos Humanos del Foro Humanista Mundial en el marco del Día Internacional de los…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/uno-no-ve-lo-que-no-mira/",
+    "fecha": "2026-12-18T05:05:04.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1mr3xwy",
+    "titulo": "Un rosario no gobierna un país",
+    "resumen": "Presidente Kast: las familias no viven de buenas noticias que no llegan a sus mesas.",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/un-rosario-no-gobierna-un-pais/",
+    "fecha": "2026-12-18T04:54:04.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1oujsnl",
     "titulo": "Ucrania, la resistencia se teje con hilos de lana",
     "resumen": "Su mano selecciona lentamente los hilos de lana en un cuenco. Sus dedos se sumergen en tonalidades de amarillo y rojo, apartando los hilos verdes y blancos. La maestra tejedora Iryna Shehda busca un color que combine con el azul que ya ha…",
@@ -1157,46 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/laura-rodriguez-memoria-viva-no-violencia-activa-y-dignidad-en-los-derechos-humanos/",
     "fecha": "2026-12-06T16:55:30.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-mteh05",
-    "titulo": "La Conferencia de Examen del TPAN adopta una declaración y decisiones: esto es lo que hay que saber",
-    "resumen": "¡Vaya semanita! La Conferencia de Examen del TPAN acaba de concluir (aunque aún nos quedan unas pocas ‘declaraciones de clausura’, consolidar los documentos…) con la adopción de una declaración…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-conferencia-de-examen-del-tpan-adopta-una-declaracion-y-decisiones-esto-es-lo-que-hay-que-saber/",
-    "fecha": "2026-12-06T14:11:26.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-izlcld",
-    "titulo": "La recta crítica y el poder: ensayo sobre la eventual demostración de la hipótesis de Riemann",
-    "resumen": "I. Una nota de cuatro páginas, un día después de la campana de Nasdaq",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-recta-critica-y-el-poder-ensayo-sobre-la-eventual-demostracion-de-la-hipotesis-de-riemann/",
-    "fecha": "2026-12-06T09:52:18.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1rx2fdq",
-    "titulo": "Iniciativas en curso para lograr que en la Corte Penal Internacional reconozca el ecocidio",
-    "resumen": "Los activistas quieren establecer un marco legal para proteger el ambiente y sancionar a los responsables de contaminarlo",
-    "seccion": "derechos",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/06/iniciativas-en-curso-para-lograr-que-en-la-corte-penal-internacional-reconozca-el-ecocidio/",
-    "fecha": "2026-12-06T06:00:00.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1a9qqui",
-    "titulo": "20.ª Cumbre de los Premios Nobel de la Paz: que la IA trabaje para proteger la vida y eliminar las armas",
-    "resumen": "Al término de la 20.ª Cumbre de los Premios Nobel de la Paz, celebrada en Roma y en la Ciudad del Vaticano del 1 al 4 de diciembre de 2026, se presentó la Declaración final. El texto, dedicado a la inteligencia artificial, pide a los…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/20-a-cumbre-de-los-premios-nobel-de-la-paz-que-la-ia-trabaje-para-proteger-la-vida-y-eliminar-las-armas/",
-    "fecha": "2026-12-05T22:53:16.000Z",
     "estado": "pendiente"
   }
 ]
