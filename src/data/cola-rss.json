@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-134fx8t",
+    "titulo": "Crónica de investigación y pedagogía comunitaria",
+    "resumen": "Autor: Lic Yoelvis Pérez Carrillo.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/cronica-de-investigacion-y-pedagogia-comunitaria/",
+    "fecha": "2026-12-18T22:33:13.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-sgy7kp",
+    "titulo": "Organizaciones del encuentro AGUAnte la Vida 2026 denuncian una ofensiva extractivista y llaman a construir una agenda común",
+    "resumen": "Las comunidades que participaron en el encuentro AGUAnte la Vida 2026 dieron a conocer su declaración final. Exigen derogar el Código de Aguas, poner fin a los territorios en sacrificio y terminar con la criminalización de quienes…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/organizaciones-del-encuentro-aguante-la-vida-2026-denuncian-una-ofensiva-extractivista-y-llaman-a-construir-una-agenda-comun/",
+    "fecha": "2026-12-18T21:07:40.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-mqp4va",
+    "titulo": "Represión digital en Latinoamérica: «No tienes que arrestar a todos para hacer que toda una comunidad tema hablar»",
+    "resumen": "Mariví Marín Vázquez habla sobre qué pasa cuando controlar la conversación digital se convierte en una herramienta para controlar a la sociedad",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/18/represion-digital-en-latinoamerica-no-tienes-que-arrestar-a-todos-para-hacer-que-toda-una-comunidad-tema-hablar/",
+    "fecha": "2026-12-18T21:00:25.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1f69nfr",
     "titulo": "La formación en acción no violenta y construcción de paz reduce la represión estatal en Sudán",
     "resumen": "Un estudio pionero demuestra que un antiguo programa del Instituto de la Paz de Estados Unidos probablemente salvó vidas",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/ollas-populares-cara-solidaria-ante-la-crisis-social-argentina/",
     "fecha": "2026-12-07T14:03:43.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1558lb",
-    "titulo": "Noche de presentación de libros en Mendoza",
-    "resumen": "En el recién inaugurado Centro de Formación Humanista ubicado en calle Mitre 1465, en pleno centro de la ciudad argentina de Mendoza, tuvo lugar el jueves pasado la presentación de dos libros de la autora chilena Pía Figueroa.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/noche-de-presentacion-de-libros-en-mendoza/",
-    "fecha": "2026-12-07T13:02:31.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-khoanb",
-    "titulo": "Standing Together: ¿una nueva base para la democracia?",
-    "resumen": "El miércoles por la noche, 2 de diciembre, en All Souls en Lexington Avenue en Manhattan, el congresista electo Brad Lander se unió a Rula Daood y Alon-Lee Green, dos figuras principales de Standing Together, para una conversación que…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/standing-together-una-nueva-base-para-la-democracia/",
-    "fecha": "2026-12-07T12:32:12.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-ohbv2x",
-    "titulo": "Por qué las medidas de Japón contra el odio se no están a la altura",
-    "resumen": "Japón aún debe presentar el proyecto de ley de protección de derechos humanos y crear una institución nacional independiente de derechos humanos",
-    "seccion": "derechos",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/07/por-que-las-medidas-de-japon-contra-el-odio-se-no-estan-a-la-altura/",
-    "fecha": "2026-12-07T07:00:32.000Z",
     "estado": "pendiente"
   }
 ]
