@@ -1,5 +1,15 @@
 [
   {
+    "id": "pressenza-19uxku1",
+    "titulo": "Y si los datos no confirman mis hipótesis, me los invento…",
+    "resumen": "Por Enrique Dans(https://www.enriquedans.com/curriculum)",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/y-si-los-datos-no-confirman-mis-hipotesis-me-los-invento/",
+    "fecha": "2026-12-19T12:09:33.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-jxodg8",
     "titulo": "¿Desde cuándo salvar una vida es un acto político?",
     "resumen": "El despido del Dr. Samer Attar, que atendió a pacientes en Gaza, plantea una cuestión que va mucho más allá de Northwestern: bajo una presión política sin precedentes, ¿salvaguardarán las instituciones médicas académicas los principios…",
@@ -1187,16 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/learn-to-count-like-an-ancient-indo-european-298528",
     "fecha": "2026-12-08T15:32:35.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-19q8oz8",
-    "titulo": "Proyectar la seguridad de Japón: de la visión para 2040 al portafolio estratégico",
-    "resumen": "El cuarto artículo(https://www.pressenza.com/es/2026/11/la-politica-exterior-de-takaichi-a-la-luz-de-tres-dimensiones-de-la-seguridad/) de esta serie señalaba el peso excesivo de la seguridad del Estado y de la disuasión militar en la…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/proyectar-la-seguridad-de-japon-de-la-vision-para-2040-al-portafolio-estrategico/",
-    "fecha": "2026-12-08T12:44:04.000Z",
     "estado": "pendiente"
   }
 ]
