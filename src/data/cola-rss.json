@@ -1,5 +1,15 @@
 [
   {
+    "id": "pressenza-374s2s",
+    "titulo": "Liu Yuning: la iconografía del dolor",
+    "resumen": "Hay actores cuya presencia permanece en la memoria del espectador mucho después de que la pantalla se apaga; otros consiguen que sus personajes adquieran una existencia simbólica relativamente autónoma respecto de la obra que los contiene…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/liu-yuning-la-iconografia-del-dolor/",
+    "fecha": "2026-12-19T19:38:04.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1k9opxf",
     "titulo": "Jornadas por Teresita Fernández",
     "resumen": "Del 18 al 20 de diciembre de 2026, Centro Cultural “El Mejunje”, Santa Clara (Cuba).",
@@ -1187,16 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/cop-31-fracaso-del-multilateralismo-bolivia-ante-la-crisis-climatica/",
     "fecha": "2026-12-09T00:28:15.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-ekf42l",
-    "titulo": "China ya ganó la carrera que Occidente sigue narrando",
-    "resumen": "Lo digo tal cual: independientemente de los chips de Nvidia, China está hoy, por lejos, más avanzada tecnológicamente que Estados Unidos. Tiene un capital humano robusto en todas las áreas de la ciencia y la tecnología, y es el país más…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/china-ya-gano-la-carrera-que-occidente-sigue-narrando/",
-    "fecha": "2026-12-08T23:28:55.000Z",
     "estado": "pendiente"
   }
 ]
