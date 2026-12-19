@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-1k9opxf",
+    "titulo": "Jornadas por Teresita Fernández",
+    "resumen": "Del 18 al 20 de diciembre de 2026, Centro Cultural “El Mejunje”, Santa Clara (Cuba).",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/jornadas-por-teresita-fernandez/",
+    "fecha": "2026-12-19T18:50:49.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-11f0xft",
+    "titulo": "El-Sayed: construcción de apoyos y capacidad de superar divisiones en comparación con Zohran Mamdani",
+    "resumen": "En el tercer artículo(https://www.pressenza.com/es/2026/11/el-sayed-estilo-y-conducta-politica-con-mamdani-como-referencia/) examinamos el estilo y la conducta política de Abdul El-Sayed. Ahora nos preguntamos cómo las ideas y el diálogo…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/el-sayed-construccion-de-apoyos-y-capacidad-de-superar-divisiones-en-comparacion-con-zohran-mamdani/",
+    "fecha": "2026-12-19T17:14:47.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-wo27up",
+    "titulo": "Jornadas “Leer la Historia” en Villa Clara",
+    "resumen": "Los días 16,17 y 18 de diciembre se celebraron en Villa Clara las Jornadas Leer la Historia, dedicando el último día a la segunda sesión y clausura del Primer Taller FRI 2026.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/jornadas-leer-la-historia-en-villa-clara/",
+    "fecha": "2026-12-19T16:02:50.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-19uxku1",
     "titulo": "Y si los datos no confirman mis hipótesis, me los invento…",
     "resumen": "Por Enrique Dans(https://www.enriquedans.com/curriculum)",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/china-ya-gano-la-carrera-que-occidente-sigue-narrando/",
     "fecha": "2026-12-08T23:28:55.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-188l05v",
-    "titulo": "Perspectivas de la crisis mundial. Dimensiones espirituales y ecológicas",
-    "resumen": "Por Daniel Ramírez",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/perspectivas-de-la-crisis-mundial-dimensiones-espirituales-y-ecologicas/",
-    "fecha": "2026-12-08T23:17:47.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-vypn50",
-    "titulo": "Microsoft y los datos de los palestinos: qué dicen los documentos sobre los servidores neerlandeses de Middenmeer",
-    "resumen": "De la denuncia de las organizaciones de derechos humanos al papel de los gigantes tecnológicos en los sistemas de vigilancia israelíes: las responsabilidades de las infraestructuras digitales europeas y la protección de los datos…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/microsoft-y-los-datos-de-los-palestinos-que-dicen-los-documentos-sobre-los-servidores-neerlandeses-de-middenmeer/",
-    "fecha": "2026-12-08T22:48:01.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-az3vm7",
-    "titulo": "Learn to count like an ancient Indo-European",
-    "resumen": "The history of writing likely began with numbers, not words. Long before societies began to write down laws, history or poems, they needed a reliable way of recording quantities, which was vital for trade, bartering and keeping track of…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/learn-to-count-like-an-ancient-indo-european-298528",
-    "fecha": "2026-12-08T15:32:35.000Z",
     "estado": "pendiente"
   }
 ]
