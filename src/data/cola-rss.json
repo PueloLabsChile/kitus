@@ -1,5 +1,45 @@
 [
   {
+    "id": "pressenza-1q7n7tc",
+    "titulo": "¿Europa se prepara para una guerra contra Rusia? La filtración",
+    "resumen": "LA FILTRACIÓN – Macron-Burnham y las preguntas que Chile no puede evitar",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/europa-se-prepara-para-una-guerra-contra-rusia-la-filtracion/",
+    "fecha": "2026-12-20T20:10:20.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-rsjfqv",
+    "titulo": "Lumpenburguesía / Lumpenproletariado",
+    "resumen": "CONCEPTOS DUDOSOS",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/lumpenburguesia-lumpenproletariado/",
+    "fecha": "2026-12-20T20:04:05.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1f4tph8",
+    "titulo": "La reciente ruptura de las relaciones diplomáticas de Colombia con Cuba y con Nicaragua: algunos apuntes",
+    "resumen": "El pasado 15 de diciembre del 2026, Colombia anunció oficialmente mediante su aparato diplomático la ruptura de sus relaciones diplomáticas tanto con Nicaragua, en razón del deterioro de la situación de los derechos humanos (véase…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-reciente-ruptura-de-las-relaciones-diplomaticas-de-colombia-con-cuba-y-con-nicaragua-algunos-apuntes/",
+    "fecha": "2026-12-20T19:57:07.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-clt474",
+    "titulo": "Kurdistán II – Una patria en 2030",
+    "resumen": "De la autonomía iraquí a un Estado soberano: una propuesta para negociar con Bagdad, recibir a quienes quieran construir una patria y dejar atrás cien años de promesas.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/kurdistan-ii-una-patria-en-2030/",
+    "fecha": "2026-12-20T19:49:27.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-13o0d5w",
     "titulo": "Zohran Mamdani anuncia un grupo de trabajo para prevenir la violencia doméstica y de género y proteger a sus víctimas",
     "resumen": "Nueva York anuncia su primera estrategia integral contra la violencia doméstica y de género. Es, por ahora, una promesa sin presupuesto, pero entre sus líneas hay algo que puede salvar una vida esta misma noche, un número de teléfono.",
@@ -1157,46 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/la-afd-llega-al-poder-en-sajonia-que-supone-la-primera-victoria-de-la-extrema-derecha-en-alemania-desde-1945-298797",
     "fecha": "2026-12-09T17:03:22.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-14xs83a",
-    "titulo": "COPEHU Internacional abre nuevos horizontes para la investigación en la educación humanizadora",
-    "resumen": "Educadoras, educadores y humanistas de distintos países se reunieron para compartir experiencias y presentar siete líneas de investigación orientadas a profundizar en la Pedagogía de la Intencionalidad que impulsa COPEHU y a dar impulso a…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/copehu-internacional-abre-nuevos-horizontes-para-la-investigacion-en-la-educacion-humanizadora/",
-    "fecha": "2026-12-09T16:57:41.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-1rdj2bn",
-    "titulo": "La agroecología es futuro con los jóvenes en el campo: \"Las luchas no conocen de fronteras, tenemos que soñar en grande\"",
-    "resumen": "La ruralidad atraviesa un constante proceso de migración a las ciudades en América. Según datos de la Comisión Económica para América Latina y el Caribe (Cepal), un 17 por ciento de la población en la región son jóvenes y el 80 por ciento…",
-    "seccion": "derechos",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/la-agroecologia-es-futuro-con-los-jovenes-en-el-campo-las-luchas-no-conocen-de-fronteras-tenemos-que-sonar-en-grande/",
-    "fecha": "2026-12-09T16:50:08.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "dialogue-earth-1m2039q",
-    "titulo": "Entrevista: ‘El metano es nuestro freno de emergencia’",
-    "resumen": "Reducir las emisiones de metano es un “freno de emergencia” para limitar el calentamiento global, afirma Marcelo Mena, exministro de Medio Ambiente de Chile y actual director ejecutivo del Global Methane Hub.",
-    "seccion": "derechos",
-    "medio": "Dialogue Earth",
-    "enlace": "https://dialogue.earth/es/clima/entrevista-metano-freno-emergencia-marcelo-mena/",
-    "fecha": "2026-12-09T16:40:01.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1jjhzis",
-    "titulo": "Pensar la sociedad desde la espiritualidad",
-    "resumen": "Por Daniel Ramírez",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/pensar-la-sociedad-desde-la-espiritualidad/",
-    "fecha": "2026-12-09T13:40:56.000Z",
     "estado": "pendiente"
   }
 ]
