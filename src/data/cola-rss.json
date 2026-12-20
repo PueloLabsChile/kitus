@@ -1,5 +1,25 @@
 [
   {
+    "id": "pressenza-1x0zoio",
+    "titulo": "Estados Unidos nunca ha sido aliado de Chile (XIII)",
+    "resumen": "La fuerte presión de Estados Unidos a los países americanos que llevó a su gran mayoría a entrar a la Primera Guerra Mundial, incrementó en Chile la animadversión a dicho país. Reavivó las quejas históricas por sus actuaciones lesivas a…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/estados-unidos-nunca-ha-sido-aliado-de-chile-xiii/",
+    "fecha": "2026-12-19T23:57:46.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1sxhrue",
+    "titulo": "Regalemos una hora de “aburrimiento”",
+    "resumen": "En vísperas de Navidad y en medio de la estrechez económica que viven muchas familias chilenas, hacemos grandes esfuerzos por comprar regalos para complacer a nuestros hijos y nietos. Es una buena ocasión para reflexionar sobre el daño que…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/regalemos-una-hora-de-aburrimiento/",
+    "fecha": "2026-12-19T23:29:18.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-374s2s",
     "titulo": "Liu Yuning: la iconografía del dolor",
     "resumen": "Hay actores cuya presencia permanece en la memoria del espectador mucho después de que la pantalla se apaga; otros consiguen que sus personajes adquieran una existencia simbólica relativamente autónoma respecto de la obra que los contiene…",
@@ -1177,26 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/12/09/crecer-desarraigado-en-camerun-tras-10-anos-de-conflicto/",
     "fecha": "2026-12-09T06:00:27.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-m4kcbt",
-    "titulo": "(Perú) Fenómeno El Niño: Lluvia de millones que exige transparencia",
-    "resumen": "El Fenómeno El Niño (FEN), que actualmente azota al país, es enfrentado por el Estado peruano con partidas presupuestarias millonarias, créditos suplementarios y bonos de emergencia para mitigar las pérdidas que podrían restar hasta 2,2%…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/peru-fenomeno-el-nino-lluvia-de-millones-que-exige-transparencia/",
-    "fecha": "2026-12-09T04:29:10.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-cgeo75",
-    "titulo": "COP 31: ¿fracaso del multilateralismo? Bolivia ante la crisis climática",
-    "resumen": "La COP 31 de Antalya concluyó el domingo 22 de noviembre de 2026 tras extenderse dos días más de lo previsto, para quienes hemos participado como negociadores en estos espacios sabemos que las prórrogas son habituales; sin embargo, lo…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/cop-31-fracaso-del-multilateralismo-bolivia-ante-la-crisis-climatica/",
-    "fecha": "2026-12-09T00:28:15.000Z",
     "estado": "pendiente"
   }
 ]
