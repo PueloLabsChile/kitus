@@ -1,5 +1,15 @@
 [
   {
+    "id": "global-voices-19gcdlh",
+    "titulo": "¿Quién habla por quienes no tienen voz en Tanzania?",
+    "resumen": "‘Todos queremos paz; no habrá paz sin derechos igualitarios ni justicia’.",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/20/quien-habla-por-quienes-no-tienen-voz-en-tanzania/",
+    "fecha": "2026-12-20T06:00:16.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1x0zoio",
     "titulo": "Estados Unidos nunca ha sido aliado de Chile (XIII)",
     "resumen": "La fuerte presión de Estados Unidos a los países americanos que llevó a su gran mayoría a entrar a la Primera Guerra Mundial, incrementó en Chile la animadversión a dicho país. Reavivó las quejas históricas por sus actuaciones lesivas a…",
@@ -1187,16 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/responsabilidad-de-los-estados-frente-al-cambio-climatico-que-dicen-los-tribunales-internacionales-297726",
     "fecha": "2026-12-09T06:26:17.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-8fci1p",
-    "titulo": "Crecer desarraigado en Camerún tras 10 años de conflicto",
-    "resumen": "Más de 223,700 niños han abandonado la escuela en las regiones Noroeste y Suroeste de Camerún, mientras que 2463 establecimientos educativos no están operativos.",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/09/crecer-desarraigado-en-camerun-tras-10-anos-de-conflicto/",
-    "fecha": "2026-12-09T06:00:27.000Z",
     "estado": "pendiente"
   }
 ]
