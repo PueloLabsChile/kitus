@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-13o0d5w",
+    "titulo": "Zohran Mamdani anuncia un grupo de trabajo para prevenir la violencia doméstica y de género y proteger a sus víctimas",
+    "resumen": "Nueva York anuncia su primera estrategia integral contra la violencia doméstica y de género. Es, por ahora, una promesa sin presupuesto, pero entre sus líneas hay algo que puede salvar una vida esta misma noche, un número de teléfono.",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/zohran-mamdani-anuncia-un-grupo-de-trabajo-para-prevenir-la-violencia-domestica-y-de-genero-y-proteger-a-sus-victimas/",
+    "fecha": "2026-12-20T17:35:30.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-rxogcs",
+    "titulo": "Diez días no borran años de daño: exigimos clausura definitiva de Los Bronces",
+    "resumen": "La orden de la Superintendencia del Medio Ambiente (SMA) —autorizada por el Segundo Tribunal Ambiental— para paralizar la operación de Los Bronces por 10 días, junto con la alerta sanitaria decretada en la Región Metropolitana tras un…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/diez-dias-no-borran-anos-de-dano-exigimos-clausura-definitiva-de-los-bronces/",
+    "fecha": "2026-12-20T15:09:12.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-gps0z3",
+    "titulo": "Encuéntame en las Ondas: cultura, literatura, creatividad y noviolencia desde Canarias hacia el mundo",
+    "resumen": "El programa Encuéntame en las Ondas, de Radio Guiniguada, vuelve a conectar Canarias con diferentes territorios y experiencias humanas a través de la literatura, la cultura, la música, la educación y la comunicación comprometida con la…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/encuentame-en-las-ondas-cultura-literatura-creatividad-y-noviolencia-desde-canarias-hacia-el-mundo/",
+    "fecha": "2026-12-20T13:58:21.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-19gcdlh",
     "titulo": "¿Quién habla por quienes no tienen voz en Tanzania?",
     "resumen": "‘Todos queremos paz; no habrá paz sin derechos igualitarios ni justicia’.",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/pensar-la-sociedad-desde-la-espiritualidad/",
     "fecha": "2026-12-09T13:40:56.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-b7g7mh",
-    "titulo": "Centenario de Rafael Azcona, el guionista que debutó apuntando hacia el problema de la vivienda",
-    "resumen": "Se cumplen cien años del nacimiento de Rafael Azcona, probablemente el guionista español más conocido de la historia del cine.",
-    "seccion": "cultura",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/centenario-de-rafael-azcona-el-guionista-que-debuto-apuntando-hacia-el-problema-de-la-vivienda-295041",
-    "fecha": "2026-12-09T06:27:12.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-12zfehh",
-    "titulo": "Economía colaborativa, ¿por qué alquilar en vez de comprar?",
-    "resumen": "Durante mucho tiempo, comprar un producto ha sido la forma habitual de disfrutarlo. Hoy existen alternativas: podemos utilizar un coche durante unos minutos, alquilar ropa para una ocasión especial o acceder temporalmente a bienes que no…",
-    "seccion": "economia",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/economia-colaborativa-por-que-alquilar-en-vez-de-comprar-294704",
-    "fecha": "2026-12-09T06:26:30.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1yrzoyd",
-    "titulo": "Responsabilidad de los Estados frente al cambio climático: ¿qué dicen los tribunales internacionales?",
-    "resumen": "Las Naciones Unidas han advertido de que la Tierra se enfrenta a una triple crisis planetaria(https://www.un.org/sg/es/content/sg/2022-04-22): el cambio climático, la pérdida de biodiversidad y la contaminación. De estas amenazas, el…",
-    "seccion": "derechos",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/responsabilidad-de-los-estados-frente-al-cambio-climatico-que-dicen-los-tribunales-internacionales-297726",
-    "fecha": "2026-12-09T06:26:17.000Z",
     "estado": "pendiente"
   }
 ]
