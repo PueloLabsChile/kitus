@@ -1,5 +1,45 @@
 [
   {
+    "id": "pressenza-1e8vwi5",
+    "titulo": "No a la violencia, al bloqueo y a cualquier intervención militar contra Cuba",
+    "resumen": "1. La violencia física y económica como herramienta de dominación",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/no-a-la-violencia-al-bloqueo-y-a-cualquier-intervencion-militar-contra-cuba/",
+    "fecha": "2026-12-21T21:41:14.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1agj00p",
+    "titulo": "Mesa de Política y Geopolítica del Foro Humanista Mundial repudia violencia de gobierno de EEUU contra Cuba",
+    "resumen": "La Mesa temática de Política y Geopolítica del Foro Humanista Mundial(https://worldhumanistforum.org/) dio a conocer este domingo (20) una declaración en la que rechaza las medidas violentas del Gobierno de Estados Unidos contra el pueblo…",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/humanisticke-forum-odmita-hrozbu-vojenskeho-zasahu-proti-kube/",
+    "fecha": "2026-12-21T19:00:40.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1rv9e8a",
+    "titulo": "Suplemento cultural: tal vez son demasiados superhéroes",
+    "resumen": "Una versión de este texto se publicó por primera vez en nuestro boletín Suplemento cultural, un resumen quincenal de la actualidad cultural y una selección de los mejores artículos de historia, literatura, cine, arte o música. Si quiere…",
+    "seccion": "cultura",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/suplemento-cultural-tal-vez-son-demasiados-superheroes-299231",
+    "fecha": "2026-12-21T16:20:35.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "agencia-tierra-viva-1g3wvzu",
+    "titulo": "El avance silencioso del Congreso sobre las patentes y semillas en Argentina",
+    "resumen": "En la madrugada del 18 de diciembre, mientras la atención estaba puesta en el pase a cuarto intermedio para el tratamiento el Acuerdo de Comercio e Inversión Recíproco (ARTI) entre Argentina y Estados…",
+    "seccion": "economia",
+    "medio": "Agencia Tierra Viva",
+    "enlace": "https://agenciatierraviva.com.ar/el-avance-silencioso-del-congreso-sobre-las-patentes-y-semillas-en-argentina/",
+    "fecha": "2026-12-21T13:07:57.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "the-conversation-espana-1b2qgpp",
     "titulo": "Pescados y mariscos en Nochebuena: ¿es la mejor época para comerlos?",
     "resumen": "Muchas veces hemos oído que hay que comer marisco en los meses con erre. Diciembre la tiene –y además es el mes en que más pagamos por él–. Pero ¿qué hay de cierto en este dicho popular? Depende del bicho y, en algunos casos, la respuesta…",
@@ -1157,46 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/a-78-anos-de-la-declaracion-universal-los-ddhh-son-mas-urgentes-que-nunca/",
     "fecha": "2026-12-10T14:07:01.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-15rr5ky",
-    "titulo": "Ley de Vandalismo Rural: más criminalización a las comunidades en los conflictos por la tierra",
-    "resumen": "El Senado aprobó la Ley de Vandalismo Rural. La normativa fue impulsada a partir de la demanda de entidades agropecuarias. La ley, que incorpora dos nuevos delitos al Código Penal y aumenta las penas de otros, generará nuevos riesgos de…",
-    "seccion": "internacional",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/ley-de-vandalismo-rural-mas-criminalizacion-a-las-comunidades-en-los-conflictos-por-la-tierra/",
-    "fecha": "2026-12-10T12:52:11.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1rdiiq9",
-    "titulo": "Legalización de la injusticia: Israel leigitima el apartheid, el genocidio y la impunidad",
-    "resumen": "Las leyes de Israel están pensadas para afianzar la dominación étnica, y los tribunales internacionales están bajo ataque sin darse cuenta",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/10/legalizacion-de-la-injusticia-israel-leigitima-el-apartheid-el-genocidio-y-la-impunidad/",
-    "fecha": "2026-12-10T06:00:45.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-vpwiwg",
-    "titulo": "Perú: Avances de la lucha contra el cáncer en riesgo",
-    "resumen": "El proceso de reorganización del sector salud, oficializado por el gobierno a través del D.S. N° 014-2026-SA, anuncia reformas que pondrían en riesgo los avances en la lucha contra el cáncer, enfermedad que afecta a más de 185 mil peruanos…",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/peru-avances-de-la-lucha-contra-el-cancer-en-riesgo/",
-    "fecha": "2026-12-10T02:42:12.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1bbb9jf",
-    "titulo": "Roma, la XX Cumbre Mundial de los Premios Nobel de la Paz en la era de la IA",
-    "resumen": "Roma ha vuelto a ser un lugar de encuentro internacional por la paz. Del 2 al 4 de diciembre, en el Auditorium della Conciliazione, se celebró la vigésima edición de la Cumbre Mundial de los Premios Nobel de la Paz (World Summit of Nobel…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/roma-la-xx-cumbre-mundial-de-los-premios-nobel-de-la-paz-en-la-era-de-la-ia/",
-    "fecha": "2026-12-09T21:52:16.000Z",
     "estado": "pendiente"
   }
 ]
