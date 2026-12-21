@@ -1,5 +1,45 @@
 [
   {
+    "id": "the-conversation-espana-1b2qgpp",
+    "titulo": "Pescados y mariscos en Nochebuena: ¿es la mejor época para comerlos?",
+    "resumen": "Muchas veces hemos oído que hay que comer marisco en los meses con erre. Diciembre la tiene –y además es el mes en que más pagamos por él–. Pero ¿qué hay de cierto en este dicho popular? Depende del bicho y, en algunos casos, la respuesta…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/pescados-y-mariscos-en-nochebuena-es-la-mejor-epoca-para-comerlos-298019",
+    "fecha": "2026-12-21T06:18:21.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-b42zg1",
+    "titulo": "Cómo acompañar a una hija o un hijo con un trastorno alimentario",
+    "resumen": "Mara está asustada y nerviosa. Las fiestas navideñas están cerca y sólo hay encuentros entorno a comidas o cenas, y con otras personas a las que ve poco habitualmente. “¡Qué agobio! Me gustaría parar el calendario o desaparecer estas dos…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/como-acompanar-a-una-hija-o-un-hijo-con-un-trastorno-alimentario-298889",
+    "fecha": "2026-12-21T06:07:30.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-t6l4my",
+    "titulo": "¿Por qué terminamos el día sin tiempo para nada? El ‘efecto confeti’ tiene la culpa",
+    "resumen": "Vivimos en modo multitarea. O más bien, sobrevivimos. La rápida evolución de las tecnologías y nuestra excelente adaptación al medio han provocado que forcemos la mente por encima de nuestras capacidades. Como consecuencia, se ha producido…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/por-que-terminamos-el-dia-sin-tiempo-para-nada-el-efecto-confeti-tiene-la-culpa-296536",
+    "fecha": "2026-12-21T06:07:10.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-adocjm",
+    "titulo": "Activista veterano en defensa de derechos laborales analiza elevada tasa de mortalidad en el sector construcción de Hong Kong",
+    "resumen": "Cuando las constructoras subcontratan trabajos, también subcontratan la responsabilidad",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/21/activista-veterano-en-defensa-de-derechos-laborales-analiza-elevada-tasa-de-mortalidad-en-el-sector-construccion-de-hong-kong/",
+    "fecha": "2026-12-21T06:00:42.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1q7n7tc",
     "titulo": "¿Europa se prepara para una guerra contra Rusia? La filtración",
     "resumen": "LA FILTRACIÓN – Macron-Burnham y las preguntas que Chile no puede evitar",
@@ -1157,46 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/roma-la-xx-cumbre-mundial-de-los-premios-nobel-de-la-paz-en-la-era-de-la-ia/",
     "fecha": "2026-12-09T21:52:16.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-vjt4uq",
-    "titulo": "Estos son los Premios Nobel sin los que nuestro móvil no existiría",
-    "resumen": "Cada año, el 10 de diciembre, se entregan en Estocolmo los premios(https://www.nobelprize.org/) que llevan el nombre de su fundador, Alfred Nobel(https://es.wikipedia.org/wiki/AlfredNobel). Aunque los galardones de las categorías…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/estos-son-los-premios-nobel-sin-los-que-nuestro-movil-no-existiria-297888",
-    "fecha": "2026-12-09T20:10:33.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-e68lwp",
-    "titulo": "«Marcada», una novela negra sobre el crimen organizado, el abuso de poder y las heridas que deja la violencia",
-    "resumen": "En su nueva novela, publicada por Simplemente Editores, Claudio Suárez Cruzat se adentra en el mundo del crimen organizado, la trata de personas y el abuso de poder, a través de una detective que deberá enfrentar una investigación que…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/marcada-una-novela-negra-sobre-el-crimen-organizado-el-abuso-de-poder-y-las-heridas-que-deja-la-violencia/",
-    "fecha": "2026-12-09T18:10:13.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-149oi8u",
-    "titulo": "How tsunamis redraw coastlines, rivers and borders",
-    "resumen": "Tsunamis’ devastating effects are well known. But in addition to causing massive loss of life and destroying coastal infrastructure, they are also powerful geological forces that can drastically alter the coastal landscape, both today and…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/how-tsunamis-redraw-coastlines-rivers-and-borders-298634",
-    "fecha": "2026-12-09T17:54:21.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-mausa8",
-    "titulo": "La AfD llega al poder en Sajonia: qué supone la primera victoria de la extrema derecha en Alemania desde 1945",
-    "resumen": "Por primera vez desde el final de la Segunda Guerra Mundial, un Gobierno de extrema derecha ostenta ahora el poder en un estado federado alemán.",
-    "seccion": "politica",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/la-afd-llega-al-poder-en-sajonia-que-supone-la-primera-victoria-de-la-extrema-derecha-en-alemania-desde-1945-298797",
-    "fecha": "2026-12-09T17:03:22.000Z",
     "estado": "pendiente"
   }
 ]
