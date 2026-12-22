@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-1vkg0hj",
+    "titulo": "La xenofobia ya no da tregua a los ucranianos: quienes eludan el reclutamiento podrían acabar enviados al frente",
+    "resumen": "De los insultos por la calle en Polonia, Alemania y Chequia a las directrices de la UE del 10 de diciembre que excluyen a quien no está en regla con la leva. Y la Italia pacifista dice no.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/la-xenofobia-ya-no-da-tregua-a-los-ucranianos-quienes-eludan-el-reclutamiento-podrian-acabar-enviados-al-frente/",
+    "fecha": "2026-12-22T09:22:19.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1wpyz1f",
+    "titulo": "Comunidades pesqueras de Uganda esperan que se asuman responsabilidades por proyecto de conservación que provocó violencia y muertes",
+    "resumen": "El proyecto, financiado por el Banco Africano de Desarrollo, llevó a pérdidas de medios de subsistencia, violencia de género e incluso asesinatos",
+    "seccion": "derechos",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/22/comunidades-pesqueras-de-uganda-esperan-que-se-asuman-responsabilidades-por-proyecto-de-conservacion-que-provoco-violencia-y-muertes/",
+    "fecha": "2026-12-22T06:00:08.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-43eoi4",
+    "titulo": "Perú: ¿Reescribiendo la historia?",
+    "resumen": "El gobierno de Keiko Fujimori anunció reformas en el sistema educativo, que a partir del 2027 enseñará a los alumnos la historia de la subversión y el terrorismo. Mediante el curso de Educación Cívica se instruirá sobre el periodo de…",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/peru-reescribiendo-la-historia/",
+    "fecha": "2026-12-22T03:10:27.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1dt5qd9",
     "titulo": "Fuera de la Portada celebra la Navidad compartiendo cultura, creatividad y participación comunitaria",
     "resumen": "El Centro Cívico Suárez Naranjo acogió el 17 de diciembre una fiesta abierta a la participación, con música, teatro, exposiciones, audiovisuales y actividades colectivas. Radio Guiniguada y ArenalEs Tu Radio con el Taller Radio Carola se…",
@@ -1167,36 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/12/11/mientras-rusia-trata-de-manipular-la-informacion-sociedad-civil-local-ensenando-a-los-armenios-a-desenvolverse-con-los-medios/",
     "fecha": "2026-12-11T06:00:33.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-nh2s37",
-    "titulo": "(Perú) Víctor Pimentel Gurmendi: el legado de un maestro de espíritu abierto y generoso",
-    "resumen": "Hoy, 10 de diciembre, ha partido Víctor Pimentel Gurmendi, destacado arquitecto, urbanista, restaurador de monumentos y artista plástico peruano. Fue uno de los autores y firmantes de la Carta de Venecia de 1964, documento fundamental que…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/peru-victor-pimentel-gurmendi-el-legado-de-un-maestro-de-espiritu-abierto-y-generoso/",
-    "fecha": "2026-12-11T03:38:41.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-avclic",
-    "titulo": "Día de los Derechos Humanos: dos años de una Comisión “sin dientes” y un Estado que sigue torturando con otro nombre",
-    "resumen": "10 de diciembre de 2026",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/dia-de-los-derechos-humanos-dos-anos-de-una-comision-sin-dientes-y-un-estado-que-sigue-torturando-con-otro-nombre/",
-    "fecha": "2026-12-11T03:12:03.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1h04fbg",
-    "titulo": "Surinam: donde se encontraron los continentes y las tortugas regresan para ser madres",
-    "resumen": "Una pequeña nación sudamericana que guarda entre sus playas, sus pueblos y sus construcciones de madera una extraordinaria historia de diversidad y supervivencia.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/surinam-donde-se-encontraron-los-continentes-y-las-tortugas-regresan-para-ser-madres/",
-    "fecha": "2026-12-11T02:51:47.000Z",
     "estado": "pendiente"
   }
 ]
