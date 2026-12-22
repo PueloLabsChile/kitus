@@ -1,5 +1,65 @@
 [
   {
+    "id": "pressenza-1dt5qd9",
+    "titulo": "Fuera de la Portada celebra la Navidad compartiendo cultura, creatividad y participación comunitaria",
+    "resumen": "El Centro Cívico Suárez Naranjo acogió el 17 de diciembre una fiesta abierta a la participación, con música, teatro, exposiciones, audiovisuales y actividades colectivas. Radio Guiniguada y ArenalEs Tu Radio con el Taller Radio Carola se…",
+    "seccion": "cultura",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/fuera-de-la-portada-celebra-la-navidad-compartiendo-cultura-creatividad-y-participacion-comunitaria/",
+    "fecha": "2026-12-22T01:50:06.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-hfoaod",
+    "titulo": "Ecuador fue pionero en Latinoamérica en etiquetado de alimentos; ahora ya dar el siguiente paso",
+    "resumen": "Un experto de la OPS explica cómo la presión de la industria y las políticas gubernamentales influyen en los sistemas alimentarios de Latinoamérica",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/22/ecuador-fue-pionero-en-latinoamerica-en-etiquetado-de-alimentos-ahora-ya-dar-el-siguiente-paso/",
+    "fecha": "2026-12-22T01:00:50.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-puyfio",
+    "titulo": "Entrevista a Silverio: almuerzo solidario en honor a Teresita Fernández",
+    "resumen": "El domingo 20 de diciembre de 2026 fue un gran día de celebración en El Mejunje, en homenaje a Teresita Fernández.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/entrevista-a-silverio-almuerzo-solidario-en-honor-a-teresita-fernandez/",
+    "fecha": "2026-12-21T23:38:17.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1smnjq6",
+    "titulo": "“Raoni, presente”: Brasil se despide de líder que proyectó la lucha indígena al mundo",
+    "resumen": "El líder indígena más destacado de Brasil murió a los 94 años por cáncer",
+    "seccion": "derechos",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/21/raoni-presente-brasil-se-despide-de-lider-que-proyecto-la-lucha-indigena-al-mundo/",
+    "fecha": "2026-12-21T23:00:58.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-krh0bv",
+    "titulo": "Brasil anuncia la creación de Instituto Nacional de Inteligencia Artificial",
+    "resumen": "El Gobierno de Brasil anunció este lunes la creación del Instituto Nacional de Inteligencia Artificial (INIA), destinado a desarrollar infraestructura tecnológica propia, fortalecer la investigación científica y reducir la dependencia de…",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/brasil-anuncia-la-creacion-de-instituto-nacional-de-inteligencia-artificial/",
+    "fecha": "2026-12-21T22:23:20.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-12y5cs6",
+    "titulo": "Los demócratas del Senado de EE.UU. bloquean la ley anual de defensa que incluye un gasto militar de 1,15 billones de dólares",
+    "resumen": "Los demócratas del Senado de Estados Unidos han bloqueado el avance de la Ley de Autorización de Defensa Nacional, negándose a someter a votación este proyecto de ley de defensa que propone un gasto militar de 1,15 billones de dólares, a…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/los-democratas-del-senado-de-ee-uu-bloquean-la-ley-anual-de-defensa-que-incluye-un-gasto-militar-de-115-billones-de-dolares/",
+    "fecha": "2026-12-21T22:06:18.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1e8vwi5",
     "titulo": "No a la violencia, al bloqueo y a cualquier intervención militar contra Cuba",
     "resumen": "1. La violencia física y económica como herramienta de dominación",
@@ -7,6 +67,36 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/no-a-la-violencia-al-bloqueo-y-a-cualquier-intervencion-militar-contra-cuba/",
     "fecha": "2026-12-21T21:41:14.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-utqs9f",
+    "titulo": "Delincuencia en la red: ¿quién se ha llevado mis datos?",
+    "resumen": "En apenas tres semanas, varias entidades españolas han reconocido públicamente que alguien accedió a los datos que les han confiado los ciudadanos. Los grupos médicos privados Sanitas, HM Hospitales y…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/delincuencia-en-la-red-quien-se-ha-llevado-mis-datos-299512",
+    "fecha": "2026-12-21T21:18:42.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-13lyqrm",
+    "titulo": "¿Puede una merienda hacer algo más que alimentar? El proyecto FARO-i",
+    "resumen": "Cuando pensamos en obesidad infantil solemos fijarnos en el aspecto físico o en lo que marca la báscula. Sin embargo, el verdadero problema no siempre es visible, ya que en el interior del organismo pueden estar activándose procesos…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/puede-una-merienda-hacer-algo-mas-que-alimentar-el-proyecto-faro-i-295822",
+    "fecha": "2026-12-21T21:17:01.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1abqnsb",
+    "titulo": "Después del caso Pelicot y los del Reino Unido: ¿cómo se juzgarían en España delitos similares?",
+    "resumen": "La Audiencia de Gipuzkoa juzga en estos días a un hombre acusado de anunciar a su pareja en una web de contactos para que otros hombres la agredieran sexualmente mientras dormía o estaba inconsciente. Según la…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/despues-del-caso-pelicot-y-los-del-reino-unido-como-se-juzgarian-en-espana-delitos-similares-299037",
+    "fecha": "2026-12-21T21:16:14.000Z",
     "estado": "pendiente"
   },
   {
@@ -1107,96 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/surinam-donde-se-encontraron-los-continentes-y-las-tortugas-regresan-para-ser-madres/",
     "fecha": "2026-12-11T02:51:47.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-y2hdoi",
-    "titulo": "Netanyahu implosiona y sube el general de la fuerza desproporcionada",
-    "resumen": "Israel destituyó el pasado 10 de diciembre a Benjamín Netanyahu, el primer ministro que más tiempo ha gobernado el país. Unos 19 años, en tres mandatos, Entregó el poder a Gadi Eisenkot por 58 votos contra 50 1. La pregunta no es si cambia…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/eisenkot-nuevo-primer-ministro-israel/",
-    "fecha": "2026-12-11T00:21:42.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-16sspy7",
-    "titulo": "Cómo quiebra del Banco Ueno provocó caída del gobierno de Peña en Paraguay",
-    "resumen": "Los ahorros de toda una vida de casi la mitad de los paraguayos se han esfumado",
-    "seccion": "politica",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/10/como-quiebra-del-banco-ueno-provoco-caida-del-gobierno-de-pena-en-paraguay/",
-    "fecha": "2026-12-10T22:00:14.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-vwnvnz",
-    "titulo": "La selección: un día para reflexionar",
-    "resumen": "Me gustaría tratar la jornada de reflexión antes de las elecciones generales. No se preocupen que no voy a hablarles de política. Voy a hablarles de la idea de poder tener una jornada entera a nuestra disposición para darle al coco. Y voy…",
-    "seccion": "politica",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/la-seleccion-un-dia-para-reflexionar-297683",
-    "fecha": "2026-12-10T18:32:24.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1r84kgh",
-    "titulo": "Tratados como mercancía. El dossier de la ONU sobre los prisioneros del frente ruso",
-    "resumen": "Evans Kibet, prisionero keniano en Ucrania. Le habían prometido un trabajo. Se encontró en el frente, por Rusia. Ha decidido contarlo.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/tratados-como-mercancia-el-dossier-de-la-onu-sobre-los-prisioneros-del-frente-ruso/",
-    "fecha": "2026-12-10T18:31:27.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1gmc1sz",
-    "titulo": "Suplemento cultural: cómo retratar una plaga",
-    "resumen": "Una versión de este texto se publicó por primera vez en nuestro boletín Suplemento cultural, un resumen quincenal de la actualidad cultural y una selección de los mejores artículos de historia, literatura, cine, arte o música. Si quiere…",
-    "seccion": "cultura",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/suplemento-cultural-como-retratar-una-plaga-298312",
-    "fecha": "2026-12-10T18:24:03.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-en8jjv",
-    "titulo": "La selección: no estamos dejando que los delfines se escuchen",
-    "resumen": "Recuerdo que, cuando era niña, alguna vez jugué en la piscina a intentar hablar bajo el agua mientras mi interlocutor, también sumergido, se esforzaba en averiguar qué estaba diciendo. No era fácil. Había que pronunciar exageradamente sin…",
-    "seccion": "politica",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/la-seleccion-no-estamos-dejando-que-los-delfines-se-escuchen-298401",
-    "fecha": "2026-12-10T18:18:56.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1t0el32",
-    "titulo": "Ucrania: como ocurrió en Italia durante el Ventennio, el fascismo llega a cambiar hasta los nombres de las personas",
-    "resumen": "En Ucrania, si dices «alfabeto cirílico» siempre aparece alguien que te puntualiza que se llama «alfabeto ucraniano». En Italia, el fascismo en el poder «italianizó» todos los nombres de las ciudades y de las localidades geográficas…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/ucrania-como-ocurrio-en-italia-durante-el-ventennio-el-fascismo-llega-a-cambiar-hasta-los-nombres-de-las-personas/",
-    "fecha": "2026-12-10T16:26:25.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-pp8uc3",
-    "titulo": "La refundación ética y espiritual de la humanidad",
-    "resumen": "Por Daniel Ramírez",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-refundacion-etica-y-espiritual-de-la-humanidad/",
-    "fecha": "2026-12-10T16:10:36.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-vlfrnx",
-    "titulo": "A 78 años de la Declaración Universal, los DDHH son más urgentes que nunca",
-    "resumen": "Los humanistas exigimos la implementación inmediata del enfoque de derechos como único marco válido para los presupuestos nacionales y las políticas públicas, asegurando un piso de calidad de vida para todos los seres humanos.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/a-78-anos-de-la-declaracion-universal-los-ddhh-son-mas-urgentes-que-nunca/",
-    "fecha": "2026-12-10T14:07:01.000Z",
     "estado": "pendiente"
   }
 ]
