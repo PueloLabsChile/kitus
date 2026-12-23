@@ -1,5 +1,35 @@
 [
   {
+    "id": "the-conversation-espana-164x",
+    "titulo": "How ancient Mesopotamians built the world’s first trade networks – before formal states, markets and financial institutions",
+    "resumen": "How and why do states, markets, and other large-scale institutions emerge? This is a question that historians, anthropologists and social scientists have long debated.",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/how-ancient-mesopotamians-built-the-worlds-first-trade-networks-before-formal-states-markets-and-financial-institutions-297675",
+    "fecha": "2026-12-23T08:39:36.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-gqpd41",
+    "titulo": "Pese a avances, reconocimiento a sobrevivientes de violencia sexual durante la guerra en Bosnia sigue desigual",
+    "resumen": "Reconocimiento, memoria y la tarea inconclusa de la justicia en Bosnia Herzegovina",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/23/pese-a-avances-reconocimiento-a-sobrevivientes-de-violencia-sexual-durante-la-guerra-en-bosnia-sigue-desigual/",
+    "fecha": "2026-12-23T06:00:11.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-ma9bvn",
+    "titulo": "Perú: Gobernabilidad regional alcanza su peor nivel al 2025",
+    "resumen": "La gobernabilidad regional alcanzó su peor nivel en el periodo 2021-2025 y registra retrocesos en cuanto a la legitimidad y capacidad del Estado para responder eficazmente a las demandas ciudadanas, según el informe del Índice de…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/peru-gobernabilidad-regional-alcanza-su-peor-nivel-al-2025/",
+    "fecha": "2026-12-23T03:57:18.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-1o2yj6c",
     "titulo": "Sector de alimentos ultraprocesados recurre al juzgado para retrasar políticas de salud pública en Brasil",
     "resumen": "Una investigación reveló que las empresas no necesitan ganar casos para obtener resultados favorables",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/entrevista-a-federico-soria-tras-su-paso-por-la-onu-esta-es-una-historia-con-final-abierto/",
     "fecha": "2026-12-13T13:03:02.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1c4irnt",
-    "titulo": "La independencia del Perú fue un «juego de tronos» de las potencias",
-    "resumen": "- En su nuevo libro, el escritor y cineasta Augusto Tamayo analiza cómo la rivalidad entre España y Gran Bretaña, los intereses económicos, las aspiraciones individuales y el endeudamiento externo condicionaron el nacimiento de la…",
-    "seccion": "cultura",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-independencia-del-peru-fue-un-juego-de-tronos-de-las-potencias/",
-    "fecha": "2026-12-13T12:45:33.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1x21m0o",
-    "titulo": "[Perú] «Augustito en Arequipa»: un viaje familiar que se convierte en una aventura literaria para niños",
-    "resumen": "El reconocido cineasta peruano Augusto Tamayo y la destacada productora Nathalie Hendrinkx presentan un libro infantil inspirado en un viaje realizado junto a su pequeño hijo, que invita a descubrir el Perú, estimular la imaginación y…",
-    "seccion": "cultura",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/peru-augustito-en-arequipa-un-viaje-familiar-que-se-convierte-en-una-aventura-literaria-para-ninos/",
-    "fecha": "2026-12-13T12:40:42.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1a0owp3",
-    "titulo": "Recientes protestas en Albania generan declaraciones engañosas que trascienden fronteras y pantallas",
-    "resumen": "Distinguimos la realidad en las calles de Tirana y la ficción viral durante protestas juveniles en Albania",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/13/recientes-protestas-en-albania-generan-declaraciones-enganosas-que-trascienden-fronteras-y-pantallas/",
-    "fecha": "2026-12-13T06:00:55.000Z",
     "estado": "pendiente"
   }
 ]
