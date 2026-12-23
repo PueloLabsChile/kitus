@@ -1,5 +1,25 @@
 [
   {
+    "id": "global-voices-1o2yj6c",
+    "titulo": "Sector de alimentos ultraprocesados recurre al juzgado para retrasar políticas de salud pública en Brasil",
+    "resumen": "Una investigación reveló que las empresas no necesitan ganar casos para obtener resultados favorables",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/23/sector-de-alimentos-ultraprocesados-recurre-al-juzgado-para-retrasar-politicas-de-salud-publica-en-brasil/",
+    "fecha": "2026-12-23T01:00:27.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1k19c54",
+    "titulo": "Entrevista a Ulla Klötzer: “Finlandia y Suecia eran las últimas piezas del rompecabezas, igual que Ucrania, en el gran tablero de ajedrez de la OTAN”",
+    "resumen": "En febrero de 2027 se cumplirán cinco años de la guerra en Ucrania donde también participan, indirectamente, los Estados Unidos y la Unión Europea (UE) quienes suministran armas e inteligencia al ejército ucraniano con el fin de derrotar a…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/entrevista-a-ulla-klotzer-finlandia-y-suecia-eran-las-ultimas-piezas-del-rompecabezas-igual-que-ucrania-en-el-gran-tablero-de-ajedrez-de-la-otan/",
+    "fecha": "2026-12-22T22:42:57.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-gu0mjb",
     "titulo": "Ante la crisis mundial: Espiritualidad y Política",
     "resumen": "El 12 de diciembre recién pasado tuvo lugar en el Café Literario de Ñuñoa, en Santiago de Chile, una conversación sobre la crisis política, ecológica y moral mundial sostenida entre el filósofo (Dr.), escritor y músico Daniel Martínez y el…",
@@ -1177,26 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/12/13/recientes-protestas-en-albania-generan-declaraciones-enganosas-que-trascienden-fronteras-y-pantallas/",
     "fecha": "2026-12-13T06:00:55.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1ic9qab",
-    "titulo": "La barbarie avanza en círculos y en cada ciclo hay por donde romper y salir",
-    "resumen": "No te traigo un mapa, te traigo una cerilla",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-barbarie-avanza-en-circulos-y-en-cada-ciclo-hay-por-donde-romper-y-salir/",
-    "fecha": "2026-12-12T23:47:50.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-iczcyr",
-    "titulo": "“1959, el triunfo de la osadía revolucionaria”",
-    "resumen": "Panel “1959, el triunfo de la osadía revolucionaria” en Santa Clara.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/1959-el-triunfo-de-la-osadia-revolucionaria/",
-    "fecha": "2026-12-12T19:04:15.000Z",
     "estado": "pendiente"
   }
 ]
