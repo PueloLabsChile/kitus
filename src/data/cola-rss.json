@@ -1,11 +1,81 @@
 [
   {
+    "id": "pressenza-k4nrd0",
+    "titulo": "El burro de Gaza: una historia de Navidad",
+    "resumen": "Un homenaje a los burros de Gaza, que siguen ayudando con tanta paciencia a las familias que se desplazan tratando de evitar una masacre, y a la resiliencia y bondad del pueblo palestino.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/el-burro-de-gaza-una-historia-de-navidad/",
+    "fecha": "2026-12-23T19:48:21.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-10wdj0o",
+    "titulo": "Materiales para que la IA crezca con salud",
+    "resumen": "Los desarrolladores de inteligencia artificial tienen un recorrido increíble por delante. El futuro no se va a parecer en nada a lo que conocemos, pero la IA no puede crecer de un modo saludable si sigue consumiendo tanta energía y…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/materiales-para-que-la-ia-crezca-con-salud-293633",
+    "fecha": "2026-12-23T18:22:28.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1gj80uf",
+    "titulo": "¿Gastar más en defensa? La opinión pública responde",
+    "resumen": "Defensa ha sido tradicionalmente la política pública con menos respaldo social. Así se desprende de una investigación reciente(https://doi.org/10.22325/fes/res.2026.315) en la que he analizado 40 años de encuestas del Centro de…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/gastar-mas-en-defensa-la-opinion-publica-responde-298960",
+    "fecha": "2026-12-23T17:51:13.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-hvqqn4",
+    "titulo": "Protonterapia pública: todo lo que la física aún puede aportar a la medicina",
+    "resumen": "La protonterapia aterrizará por fin en la sanidad pública(https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6989) española a partir del primer trimestre de 2027.",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/protonterapia-publica-todo-lo-que-la-fisica-aun-puede-aportar-a-la-medicina-298031",
+    "fecha": "2026-12-23T17:49:55.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-erw950",
+    "titulo": "Bar y Lihi, los primeros en negarse al servicio militar desde la toma de posesión del gobierno de Eisenkot",
+    "resumen": "«Como a muchos de mi edad, me llegaron vídeos de Gaza. Vi a gente llorando de hambre y agotamiento; vi a padres buscando entre los escombros los restos desmembrados de sus hijos; vi campos de refugiados arder en llamas y oí los gritos. No…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/jovenes-negarse-servicio-militar-israel/",
+    "fecha": "2026-12-23T17:44:43.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "dialogue-earth-fvw1i2",
+    "titulo": "Musuk Nolte: La Amazonía está cambiando, ¿seguiremos creyendo en lo que vemos?",
+    "resumen": "Hace dos años, estuve en pleno territorio amazónico, en medio del cauce del río Solimões, como se llama en Brasil el curso alto del río Amazonas. En ese momento, el caudaloso río estaba tan bajo que se podía caminar por su lecho: el agua…",
+    "seccion": "derechos",
+    "medio": "Dialogue Earth",
+    "enlace": "https://dialogue.earth/es/naturaleza/musuk-nolte-amazonia-esta-cambiando-seguiremos-creyendo-lo-que-vemos/",
+    "fecha": "2026-12-23T17:22:03.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "agencia-tierra-viva-104n77f",
     "titulo": "Impunidad legislativa: diputados y senadores al servicio del extractivismo",
     "resumen": "El Gobierno y el Congreso avanzaron con leyes que perjudican el derecho a un ambiente sano y a la vida, la salud y la participación de pueblos indígenas, familias agricultoras y asambleas socioambientales. El desguace de la Ley de…",
     "seccion": "derechos",
     "medio": "Agencia Tierra Viva",
     "enlace": "https://agenciatierraviva.com.ar/impunidad-legislativa-diputados-y-senadores-al-servicio-del-extractivismo/",
+    "fecha": "2026-12-23T13:28:30.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "agencia-tierra-viva-bbb9mh",
+    "titulo": "Complicidad legislativa: diputados y senadores al servicio del extractivismo",
+    "resumen": "El Gobierno y el Congreso avanzaron con leyes que perjudican el derecho a un ambiente sano y a la vida, la salud y la participación de pueblos indígenas, familias agricultoras y asambleas socioambientales. El desguace de la Ley de…",
+    "seccion": "derechos",
+    "medio": "Agencia Tierra Viva",
+    "enlace": "https://agenciatierraviva.com.ar/complicidad-legislativa-diputados-y-senadores-al-servicio-del-extractivismo/",
     "fecha": "2026-12-23T13:28:30.000Z",
     "estado": "pendiente"
   },
@@ -1127,76 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/la-buena-conversacion-se-extranara/",
     "fecha": "2026-12-15T03:23:05.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-zi16lx",
-    "titulo": "Perú: Juristas de Iberoamérica respaldan a Roberto Sánchez y exigen garantías para la oposición peruana",
-    "resumen": "Durante el XI Encuentro del Grupo de Puebla, el Consejo Latinoamericano de Justicia y Democracia manifestó su preocupación por la politización de la justicia peruana.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/peru-juristas-de-iberoamerica-respaldan-a-roberto-sanchez-y-exigen-garantias-para-la-oposicion-peruana/",
-    "fecha": "2026-12-15T02:41:44.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-w9dfoi",
-    "titulo": "Control corporativo de las semillas amenaza autonomía de agricultores en Bolivia",
-    "resumen": "Por qué la conservación de las semillas tradicionales es esencial para proteger la soberanía alimentaria y las comunidades rurales",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/15/control-corporativo-de-las-semillas-amenaza-autonomia-de-agricultores-en-bolivia/",
-    "fecha": "2026-12-15T01:00:09.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-161vwg8",
-    "titulo": "Los derechos humanos del futuro y el futuro de los derechos humanos",
-    "resumen": "El reciente 10 de diciembre, con motivo de la celebración del Día Internacional de los Derechos Humanos, la Mesa temática homónima del Foro Humanista Mundial invitó a ponentes de diversos países a participar de un debate urgente: «Los…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/los-derechos-humanos-del-futuro-y-el-futuro-de-los-derechos-humanos/",
-    "fecha": "2026-12-14T23:31:17.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-x0m5pa",
-    "titulo": "MCTSA: Es el Estado el que viola los Derechos Humanos",
-    "resumen": "Con esta consigna el Movimiento Contra la Tortura Sebastián Acevedo interpeló a la ciudadanía y a los poderes del Estado en el marco de la conmemoración del Día Internacional de los Derechos Humanos, durante una acción realizada el pasado…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/mctsa-es-el-estado-el-que-viola-los-derechos-humanos/",
-    "fecha": "2026-12-14T23:16:06.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1h8bcce",
-    "titulo": "‘Habla, pueblo, habla’: medio siglo de la banda sonora de la ley que desmontaba el franquismo",
-    "resumen": "El 15 de diciembre de 1976 el pueblo español votó en referéndum la Ley para la Reforma Política(https://www.boe.es/buscar/doc.php?id=BOE-A-1977-165) del Gobierno de Adolfo Suárez. Casi un mes antes la habían aprobado con holgura las Cortes…",
-    "seccion": "politica",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/habla-pueblo-habla-medio-siglo-de-la-banda-sonora-de-la-ley-que-desmontaba-el-franquismo-298829",
-    "fecha": "2026-12-14T17:24:34.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-15cn7qz",
-    "titulo": "Los adolescentes duermen poco: ¿cómo podemos ayudarles a conciliar el sueño?",
-    "resumen": "“Apaga ya el ordenador, que mañana hay clase”. “Un momento, que estoy terminando”. La conversación se repite en muchas casas: los padres miran la hora y el adolescente insiste en que todavía no tiene sueño. El móvil o el ordenador…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/los-adolescentes-duermen-poco-como-podemos-ayudarles-a-conciliar-el-sueno-293743",
-    "fecha": "2026-12-14T17:16:54.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1qnkcex",
-    "titulo": "La agricultura regenerativa puede dejar de ser una excepción y convertirse en un modelo viable",
-    "resumen": "La agricultura regenerativa funciona: los datos lo corroboran(https://doi.org/10.1016/j.agsy.2026.104969). Si bien es habitual que la agricultura mida su productividad en toneladas por hectárea, los agroecosistemas producen mucho más que…",
-    "seccion": "derechos",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/la-agricultura-regenerativa-puede-dejar-de-ser-una-excepcion-y-convertirse-en-un-modelo-viable-294752",
-    "fecha": "2026-12-14T17:15:36.000Z",
     "estado": "pendiente"
   }
 ]
