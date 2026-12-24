@@ -1,5 +1,15 @@
 [
   {
+    "id": "global-voices-nx7r7f",
+    "titulo": "En Kirguistán, reuniones públicas con el presidente se convierten en una búsqueda de justicia",
+    "resumen": "Las denuncias incluyen disputas matrimoniales, juicios injustos, apropiaciones ilegales de tierras, corrupción, torturas y más.",
+    "seccion": "politica",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/24/en-kirguistan-reuniones-publicas-con-el-presidente-se-convierten-en-una-busqueda-de-justicia/",
+    "fecha": "2026-12-24T06:00:23.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-k4nrd0",
     "titulo": "El burro de Gaza: una historia de Navidad",
     "resumen": "Un homenaje a los burros de Gaza, que siguen ayudando con tanta paciencia a las familias que se desplazan tratando de evitar una masacre, y a la resiliencia y bondad del pueblo palestino.",
@@ -1187,16 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/12/15/que-vendra-despues-del-autoritarismo-en-red/",
     "fecha": "2026-12-15T06:00:00.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1wtlve7",
-    "titulo": "La buena conversación se extrañará",
-    "resumen": "Los temas para mantener una conversación son diversos, para poder mantener una retroalimentación constante se requiere hacer preguntas cómodas para las partes presentes y que invite a revelar opiniones que callamos, que no contrastamos ni…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-buena-conversacion-se-extranara/",
-    "fecha": "2026-12-15T03:23:05.000Z",
     "estado": "pendiente"
   }
 ]
