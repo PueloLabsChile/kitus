@@ -1,5 +1,15 @@
 [
   {
+    "id": "agencia-tierra-viva-70d5tg",
+    "titulo": "Un acuerdo de subordinación a Estados Unidos",
+    "resumen": "El 2026 parlamentario resultó un éxito para las grandes empresas extractivistas. En ese marco legal abierto a la explotación de los bienes…",
+    "seccion": "derechos",
+    "medio": "Agencia Tierra Viva",
+    "enlace": "https://agenciatierraviva.com.ar/un-acuerdo-de-subordinacion-a-estados-unidos/",
+    "fecha": "2026-12-24T11:39:48.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-nx7r7f",
     "titulo": "En Kirguistán, reuniones públicas con el presidente se convierten en una búsqueda de justicia",
     "resumen": "Las denuncias incluyen disputas matrimoniales, juicios injustos, apropiaciones ilegales de tierras, corrupción, torturas y más.",
@@ -1187,16 +1197,6 @@
     "medio": "Dialogue Earth",
     "enlace": "https://dialogue.earth/es/clima/dialogue-earth-siete-historias-enorgullece-haber-contado-2026/",
     "fecha": "2026-12-15T14:46:08.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-2dgi4s",
-    "titulo": "¿Qué vendrá después del autoritarismo en red?",
-    "resumen": "Los colaboradores de la sección «Spotlight» de octubre analizaron diversos contextos políticos, económicos y geográficos",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/15/que-vendra-despues-del-autoritarismo-en-red/",
-    "fecha": "2026-12-15T06:00:00.000Z",
     "estado": "pendiente"
   }
 ]
