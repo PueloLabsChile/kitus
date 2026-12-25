@@ -1,5 +1,15 @@
 [
   {
+    "id": "global-voices-kapelm",
+    "titulo": "Se están usando deepfakes generados por IA de figuras de confianza para promocionar medicamentos no autorizados en Bangladesh",
+    "resumen": "Crear deepfakes es cada vez más fácil y económico, ya que no se necesita mucha conocimiento técnico ni gran inversión financiera",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/25/se-estan-usando-deepfakes-generados-por-ia-de-figuras-de-confianza-para-promocionar-medicamentos-no-autorizados-en-bangladesh/",
+    "fecha": "2026-12-25T06:00:49.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-14f91",
     "titulo": "Qué carreras no elegir",
     "resumen": "El próximo 4 de enero comienza el proceso de postulación a las universidades chilenas. Más de 300 mil personas se inscribieron para rendir la PAES. En 2026 se matricularon 371 mil estudiantes en primer año de educación superior, de los…",
@@ -1187,16 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/armas-u-hospitales-en-que-invertimos-los-recursos-de-la-humanidad/",
     "fecha": "2026-12-15T20:10:42.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-7o2x0u",
-    "titulo": "Milei con apoyo de Trump… pero no de empresarios y trabajadores argentinos",
-    "resumen": "Quizá por presiones desde Washington, los discursos más duros del gobierno libertario argentino van dejando paso a la moderación. La explicación es simple: difícilmente podría Javier Milei sostener frentes abiertos con los grupos…",
-    "seccion": "economia",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/milei-con-apoyo-de-trump-pero-no-de-empresarios-y-trabajadores-argentinos/",
-    "fecha": "2026-12-15T18:59:08.000Z",
     "estado": "pendiente"
   }
 ]
