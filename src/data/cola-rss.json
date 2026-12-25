@@ -1,5 +1,45 @@
 [
   {
+    "id": "pressenza-14f91",
+    "titulo": "Qué carreras no elegir",
+    "resumen": "El próximo 4 de enero comienza el proceso de postulación a las universidades chilenas. Más de 300 mil personas se inscribieron para rendir la PAES. En 2026 se matricularon 371 mil estudiantes en primer año de educación superior, de los…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/que-carreras-no-elegir/",
+    "fecha": "2026-12-24T22:36:31.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-gtite8",
+    "titulo": "Chile. Fallece el revolucionario e intelectual Gonzalo Toro Fernández",
+    "resumen": "A los 72 años de edad, el ex militante del Movimiento de Izquierda Revolucionaria, MIR, ex prisionero político y contundente teórico marxista, Gonzalo Toro Fernández, falleció entre el 23 y el 24 de diciembre de 2026, tras una delicada…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/chile-fallece-el-revolucionario-e-intelectual-gonzalo-toro-fernandez/",
+    "fecha": "2026-12-24T22:27:25.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-bz597w",
+    "titulo": "Emergencia ambiental por mina en Chile: contaminación llegaría al mar",
+    "resumen": "Por: Sergio Medina Viveros",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/emergencia-ambiental-por-mina-en-chile-contaminacion-llegaria-al-mar/",
+    "fecha": "2026-12-24T21:44:19.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1m6rt3h",
+    "titulo": "Santiago bajo amenaza: la tragedia ambiental que conmueve a Chile",
+    "resumen": "Esta Navidad, Santiago de Chile no le pide regalos al mundo. Le pide ayuda.",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/santiago-bajo-amenaza-la-tragedia-ambiental-que-conmueve-a-chile/",
+    "fecha": "2026-12-24T21:36:28.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "agencia-tierra-viva-70d5tg",
     "titulo": "Un acuerdo de subordinación a Estados Unidos",
     "resumen": "El 2026 parlamentario resultó un éxito para las grandes empresas extractivistas. En ese marco legal abierto a la explotación de los bienes…",
@@ -1157,46 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/milei-con-apoyo-de-trump-pero-no-de-empresarios-y-trabajadores-argentinos/",
     "fecha": "2026-12-15T18:59:08.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1uefmz0",
-    "titulo": "Cuando los algoritmos evalúan a los científicos, ¿quién garantiza su fiabilidad?",
-    "resumen": "Cada vez confiamos más en los algoritmos para evaluar la ciencia. Los utilizamos para identificar a los investigadores más influyentes, comparar universidades, distribuir recursos o elaborar rankings que evalúan el impacto científico de…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/cuando-los-algoritmos-evaluan-a-los-cientificos-quien-garantiza-su-fiabilidad-295625",
-    "fecha": "2026-12-15T16:50:53.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1i067uk",
-    "titulo": "Desde Babilonia a América, los mapas delatan nuestra visión del mundo",
-    "resumen": "“Me han dicho que hay gente a la que no le gustan los mapas, pero lo encuentro difícil de creer”, dijo Robert Louis Stevenson(https://www.lib.uchicago.edu/efts/ARTFL/mark/talks/COCH2002/mapping/stephenson.html) hace un siglo y medio. Su…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/desde-babilonia-a-america-los-mapas-delatan-nuestra-vision-del-mundo-296853",
-    "fecha": "2026-12-15T16:50:28.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-74pj94",
-    "titulo": "¿Tiene sentido que los estudiantes puntúen a sus docentes? Cómo evaluar la calidad de la enseñanza universitaria",
-    "resumen": "Cada cuatrimestre, la mayoría de los estudiantes universitarios reciben cuestionarios anónimos en los que evaluar tanto cada asignatura que ha cursado como al docente que la ha impartido: ¿ha aportado material adecuado? ¿Ha fomentado el…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/tiene-sentido-que-los-estudiantes-puntuen-a-sus-docentes-como-evaluar-la-calidad-de-la-ensenanza-universitaria-297422",
-    "fecha": "2026-12-15T16:49:23.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "dialogue-earth-1w3af0o",
-    "titulo": "Siete historias que nos enorgullece haber contado en 2026",
-    "resumen": "¿Qué significa el calor extremo para los niños que sueñan con convertirse en futbolistas profesionales en América Latina? ¿Qué sucede cuando las personas desplazadas, supuestamente por motivos de conservación, ya no pueden cultivar…",
-    "seccion": "internacional",
-    "medio": "Dialogue Earth",
-    "enlace": "https://dialogue.earth/es/clima/dialogue-earth-siete-historias-enorgullece-haber-contado-2026/",
-    "fecha": "2026-12-15T14:46:08.000Z",
     "estado": "pendiente"
   }
 ]
