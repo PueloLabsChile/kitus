@@ -1,5 +1,15 @@
 [
   {
+    "id": "pressenza-s388gh",
+    "titulo": "¿Y si en Ucrania los soldados del frente, con insubordinaciones masivas, decidieran acabar con la guerra?",
+    "resumen": "El Papa pacifista, Benedicto XV (fue él quien definió la Primera Guerra Mundial como «la inútil matanza»), el 7 de diciembre de 1914 había pedido a los gobiernos que hicieran callar los cañones al menos la noche de Navidad.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/y-si-en-ucrania-los-soldados-del-frente-con-insubordinaciones-masivas-decidieran-acabar-con-la-guerra/",
+    "fecha": "2026-12-25T15:04:13.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-kapelm",
     "titulo": "Se están usando deepfakes generados por IA de figuras de confianza para promocionar medicamentos no autorizados en Bangladesh",
     "resumen": "Crear deepfakes es cada vez más fácil y económico, ya que no se necesita mucha conocimiento técnico ni gran inversión financiera",
@@ -1187,16 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/derechos-humanos-como-brujulas-morales/",
     "fecha": "2026-12-15T20:13:48.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-kq3ohh",
-    "titulo": "¿Armas u hospitales? ¿En qué invertimos los recursos de la humanidad?",
-    "resumen": "Desde REHUNO Salud nos hacemos eco permanente de un párrafo escrito por Silo en una de sus “Cartas a mis Amigos” que dice:",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/armas-u-hospitales-en-que-invertimos-los-recursos-de-la-humanidad/",
-    "fecha": "2026-12-15T20:10:42.000Z",
     "estado": "pendiente"
   }
 ]
