@@ -1,5 +1,15 @@
 [
   {
+    "id": "pressenza-sfiwt8",
+    "titulo": "Humanismo e Inteligencia Artificial",
+    "resumen": "Observo con frecuencia cómo, desde posiciones progresistas y humanistas, se contempla con preocupación el desarrollo de la inteligencia artificial. Es lógico. Pero en ocasiones, incluso, se la considera fundamentalmente como un nuevo…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/humanismo-e-inteligencia-artificial/",
+    "fecha": "2026-12-26T21:00:55.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-19gpqc",
     "titulo": "El Nuevo Humanismo Universalista de nuestra era en uno de los momentos más oscuros de la historia humana",
     "resumen": "En mi último artículo para Pressenza(https://www.pressenza.com/es/2026/12/el-debate-de-hoy-no-es-entre-izquierda-y-derecha-sino-entre-el-humanismo-y-el-antihumanismo/) escribí sobre el humanismo y el antihumanismo. Para evitar la confusión…",
@@ -1187,16 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/la-paradoja-de-la-inteligencia-abundante-quien-asume-el-trabajo-que-generan-la-automatizacion-y-la-ia-294854",
     "fecha": "2026-12-16T17:20:16.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-10zxnwc",
-    "titulo": "Psicología del dinero: por qué puede convertirse en una adicción",
-    "resumen": "Si el pago es suficiente, no existe trabajo tan desagradable, peligroso o inmoral que ninguna persona del mundo pueda aceptar. En el mundo de la delincuencia, no hay riesgo ni amenaza que elimine por completo una actividad rentable…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/psicologia-del-dinero-por-que-puede-convertirse-en-una-adiccion-297480",
-    "fecha": "2026-12-16T17:20:11.000Z",
     "estado": "pendiente"
   }
 ]
