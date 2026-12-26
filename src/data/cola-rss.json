@@ -1,5 +1,25 @@
 [
   {
+    "id": "global-voices-1eeuz8x",
+    "titulo": "Un año después de perder cobertura de salud, a los refugiados sirios aún se les dificulta acceder a servicios de salud",
+    "resumen": "Un déficit de financiamiento ha dejado a los refugiados sirios en Líbano sin hospitales, incluso para emergencias",
+    "seccion": "derechos",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/26/un-ano-despues-de-perder-cobertura-hospitalaria-a-los-refugiados-sirios-aun-se-les-dificulta-acceder-a-servicios-de-salud/",
+    "fecha": "2026-12-26T06:00:37.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1d8qtjc",
+    "titulo": "ONU calcula 37 mil millones de dólares para crisis humanitarias en 2027",
+    "resumen": "La Organización de las Naciones Unidas y sus socios humanitarios realizaron un llamado de 27 mil millones de dólares para salvar vidas y aliviar el sufrimiento de millones de personas afectadas por las guerras, emergencias climáticas y…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/onu-calcula-37-mil-millones-de-dolares-para-crisis-humanitarias-en-2027/",
+    "fecha": "2026-12-26T03:25:19.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-11fyi3h",
     "titulo": "El Reino de lo secundario: Pedro, Javier y la autonomía",
     "resumen": "Ni el análisis académico ni la mirada militante alcanzan para modificar la realidad. Frente al show mediático, recuperar la propia agenda y practicar la no violencia activa.",
@@ -1177,26 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/crowdfunding-hype-vs-expert-opinion-who-really-spots-the-winning-startups-297785",
     "fecha": "2026-12-16T12:21:00.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-1pgd88d",
-    "titulo": "La reserva natural Boca de las Sierras en riesgo: el Ministerio de Defensa avanza sobre un espacio comunitario",
-    "resumen": "Las sierras llevan millones de años ahí, mucho antes de que existieran las fábricas, las leyes y los límites administrativos. Hoy, el futuro de 541 hectáreas de ese patrimonio natural depende de acuerdos provisorios y decisiones políticas…",
-    "seccion": "internacional",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/la-reserva-natural-boca-de-las-sierras-en-riesgo-el-ministerio-de-defensa-avanza-sobre-un-espacio-comunitario/",
-    "fecha": "2026-12-16T11:34:43.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1uazccb",
-    "titulo": "Diversificación de fondos pretendía proteger a la sociedad civil, pero no lo logró",
-    "resumen": "«La estabilidad, cuando existe, solo dura doce meses»",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/16/diversificacion-de-fondos-pretendia-proteger-a-la-sociedad-civil-pero-no-lo-logro/",
-    "fecha": "2026-12-16T06:00:35.000Z",
     "estado": "pendiente"
   }
 ]
