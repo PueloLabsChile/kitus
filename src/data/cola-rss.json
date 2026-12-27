@@ -1,5 +1,15 @@
 [
   {
+    "id": "global-voices-dbi2so",
+    "titulo": "Isla compartida, historia compleja: Cómo coexisten Haití y República Dominicana",
+    "resumen": "Los dos países mantienen una relación complicada en la que, de vez en cuando, surgen tensiones.",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/26/isla-compartida-historia-compleja-como-coexisten-haiti-y-republica-dominicana/",
+    "fecha": "2026-12-26T23:00:35.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-sfiwt8",
     "titulo": "Humanismo e Inteligencia Artificial",
     "resumen": "Observo con frecuencia cómo, desde posiciones progresistas y humanistas, se contempla con preocupación el desarrollo de la inteligencia artificial. Es lógico. Pero en ocasiones, incluso, se la considera fundamentalmente como un nuevo…",
@@ -1187,16 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/el-agua-de-santiago-no-puede-quedar-a-merced-de-anglo-american/",
     "fecha": "2026-12-16T18:51:45.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-mk9ill",
-    "titulo": "La paradoja de la inteligencia abundante: ¿quién asume el trabajo que generan la automatización y la IA?",
-    "resumen": "Una empresa estudia la posibilidad de abrir una nueva línea de negocio. Necesita conocer el mercado, calcular la inversión y valorar los riesgos. Hasta hace poco, reunir esa información habría exigido varios días de trabajo. Hoy puede…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/la-paradoja-de-la-inteligencia-abundante-quien-asume-el-trabajo-que-generan-la-automatizacion-y-la-ia-294854",
-    "fecha": "2026-12-16T17:20:16.000Z",
     "estado": "pendiente"
   }
 ]
