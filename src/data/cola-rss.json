@@ -1,5 +1,15 @@
 [
   {
+    "id": "global-voices-1eenpr",
+    "titulo": "Mama Aleta de Indonesia: No esperes autorización para proteger a la madre naturaleza",
+    "resumen": "«Si dañas a la Tierra, dañas nuestros cuerpos»",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/27/mama-aleta-de-indonesia-no-esperes-autorizacion-para-proteger-a-la-madre-naturaleza/",
+    "fecha": "2026-12-27T06:00:39.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-dbi2so",
     "titulo": "Isla compartida, historia compleja: Cómo coexisten Haití y República Dominicana",
     "resumen": "Los dos países mantienen una relación complicada en la que, de vez en cuando, surgen tensiones.",
@@ -1187,16 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/ucrania-un-minimo-de-programa-o-un-programa-de-minimos-carta-al-partido-democratico/",
     "fecha": "2026-12-16T20:04:23.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-gv6od1",
-    "titulo": "El agua de Santiago no puede quedar a merced de Anglo American",
-    "resumen": "Lo que está ocurriendo en la cuenca del río Mapocho es extremadamente grave y no podemos permitir que se minimice, se oculte o termine convirtiéndose en una noticia pasajera.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/el-agua-de-santiago-no-puede-quedar-a-merced-de-anglo-american/",
-    "fecha": "2026-12-16T18:51:45.000Z",
     "estado": "pendiente"
   }
 ]
