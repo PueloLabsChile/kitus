@@ -1,5 +1,75 @@
 [
   {
+    "id": "pressenza-1ud4j06",
+    "titulo": "¡Basta de agresiones y bloqueos a países! Solidaridad con el pueblo de Cuba y defensa de la paz en América Latina",
+    "resumen": "Ante los graves reportes de un ataque militar estadounidense en La Habana este 28 de diciembre, que son parte de décadas de hostigamiento por parte de Estados Unidos y del asedio energético y estrangulamiento económico contra la isla…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/basta-de-agresiones-y-bloqueos-a-paises-solidaridad-con-el-pueblo-de-cuba-y-defensa-de-la-paz-en-america-latina/",
+    "fecha": "2026-12-28T16:58:54.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1v5t2e2",
+    "titulo": "Protocolos Claudia-Lumus 3.2: un método para que la inteligencia artificial no decida desde dónde se mira el mundo",
+    "resumen": "La periodista y analista internacional chilena Claudia Aranda, editora de Pressenza, presenta la versión 3.2 de los Protocolos Claudia-Lumus, un conjunto de reglas para hacer periodismo con inteligencia artificial sin entregarle el control…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/protocolos-claudia-lumus-3-2-un-metodo-para-que-la-inteligencia-artificial-no-decida-desde-donde-se-mira-el-mundo/",
+    "fecha": "2026-12-28T16:49:27.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1y8gwq9",
+    "titulo": "Cuba: la prepotencia en acción",
+    "resumen": "Flanqueado por un árbol navideño especialmente engalanado, y frente a consultas periodísticas de fin de año sobre si tenía en carpeta invadir Cuba, Trump respondió: «por el momento, no, quizás en las próximas semanas». Me hizo recordar a…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/cuba-la-prepotencia-en-accion/",
+    "fecha": "2026-12-28T16:22:12.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-8cc4bc",
+    "titulo": "Rusia declara su apoyo a Cuba",
+    "resumen": "Por Marco Fernandes",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/rusia-declara-su-apoyo-a-cuba/",
+    "fecha": "2026-12-28T16:13:33.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-15datyl",
+    "titulo": "Ataque estadounidense a Cuba: ¿qué sabemos hasta ahora y qué podría pasar a continuación?",
+    "resumen": "Dos de la madrugada del lunes 28 de diciembre. La Habana duerme y a lo lejos suenan las explosiones. Los cubanos llevaban días esperando ese sonido: los dirigentes, con miedo; muchos ciudadanos, entre el miedo y la esperanza. Es un ataque…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/ataque-estadounidense-a-cuba-que-sabemos-hasta-ahora-y-que-podria-pasar-a-continuacion-299643",
+    "fecha": "2026-12-28T11:45:26.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-9daqeq",
+    "titulo": "What we know (and don’t know) about the neurobiological origins of autism",
+    "resumen": "The brain is not built solely from instructions set out in our genes. Its development depends on many interrelated things, including when those genes are activated, how cells get their energy, and how neurons and immune cells communicate…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/what-we-know-and-dont-know-about-the-neurobiological-origins-of-autism-299070",
+    "fecha": "2026-12-28T09:42:32.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1o8e06d",
+    "titulo": "¿Quién dijo que para aprender hay que estar sentado?",
+    "resumen": "Son las doce en una clase de primaria. Mientras la maestra explica un problema de matemáticas, algunos alumnos miran por la ventana, otros juguetean con el lápiz y alguno no deja de moverse en la silla. ¿Y si, antes de pedirles que vuelvan…",
+    "seccion": "internacional",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/quien-dijo-que-para-aprender-hay-que-estar-sentado-297668",
+    "fecha": "2026-12-28T06:42:41.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-1b73zoe",
     "titulo": "Lo que los medios estatales de China piden a un torneo de fútbol que demuestre",
     "resumen": "Podemos compartir la alegría de un estadio de fútbol lleno y, aun así, preguntarnos quién falta",
@@ -1127,76 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/y-si-frankenstein-no-hubiera-muerto-fanfiction-en-el-aula-para-aprender-ingles-y-literatura-277698",
     "fecha": "2026-12-18T00:23:02.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-83x5qa",
-    "titulo": "No basta con seleccionar buenos empleados: hay que saber recibirlos para poder conservarlos",
-    "resumen": "Las empresas dedican enormes recursos a atraer talento. Concienzudos procesos de selección, con entrevistas por competencias(https://www.todofp.es/orientacion-profesional/entrevista-trabajo/entrevista-competencias.html) para evaluar las…",
-    "seccion": "politica",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/no-basta-con-seleccionar-buenos-empleados-hay-que-saber-recibirlos-para-poder-conservarlos-283511",
-    "fecha": "2026-12-18T00:22:03.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1o2b6dn",
-    "titulo": "Más prejuicio que orgullo: ¿por qué muchos fans odian la nueva miniserie de Netflix?",
-    "resumen": "Es una verdad universalmente aceptada que las adaptaciones de obras de Jane Austen siempre van a generar opiniones encontradas. Si además se trata de Orgullo y prejuicio, la novela más conocida y admirada de la escritora, el drama está…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/mas-prejuicio-que-orgullo-por-que-muchos-fans-odian-la-nueva-miniserie-de-netflix-298815",
-    "fecha": "2026-12-18T00:21:15.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-11chlr0",
-    "titulo": "La violencia trás los escenarios de fin del mundo",
-    "resumen": "Parte de “Una violencia demasiado grande para ser vista(https://www.pressenza.com/es/tag/a-violence-too-large-to-see/)” — La comercialización de narrativas catastróficas por parte de los medios de comunicación",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-violencia-tras-los-escenarios-de-fin-del-mundo/",
-    "fecha": "2026-12-17T23:54:25.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-10spws4",
-    "titulo": "No Violencia y Humanismo en la Ley",
-    "resumen": "Ley de Relaciones Inquilinarias y Rentas Justas",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/no-violencia-y-humanismo-en-la-ley/",
-    "fecha": "2026-12-17T23:23:25.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-rg3cg7",
-    "titulo": "Cómo aprendemos a aceptar la violencia que nunca presenciaremos",
-    "resumen": "La ejecución de Nidal Hasan devuelve urgencia a la cuestión de cómo las instituciones dan cabida a la conciencia mientras siguen matando.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/como-aprendemos-a-aceptar-la-violencia-que-nunca-presenciaremos/",
-    "fecha": "2026-12-17T18:00:04.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-hkc27y",
-    "titulo": "Por qué las bebidas 0,0 % no son la alternativa ideal al consumo de alcohol",
-    "resumen": "En los últimos años, las estanterías de los supermercados y los bares han experimentado una transformación silenciosa. Ya no se trata solo de la cerveza: ahora vemos ginebras, rones, vermuts, cócteles y vinos con la etiqueta de 0,0 %…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/por-que-las-bebidas-0-0-no-son-la-alternativa-ideal-al-consumo-de-alcohol-299144",
-    "fecha": "2026-12-17T16:34:49.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-68k3e3",
-    "titulo": "Miradas que curan: el papel invisible de los profesionales de la salud",
-    "resumen": "Miércoles, diez y veinte de la mañana. Viene a la consulta Ana, de 75 años. Empezamos hablando un poco, como hacemos siempre. Nos saludamos, comentamos que hace tiempo que no nos vemos y antes de meternos con la revisión anual, le pregunto…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/miradas-que-curan-el-papel-invisible-de-los-profesionales-de-la-salud-296315",
-    "fecha": "2026-12-17T16:34:44.000Z",
     "estado": "pendiente"
   }
 ]
