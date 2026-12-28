@@ -1,5 +1,55 @@
 [
   {
+    "id": "global-voices-1b73zoe",
+    "titulo": "Lo que los medios estatales de China piden a un torneo de fútbol que demuestre",
+    "resumen": "Podemos compartir la alegría de un estadio de fútbol lleno y, aun así, preguntarnos quién falta",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/28/lo-que-los-medios-estatales-de-china-piden-a-un-torneo-de-futbol-que-demuestre/",
+    "fecha": "2026-12-28T06:00:36.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-ia0ayk",
+    "titulo": "Contra las cuerdas por la IA: la necesidad de descubrir lo humano",
+    "resumen": "Hace tres años y medio, en mi artículo “La “amenaza” de la inteligencia artificial y la incógnita humana(https://www.pressenza.com/es/2023/06/la-amenaza-de-la-inteligencia-artificial-y-la-incognita-humana/)” dije que nos aterra la IA…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/contra-las-cuerdas-por-la-ia-la-necesidad-de-descubrir-lo-humano/",
+    "fecha": "2026-12-28T02:52:24.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-15z5smw",
+    "titulo": "Arte africano y caribeño dialogan en exposición desde Estados Unidos",
+    "resumen": "El Gary Nader Art Centre de Miami acoge la exposición Lam Basquiat Songye, que aúna 35 obras del cubano Wifredo Lam (1902-1982) y el puertorriqueño Jean-Michel Basquiat (1960-1988) con esculturas traídas de África, informó hoy la…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/arte-africano-y-caribeno-dialogan-en-exposicion-desde-estados-unidos/",
+    "fecha": "2026-12-28T00:59:13.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-10g1v9r",
+    "titulo": "Hallan restos de dos niños de 6300 años de antigüedad en Irán",
+    "resumen": "Arqueólogos hallan en Rey (Irán) dos enterramientos infantiles de 6300 años de antigüedad, junto con restos de viviendas, hornos, herramientas y semillas de hace 7000 años.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/hallan-restos-de-dos-ninos-de-6300-anos-de-antiguedad-en-iran/",
+    "fecha": "2026-12-28T00:55:19.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1flj6ro",
+    "titulo": "Estados Unidos nunca ha sido aliado de Chile (XIV)",
+    "resumen": "El decisivo aporte de Estados Unidos al triunfo de la Primera Guerra Mundial combinado con los mucho menores costos humanos y materiales que soportó respecto del Reino Unido y Francia, lo dejó como primera potencia mundial. Ello le…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/estados-unidos-nunca-ha-sido-aliado-de-chile-xiv/",
+    "fecha": "2026-12-28T00:51:17.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-qgpvo3",
     "titulo": "Carta abierta de buenos deseos para 2027",
     "resumen": "Desde hace unos años tengo por costumbre escribir una carta abierta de buenos deseos para el nuevo año. Me alegra continuar esta tradición, tanto más cuanto que este año he atravesado dos momentos difíciles en el plano de la salud. Esos…",
@@ -1147,56 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/miradas-que-curan-el-papel-invisible-de-los-profesionales-de-la-salud-296315",
     "fecha": "2026-12-17T16:34:44.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "dialogue-earth-1bev4ls",
-    "titulo": "En Colombia, la mina de cobre El Alacrán despierta temor por una ‘zona de sacrificio’",
-    "resumen": "Desde 2019, directivos de la industria minera colombiana han afirmado que el cobre puede ser la nueva “estrella” del país, tal como lo señaló Silvana Habib, entonces presidenta de la Agencia Nacional de Minería, en una entrevista concedida…",
-    "seccion": "economia",
-    "medio": "Dialogue Earth",
-    "enlace": "https://dialogue.earth/es/energia/colombia-mina-cobre-el-alacran-temor-zona-de-sacrificio/",
-    "fecha": "2026-12-17T16:14:35.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "agencia-tierra-viva-1lff32c",
-    "titulo": "La revolución de las plantas no convencionales: de la huerta escuela al movimiento PANC",
-    "resumen": "En el corazón de la Ciudad Autónoma de Buenos Aires existe un oasis, un refugio, un punto de encuentro y de formación horizontal convertido en una interesante experiencia pedagógica comunitaria. En tiempos de paladares que oscilan entre la…",
-    "seccion": "internacional",
-    "medio": "Agencia Tierra Viva",
-    "enlace": "https://agenciatierraviva.com.ar/la-revolucion-de-las-plantas-no-convencionales-de-la-huerta-escuela-al-movimiento-panc/",
-    "fecha": "2026-12-17T14:50:59.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-8ida85",
-    "titulo": "Trap Feijóo and ‘Big Zohran’: politicians are learning to embrace the memes meant to mock them",
-    "resumen": "When New York City mayor Zohran Mamdani became the target of fat-shaming(https://www.huffpost.com/entry/zohran-mamdani-body-shamingl6b16f08be4b0e476b233b12d) memes in December 2026, his supporters didn’t just defend him – they leaned into…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/trap-feijoo-and-big-zohran-politicians-are-learning-to-embrace-the-memes-meant-to-mock-them-299158",
-    "fecha": "2026-12-17T09:35:37.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-m8v2bz",
-    "titulo": "Encarcelado por pobre, olvidado por la lentitud judicial nigeriana y salvado por desconocidos en línea",
-    "resumen": "Si los juzgados fueran rápidos y justos, nadie necesitaría una publicación viral para irse a casa",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/17/encarcelado-por-pobre-olvidado-por-la-lentitud-judicial-nigeriana-y-salvado-por-desconocidos-en-linea/",
-    "fecha": "2026-12-17T06:00:51.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1ixfcv4",
-    "titulo": "Perú: Gobierno emite D.L. 1757 que permite pedir registros de llamadas sin orden judicial",
-    "resumen": "Mediante el Decreto Legislativo N° 1757 el Ejecutivo permitirá el acceso a los registros de llamadas sin orden judicial, so pretexto de la lucha contra el sicariato, secuestro y delitos vinculados a las organizaciones criminales. Diversos…",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/peru-gobierno-emite-d-l-1757-que-permite-pedir-registros-de-llamadas-sin-orden-judicial/",
-    "fecha": "2026-12-17T04:17:17.000Z",
     "estado": "pendiente"
   }
 ]
