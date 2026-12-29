@@ -1,5 +1,35 @@
 [
   {
+    "id": "global-voices-18pmrz5",
+    "titulo": "Nuestras costas, nuestras historias: El derecho de los pueblos del Caribe a la tierra, al mar, al conocimiento y a su propio futuro",
+    "resumen": "¿Pueden los pescadores llegar al agua sin permiso del propietario? ¿Pueden las familias reunirse sin pagar?",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/29/nuestras-costas-nuestras-historias-el-derecho-de-los-pueblos-del-caribe-a-la-tierra-al-mar-al-conocimiento-y-a-su-propio-futuro/",
+    "fecha": "2026-12-29T07:00:17.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1sqlpar",
+    "titulo": "La violencia en línea y fuera de línea son dos caras de la misma moneda para las personas LGBTQ+ en Egipto",
+    "resumen": "Los límites entre el daño digital y el físico son cada vez más difusos",
+    "seccion": "derechos",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/29/la-violencia-en-linea-y-fuera-de-linea-son-dos-caras-de-la-misma-moneda-para-las-personas-lgbtq-en-egipto/",
+    "fecha": "2026-12-29T06:00:11.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-108fqwd",
+    "titulo": "Perú: Repudian bombardeo de EU contra Cuba",
+    "resumen": "Desde el Perú, diversas organizaciones de la sociedad civil y ciudadanos de a pie manifestaron un total repudio al ataque norteamericano contra Cuba la madrugada del 28 de diciembre, pese a que la presidenta del Perú, Keiko Fujimori…",
+    "seccion": "politica",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/peru-repudian-bombardeo-de-eu-contra-cuba/",
+    "fecha": "2026-12-29T04:47:25.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1xk950f",
     "titulo": "“No basta una multa, fuera Anglo American” proclamó el MCTSA al denunciar a minera responsable de ecocidio en el Mapocho",
     "resumen": "Con aplausos de las personas que transitaban concluyó la manifestación del Movimiento Contra la Tortura Sebastián Acevedo, MCTSA, realizada la tarde del domingo 27 en un concurrido mall del sector oriente de Santiago contra la minera…",
@@ -1167,36 +1197,6 @@
     "medio": "Agencia Tierra Viva",
     "enlace": "https://agenciatierraviva.com.ar/diciembre-de-2001-y-las-cosechas-de-futuro/",
     "fecha": "2026-12-18T17:37:36.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1nwz007",
-    "titulo": "Luces y sombras de los centros de datos en el espacio: el tiempo que le queda a la sociedad",
-    "resumen": "Hasta un millón de satélites: esa es la magnitud del proyecto presentado por SpaceX a la Comisión Federal de Comunicaciones (FCC) de Estados Unidos. Google también explora, con el proyecto Suncatcher, la posibilidad de trasladar capacidad…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/luces-y-sombras-de-los-centros-de-datos-en-el-espacio-el-tiempo-que-le-queda-a-la-sociedad/",
-    "fecha": "2026-12-18T17:29:50.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-2g9dfi",
-    "titulo": "La autoridad alemana de supervisión financiera, BaFin, y el folleto sobre las actividades financieras de Israel",
-    "resumen": "El Centro de Investigación y Elaboración para la Democracia (CRED), una asociación de juristas y activistas internacionales, considera totalmente inapropiado, desde el punto de vista del derecho internacional y de la Ley Fundamental…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-autoridad-alemana-de-supervision-financiera-bafin-y-el-folleto-sobre-las-actividades-financieras-de-israel/",
-    "fecha": "2026-12-18T17:01:17.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-7akn37",
-    "titulo": "Un pulmotor para el progresismo",
-    "resumen": "Hace 27 años, cuando Hugo Chávez ganó por primera vez las elecciones en Venezuela, comenzaba un nuevo y profundo capítulo en la historia del país y del continente latinoamericano y caribeño, que hoy desde las usinas de la derecha se trata…",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/un-pulmotor-para-el-progresismo/",
-    "fecha": "2026-12-18T13:15:15.000Z",
     "estado": "pendiente"
   }
 ]
