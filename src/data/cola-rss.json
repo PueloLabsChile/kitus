@@ -1,5 +1,45 @@
 [
   {
+    "id": "the-conversation-espana-1a1xrlg",
+    "titulo": "Arte y Humanidades 2026: la cultura habla en español",
+    "resumen": "Si ustedes han visto el exitazo del cine español de este año(https://theconversation.com/nuevas-olas-en-la-costa-azul-el-cine-espanol-desembarca-en-cannes-282504), la película de Javier Calvo y Javier Ambrossi (los Javis), habrán leído esa…",
+    "seccion": "cultura",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/arte-y-humanidades-2026-la-cultura-habla-en-espanol-299232",
+    "fecha": "2026-12-30T17:23:04.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1yxckzm",
+    "titulo": "Medio ambiente 2026: buenas noticias para los océanos, no tanto para ríos y humedales",
+    "resumen": "Desde la playa, el mar parece inmenso. Pero la mayor parte del océano se extiende más allá de lo que alcanzamos a ver: el 60 % corresponde a “alta mar”, aquellas aguas que se encuentran fuera de la jurisdicción de los países ribereños…",
+    "seccion": "derechos",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/medio-ambiente-2026-buenas-noticias-para-los-oceanos-no-tanto-para-rios-y-humedales-299615",
+    "fecha": "2026-12-30T17:22:37.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "the-conversation-espana-1o888su",
+    "titulo": "Economía 2026: incertidumbre, inteligencia artificial, guerra y energía",
+    "resumen": "Se dice que el miedo tiene mucho poder en la economía, que el capital huye de la incertidumbre, la inestabilidad y la falta de garantías. Pero, a veces, también es osada, sobre todo en tiempo de burbujas (en 1636, un desorbitado mercado de…",
+    "seccion": "economia",
+    "medio": "The Conversation España",
+    "enlace": "https://theconversation.com/economia-2026-incertidumbre-inteligencia-artificial-guerra-y-energia-299604",
+    "fecha": "2026-12-30T17:22:14.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-k7tv9e",
+    "titulo": "Aconcawa publica Contracorriente, un videojuego gratuito en que un coipo remonta el río hasta el origen de la contaminación",
+    "resumen": "La aventura en 3D, en versión beta y para navegador, sale en medio de la crisis por las descargas de Los Bronces al Mapocho, que ya suma cargos de la Superintendencia del Medio Ambiente (SMA), querellas del Estado y marchas de protestas en…",
+    "seccion": "derechos",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/aconcawa-publica-contracorriente-un-videojuego-gratuito-en-que-un-coipo-remonta-el-rio-hasta-el-origen-de-la-contaminacion/",
+    "fecha": "2026-12-30T14:24:21.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-1sr653b",
     "titulo": "Netflix estrena serie original pakistaní en medio de prohibición encubierta en India",
     "resumen": "Desde hace más de diez años existe una prohibición no oficial sobre los artistas pakistaníes que trabajan en India",
@@ -1157,46 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/zohran-mamdani-anuncia-un-grupo-de-trabajo-para-prevenir-la-violencia-domestica-y-de-genero-y-proteger-a-sus-victimas/",
     "fecha": "2026-12-20T17:35:30.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-rxogcs",
-    "titulo": "Diez días no borran años de daño: exigimos clausura definitiva de Los Bronces",
-    "resumen": "La orden de la Superintendencia del Medio Ambiente (SMA) —autorizada por el Segundo Tribunal Ambiental— para paralizar la operación de Los Bronces por 10 días, junto con la alerta sanitaria decretada en la Región Metropolitana tras un…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/diez-dias-no-borran-anos-de-dano-exigimos-clausura-definitiva-de-los-bronces/",
-    "fecha": "2026-12-20T15:09:12.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-gps0z3",
-    "titulo": "Encuéntame en las Ondas: cultura, literatura, creatividad y noviolencia desde Canarias hacia el mundo",
-    "resumen": "El programa Encuéntame en las Ondas, de Radio Guiniguada, vuelve a conectar Canarias con diferentes territorios y experiencias humanas a través de la literatura, la cultura, la música, la educación y la comunicación comprometida con la…",
-    "seccion": "derechos",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/encuentame-en-las-ondas-cultura-literatura-creatividad-y-noviolencia-desde-canarias-hacia-el-mundo/",
-    "fecha": "2026-12-20T13:58:21.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-19gcdlh",
-    "titulo": "¿Quién habla por quienes no tienen voz en Tanzania?",
-    "resumen": "‘Todos queremos paz; no habrá paz sin derechos igualitarios ni justicia’.",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/20/quien-habla-por-quienes-no-tienen-voz-en-tanzania/",
-    "fecha": "2026-12-20T06:00:16.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1x0zoio",
-    "titulo": "Estados Unidos nunca ha sido aliado de Chile (XIII)",
-    "resumen": "La fuerte presión de Estados Unidos a los países americanos que llevó a su gran mayoría a entrar a la Primera Guerra Mundial, incrementó en Chile la animadversión a dicho país. Reavivó las quejas históricas por sus actuaciones lesivas a…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/estados-unidos-nunca-ha-sido-aliado-de-chile-xiii/",
-    "fecha": "2026-12-19T23:57:46.000Z",
     "estado": "pendiente"
   }
 ]
