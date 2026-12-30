@@ -1,5 +1,25 @@
 [
   {
+    "id": "global-voices-1sr653b",
+    "titulo": "Netflix estrena serie original pakistaní en medio de prohibición encubierta en India",
+    "resumen": "Desde hace más de diez años existe una prohibición no oficial sobre los artistas pakistaníes que trabajan en India",
+    "seccion": "cultura",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/30/netflix-estrena-serie-original-pakistani-en-medio-de-prohibicion-encubierta-en-india/",
+    "fecha": "2026-12-30T06:00:37.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-elntmd",
+    "titulo": "Secuestraron a Mariam en El Borgu, recuperó su libertad, pero sus hijos no",
+    "resumen": "Más de 500 aldeanos fueron secuestrados el 21 de agosto de 2026 en Borgu",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/30/secuestraron-a-mariam-en-el-borgu-recupero-su-libertad-pero-sus-hijos-no/",
+    "fecha": "2026-12-30T03:00:41.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1d41177",
     "titulo": "Ya podemos correr",
     "resumen": "Es cuestión de correr, es cuestión de ir a vivir a otro lado que no sea la torrentera, qué pena si construimos nuestra humilde morada justo donde pasa el huayco, la municipalidad nos dio los permisos y el dirigente «tuvo que sobornar a…",
@@ -1177,26 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/estados-unidos-nunca-ha-sido-aliado-de-chile-xiii/",
     "fecha": "2026-12-19T23:57:46.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1sxhrue",
-    "titulo": "Regalemos una hora de “aburrimiento”",
-    "resumen": "En vísperas de Navidad y en medio de la estrechez económica que viven muchas familias chilenas, hacemos grandes esfuerzos por comprar regalos para complacer a nuestros hijos y nietos. Es una buena ocasión para reflexionar sobre el daño que…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/regalemos-una-hora-de-aburrimiento/",
-    "fecha": "2026-12-19T23:29:18.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-374s2s",
-    "titulo": "Liu Yuning: la iconografía del dolor",
-    "resumen": "Hay actores cuya presencia permanece en la memoria del espectador mucho después de que la pantalla se apaga; otros consiguen que sus personajes adquieran una existencia simbólica relativamente autónoma respecto de la obra que los contiene…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/liu-yuning-la-iconografia-del-dolor/",
-    "fecha": "2026-12-19T19:38:04.000Z",
     "estado": "pendiente"
   }
 ]
