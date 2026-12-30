@@ -1,5 +1,15 @@
 [
   {
+    "id": "global-voices-edshne",
+    "titulo": "El miedo unió a los jóvenes en las redes y las calles en las elecciones de Brasil",
+    "resumen": "Un joven estudiante de periodismo relata cómo fue vivir un vuelco inédito en la votación para presidente.",
+    "seccion": "politica",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/30/el-miedo-unio-a-los-jovenes-en-las-redes-y-las-calles-en-las-elecciones-de-brasil/",
+    "fecha": "2026-12-30T22:00:12.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-6so8v7",
     "titulo": "Sanders, Mamdani, Corbyn, ‘Military Families Speak Out’ y ‘Veterans for Peace’ alzan su voz: «No a las guerras ilegales de EE.UU.»",
     "resumen": "El ataque a Cuba ordenado por Donald Trump ha suscitado una ola de protestas en todo el mundo, a la que se han sumado las voces de destacados políticos y de organizaciones de veteranos y de familias de militares. He aquí un breve repaso de…",
@@ -1187,16 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/12/21/activista-veterano-en-defensa-de-derechos-laborales-analiza-elevada-tasa-de-mortalidad-en-el-sector-construccion-de-hong-kong/",
     "fecha": "2026-12-21T06:00:42.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1q7n7tc",
-    "titulo": "¿Europa se prepara para una guerra contra Rusia? La filtración",
-    "resumen": "LA FILTRACIÓN – Macron-Burnham y las preguntas que Chile no puede evitar",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/europa-se-prepara-para-una-guerra-contra-rusia-la-filtracion/",
-    "fecha": "2026-12-20T20:10:20.000Z",
     "estado": "pendiente"
   }
 ]
