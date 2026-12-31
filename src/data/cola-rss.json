@@ -1,5 +1,25 @@
 [
   {
+    "id": "pressenza-y542z0",
+    "titulo": "Centros de datos en el espacio: la asimetría entre el ritmo de la tecnología y el de la sociedad",
+    "resumen": "Treinta días para presentar observaciones sobre un proyecto cuyo desarrollo podría prolongarse hasta 2040. Se trata de Starmind(https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf), el proyecto de SpaceX para crear centros de datos en…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/centros-de-datos-en-el-espacio-la-asimetria-entre-el-ritmo-de-la-tecnologia-y-el-de-la-sociedad/",
+    "fecha": "2026-12-31T18:17:37.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-1mzarpu",
+    "titulo": "Inquieta calma en la ciudad cubana de Matanzas tras el ataque estadounidense",
+    "resumen": "Tras las consignas revolucionarias, una ciudad enfrenta miedo, silencio e incertidumbre",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2026/12/31/inquieta-calma-en-la-ciudad-cubana-de-matanzas-tras-el-ataque-estadounidense/",
+    "fecha": "2026-12-31T18:00:59.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1izy8ky",
     "titulo": "Reflexiones sobre el documental «NAZA»: La banalidad del mal, como siempre",
     "resumen": "Al presentar a Eichmann como encarnación de la «banalidad del mal», subtítulo de su libro Eichmann en Jerusalén, Hannah Arendt escandalizó a mucha gente. Esa caracterización fue criticada más tarde, al descubrirse unas declaraciones…",
@@ -1177,26 +1197,6 @@
     "medio": "The Conversation España",
     "enlace": "https://theconversation.com/puede-una-merienda-hacer-algo-mas-que-alimentar-el-proyecto-faro-i-295822",
     "fecha": "2026-12-21T21:17:01.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-1abqnsb",
-    "titulo": "Después del caso Pelicot y los del Reino Unido: ¿cómo se juzgarían en España delitos similares?",
-    "resumen": "La Audiencia de Gipuzkoa juzga en estos días a un hombre acusado de anunciar a su pareja en una web de contactos para que otros hombres la agredieran sexualmente mientras dormía o estaba inconsciente. Según la…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/despues-del-caso-pelicot-y-los-del-reino-unido-como-se-juzgarian-en-espana-delitos-similares-299037",
-    "fecha": "2026-12-21T21:16:14.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1agj00p",
-    "titulo": "Mesa de Política y Geopolítica del Foro Humanista Mundial repudia violencia de gobierno de EEUU contra Cuba",
-    "resumen": "La Mesa temática de Política y Geopolítica del Foro Humanista Mundial(https://worldhumanistforum.org/) dio a conocer este domingo (20) una declaración en la que rechaza las medidas violentas del Gobierno de Estados Unidos contra el pueblo…",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/humanisticke-forum-odmita-hrozbu-vojenskeho-zasahu-proti-kube/",
-    "fecha": "2026-12-21T19:00:40.000Z",
     "estado": "pendiente"
   }
 ]
