@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /api/
+Disallow: /admin/
+Disallow: /redaccion/
+
+Sitemap: https://kitus.cl/sitemap-index.xml

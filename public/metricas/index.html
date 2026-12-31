@@ -1,53 +1,53 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex, nofollow" />
-    <title>Métricas | Kitus</title>
-    <style>
-      :root { color-scheme: light; --tinta: #172331; --azul: #1e5d89; --papel: #f6f2ea; --linea: #d9d2c7; }
-      * { box-sizing: border-box; }
-      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--papel); color: var(--tinta); font-family: Georgia, 'Times New Roman', serif; }
-      main { width: min(92vw, 620px); padding: 2.8rem 2.5rem; background: #fffdf9; border: 1px solid var(--linea); box-shadow: 0 18px 45px rgba(23,35,49,.1); }
-      .marca { margin: 0 0 2.7rem; color: var(--azul); font: 700 1.15rem/1 Arial, sans-serif; letter-spacing: .18em; text-transform: uppercase; }
-      h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.3rem); line-height: 1; }
-      .bajada { margin: .85rem 0 2.2rem; color: #56616b; font: 1rem/1.5 Arial, sans-serif; }
-      .tarjeta { padding: 1.7rem; border-top: 4px solid var(--azul); background: #eef4f7; }
-      .etiqueta { display: block; color: #40505d; font: 700 .73rem/1 Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
-      #total { display: block; margin-top: .45rem; font: 700 clamp(3.6rem, 15vw, 6.6rem)/.9 Arial, sans-serif; letter-spacing: -.07em; }
-      .nota { margin: 1.7rem 0 0; color: #68727a; font: .85rem/1.45 Arial, sans-serif; }
-      .error { color: #9a2c2c; }
-    </style>
-  </head>
-  <body>
-    <main>
-      <p class="marca">Kitus · Métricas</p>
-      <h1>Lecturas del periódico</h1>
-      <p class="bajada">Contador general de entradas al sitio.</p>
-      <section class="tarjeta" aria-live="polite">
-        <span class="etiqueta">Visitas registradas</span>
-        <strong id="total">—</strong>
-      </section>
-      <p class="nota" id="estado">Actualizando…</p>
-    </main>
-    <script>
-      const acceso = new URLSearchParams(location.search).get('acceso');
-      const total = document.querySelector('#total');
-      const estado = document.querySelector('#estado');
-      if (!acceso) {
-        estado.textContent = 'Este panel requiere un enlace de acceso.';
-        estado.classList.add('error');
-      } else {
-        fetch(`/api/visitas.php?acceso=${encodeURIComponent(acceso)}`, { cache: 'no-store', credentials: 'same-origin' })
-          .then(r => r.json())
-          .then(data => {
-            if (typeof data.total !== 'number') throw new Error('sin acceso');
-            total.textContent = new Intl.NumberFormat('es-CL').format(data.total);
-            estado.textContent = `Actualizado el ${new Intl.DateTimeFormat('es-CL', { dateStyle: 'long', timeStyle: 'short' }).format(new Date())}.`;
-          })
-          .catch(() => { estado.textContent = 'No fue posible cargar las métricas.'; estado.classList.add('error'); });
-      }
-    </script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Lecturas | Kitus</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#161616;font:16px/1.5 "Libre Franklin",Arial,sans-serif}
+main{width:min(1040px,92vw);margin:auto;padding:1.6rem 0 4rem}
+a{color:#b3161b}h1,h2{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(2rem,5vw,3.1rem);margin-top:1.4rem}h2{font-size:1.45rem;border-top:3px solid #161616;padding-top:.7rem}
+#frase{font-size:1.15rem;max-width:44rem;margin:.8rem 0 1.4rem}
+#aviso{background:#fff3c4;padding:.6rem .9rem;font-weight:600}
+label{font-weight:600}select{font:inherit;padding:.35rem .5rem;border:1px solid #161616;background:#fff}
+#grafico{position:relative;margin:1.2rem 0 2.4rem}svg{display:block;width:100%;height:auto;overflow:visible}
+.b{fill:#b3161b}.z{fill:transparent}.z:hover+.b,.z:focus+.b{fill:#161616}.z:focus{outline:none}text{font:13px "Libre Franklin",Arial;fill:#555}
+#globo{position:absolute;pointer-events:none;background:#161616;color:#fff;padding:.4rem .6rem;font-size:.88rem;white-space:nowrap;transform:translate(-50%,-115%)}
+.dos{display:grid;grid-template-columns:3fr 2fr;gap:2.6rem}
+table{width:100%;border-collapse:collapse;margin-top:.5rem}td{padding:.55rem 0;border-bottom:1px solid #ddd;vertical-align:top}td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;padding-left:1rem}
+td a{color:inherit;text-decoration:none}td a:hover{text-decoration:underline}
+#pie{color:#555;font-size:.92rem;margin-top:2.2rem;max-width:46rem}
+@media(max-width:720px){.dos{grid-template-columns:1fr;gap:2rem}}
+</style>
+</head>
+<body><main>
+<a href="/redaccion/gestion/">Volver a jefatura</a>
+<h1>Qué se lee en Kitus</h1>
+<p id="aviso" hidden>Datos de ejemplo: estas cifras son inventadas y solo muestran cómo se verá la página.</p>
+<p id="frase" aria-live="polite">Cargando…</p>
+<label for="periodo">Período</label>
+<select id="periodo"><option value="7">Últimos 7 días</option><option value="30" selected>Últimos 30 días</option><option value="90">Últimos 90 días</option></select>
+<div id="grafico"></div>
+<div class="dos"><section><h2>Lo más leído</h2><table id="paginas"></table></section><section><h2>De dónde llegan</h2><table id="origen"></table></section></div>
+<p id="pie"></p>
+</main>
+<script>
+const $=i=>document.getElementById(i),nf=new Intl.NumberFormat('es-CL'),fd=f=>new Intl.DateTimeFormat('es-CL',{day:'numeric',month:'short'}).format(new Date(f+'T12:00:00'));
+const pl=(n,a,b)=>nf.format(n)+' '+(n===1?a:b);
+function tabla(id,filas,enlace){const t=$(id);t.replaceChildren();if(!filas.length){t.insertRow().insertCell().textContent='Todavía no hay datos.';return}
+ for(const x of filas){const r=t.insertRow(),c=r.insertCell();if(enlace){const a=document.createElement('a');a.href=x.nombre;a.textContent=x.nombre==='/'?'Portada':x.titulo;c.append(a)}else c.textContent=x.nombre;r.insertCell().textContent=nf.format(x.n)}}
+function dibujar(d){const L=d.dias,W=$("grafico").clientWidth,H=240,n=L.length,p=W/n,max=Math.max(1,...L.map(x=>x.lecturas));let s=`<svg viewBox="0 0 ${W} ${H+28}" role="img" aria-label="Lecturas por día">`;
+ L.forEach((x,i)=>{const h=x.lecturas/max*(H-20);s+=`<rect class="z" tabindex="0" data-i="${i}" x="${i*p}" y="0" width="${p}" height="${H}"/><rect class="b" pointer-events="none" x="${i*p+1}" y="${H-h}" width="${Math.max(1,p-2)}" height="${h}"/>`});
+ const m=L.findIndex(x=>x.lecturas===max);if(L[m])s+=`<text x="${Math.min(W-20,Math.max(20,m*p+p/2))}" y="12" text-anchor="middle">${nf.format(max)}</text>`;
+ s+=`<line x1="0" x2="${W}" y1="${H}" y2="${H}" stroke="#161616"/><text x="0" y="${H+20}">${fd(L[0].fecha)}</text><text x="${W}" y="${H+20}" text-anchor="end">Hoy</text></svg><div id="globo" hidden></div>`;$('grafico').innerHTML=s;
+ const g=$('globo');document.querySelectorAll('.z').forEach(z=>{const v=()=>{const i=+z.dataset.i,x=L[i];g.textContent=`${fd(x.fecha)}: ${pl(x.lecturas,'lectura','lecturas')}, ${pl(x.visitas,'visita','visitas')}`;g.hidden=false;const w=$('grafico').clientWidth,a=g.offsetWidth/2;g.style.left=Math.min(w-a,Math.max(a,(i+.5)/n*w))+'px';g.style.top=(H-x.lecturas/max*(H-20))/(H+28)*$('grafico').clientHeight+'px'};z.onmouseenter=z.onfocus=v;z.onmouseleave=z.onblur=()=>g.hidden=true})}
+async function cargar(){try{let d;const p=$('periodo').value;if(window.EJEMPLO){d=EJEMPLO(+p);$('aviso').hidden=false}else{const r=await fetch('/api/visitas.php?action=summary&period='+p,{cache:'no-store'});d=await r.json();if(!d.ok)throw Error(d.error)}
+ const s=k=>d.dias.reduce((a,x)=>a+x[k],0),h=d.dias.at(-1);
+ $('frase').textContent=s('lecturas')?`${pl(s('lecturas'),'lectura','lecturas')} en ${pl(s('visitas'),'visita','visitas')} durante los últimos ${p} días. Hoy van ${nf.format(h.lecturas)}.`:'Todavía no hay lecturas registradas.';
+ ult=d;dibujar(d);tabla('paginas',d.paginas,true);tabla('origen',d.origen);
+ $('pie').textContent='Una lectura es una página que estuvo a la vista al menos cinco segundos. Una visita es un navegador en 24 horas. Se descartan los robots conocidos y al equipo con sesión abierta. No se guardan direcciones IP.'+(d.desde?' Se mide desde el '+fd(d.desde)+'.':'')}
+ catch(e){$('frase').textContent=e.message==='Solo la jefatura puede ver las métricas.'?'Para ver las lecturas, entra primero con la cuenta de jefatura.':'No se pudieron cargar las lecturas.'}}
+let ult;onresize=()=>ult&&dibujar(ult);$('periodo').onchange=cargar;cargar();
+</script></body></html>

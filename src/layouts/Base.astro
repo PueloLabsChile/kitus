@@ -41,5 +41,18 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <Masthead activa={activa} />
   <slot />
   <Pie />
-<script>fetch("/api/visitas.php", { credentials: "same-origin" }).catch(() => {});</script></body>
+<script is:inline>
+  // Cuenta una lectura cuando la página lleva 5 segundos a la vista.
+  (() => {
+    if (navigator.webdriver) return;
+    let s = 0;
+    const t = setInterval(() => {
+      if (document.visibilityState !== "visible" || ++s < 5) return;
+      clearInterval(t);
+      let desde = "";
+      try { desde = new URL(document.referrer).hostname; } catch {}
+      fetch("/api/visitas.php", { method: "POST", credentials: "same-origin", keepalive: true, body: new URLSearchParams({ ruta: location.pathname, desde }) }).catch(() => {});
+    }, 1000);
+  })();
+</script></body>
 </html>
