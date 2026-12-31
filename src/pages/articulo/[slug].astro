@@ -16,7 +16,7 @@ export const getStaticPaths = (async () => {
 const { articulo } = Astro.props;
 const { titulo, bajada, seccion, fecha, etiquetas, portada, creditoPortada } = articulo.data;
 const { origen, firma, fuente, fuenteUrl, original, licencia, licenciaUrl } = articulo.data;
-const { formato, escuchar } = articulo.data;
+const { formato, escuchar, imagenSocial, idioma, versiones } = articulo.data;
 const esSindicada = origen === "sindicada";
 
 function etiquetaEscucha(url: string) {
@@ -46,7 +46,7 @@ const detalleKicker = formato || etiquetas[0];
 const kicker = detalleKicker ? `${nombreSeccion(seccion)} · ${detalleKicker}` : nombreSeccion(seccion);
 const autoria = esSindicada ? firma || fuente || "Medios aliados" : autor.data.nombre;
 ---
-<Base titulo={titulo} descripcion={bajada} activa={seccion}>
+<Base titulo={titulo} descripcion={bajada} activa={seccion} imagen={imagenSocial ?? portada} articulo={esSindicada ? undefined : { fecha, autor: autoria }} idioma={idioma} versiones={versiones}>
   <main class="contenedor">
     <article class="articulo">
       <p class="kicker">{kicker}</p>

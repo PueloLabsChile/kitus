@@ -8,14 +8,25 @@ interface Props {
   titulo: string;
   descripcion?: string;
   activa?: string;
+  imagen?: string;
+  articulo?: { fecha: Date; autor: string };
+  idioma?: string;
+  versiones?: Record<string, string>;
 }
-const { titulo, descripcion = SITIO.descripcion, activa } = Astro.props;
+const { titulo, descripcion = SITIO.descripcion, activa, imagen, articulo, idioma = "es", versiones = {} } = Astro.props;
 const tituloCompleto =
   titulo === SITIO.nombre ? titulo : `${titulo} — ${SITIO.nombre}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const imagenAbs = imagen ? new URL(imagen, Astro.site).href : undefined;
+const datos = articulo && JSON.stringify({
+  "@context": "https://schema.org", "@type": "NewsArticle", headline: titulo, description: descripcion,
+  image: imagenAbs ? [imagenAbs] : undefined, datePublished: articulo.fecha.toISOString(), inLanguage: idioma,
+  mainEntityOfPage: canonical.href, author: { "@type": "Person", name: articulo.autor },
+  publisher: { "@type": "Organization", name: SITIO.nombre, url: Astro.site?.href },
+}).replace(/</g, "\\u003c");
 ---
 <!doctype html>
-<html lang="es">
+<html lang={idioma}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -27,9 +38,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <link rel="icon" href="/favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title={SITIO.nombre} href="/rss.xml" />
   <meta property="og:site_name" content={SITIO.nombre} />
-  <meta property="og:title" content={tituloCompleto} />
+  <meta property="og:title" content={articulo ? titulo : tituloCompleto} />
   <meta property="og:description" content={descripcion} />
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content={articulo ? "article" : "website"} />
+  <meta property="og:url" content={canonical} />
+  {imagenAbs && <meta property="og:image" content={imagenAbs} />}
+  <meta name="twitter:card" content={imagenAbs ? "summary_large_image" : "summary"} />
+  {Object.entries(versiones).map(([l, u]) => <link rel="alternate" hreflang={l} href={new URL(u, Astro.site)} />)}
+  {datos && <script is:inline type="application/ld+json" set:html={datos} />}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link

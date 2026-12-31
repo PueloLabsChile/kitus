@@ -16,6 +16,11 @@ const articulos = defineCollection({
     // Ruta pública de la imagen, p. ej. "/uploads/foto.jpg" (subida desde el panel).
     portada: z.string().optional(),
     creditoPortada: z.string().optional(),
+    // Imagen para la vista previa al compartir (si falta, se usa la portada).
+    imagenSocial: z.string().optional(),
+    idioma: z.string().default("es"),
+    // Direcciones de la misma nota en cada idioma, incluida ella misma: { es: "/articulo/x/", en: "/articulo/y/" }
+    versiones: z.record(z.string(), z.string()).default({}),
     // Nota de tapa: aparece grande mientras no venza su prioridad editorial.
     destacada: z.boolean().default(false),
     destacadaHasta: z.coerce.date().optional(),

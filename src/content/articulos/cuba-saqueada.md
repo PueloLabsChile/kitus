@@ -7,6 +7,7 @@ fecha: 2026-12-30T15:00:00Z
 opinion: true
 portada: "/uploads/cuba/portada.jpg"
 creditoPortada: "Ilustración: Kitus"
+imagenSocial: "/uploads/cuba/vista-previa.jpg"
 fechaIncorporacion: 2026-12-30
 etiquetas: [Cuba, Imperialismo, Socialismo, GAESA, Soberanía, Antártica]
 ---
