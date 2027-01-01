@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-haiplb",
+    "titulo": "Declaración del Programa Martiano a propósito del Aniversario 68 del triunfo de la Revolución",
+    "resumen": "Organizaciones, instituciones, organismos, redes y plataformas miembros del Programa Nacional de Estudio y Promoción del Ideario Martiano saludamos el aniversario 68 del triunfo de la Revolución Cubana en un contexto nacional, continental…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2027/01/declaracion-del-programa-martiano-a-proposito-del-aniversario-68-del-triunfo-de-la-revolucion/",
+    "fecha": "2027-01-01T19:03:18.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-vxubld",
+    "titulo": "El momento final de un ciclo de 10.000 años de un proceso civilizatorio y el comienzo de uno nuevo",
+    "resumen": "En los últimos 10.000 años de la prehistoria humana las civilizaciones se han levantado, desarrollado, declinado y desaparecido, para hacer lugar para otras nuevas, que se han levantado, desarrollado, declinado y desaparecido.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2027/01/el-momento-final-de-un-ciclo-de-10-000-anos-de-un-proceso-civilizatorio-y-el-comienzo-de-uno-nuevo/",
+    "fecha": "2027-01-01T18:29:20.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-18y8dgh",
+    "titulo": "Clodovaldo Hernández: «No pronunciarse es pronunciarse: el silencio venezolano ante la agresión imperial a Cuba»",
+    "resumen": "El periodista venezolano reflexiona sobre la ausencia de una condena oficial de la República Bolivariana de Venezuela frente a la agresión de Estados Unidos contra Cuba. Advierte que el silencio diplomático también constituye una posición…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2027/01/clodovaldo-hernandez-no-pronunciarse-es-pronunciarse-el-silencio-venezolano-ante-la-agresion-imperial-a-cuba/",
+    "fecha": "2027-01-01T18:05:01.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "global-voices-14evcyy",
     "titulo": "«La memoria se divide para crear el mundo de los antepasados»: Un vistazo a las celebraciones Guede en Haití",
     "resumen": "En Haití, el sincretismo sigue muy vivo en las prácticas religiosas",
@@ -1167,36 +1197,6 @@
     "medio": "Global Voices",
     "enlace": "https://es.globalvoices.org/2026/12/22/ecuador-fue-pionero-en-latinoamerica-en-etiquetado-de-alimentos-ahora-ya-dar-el-siguiente-paso/",
     "fecha": "2026-12-22T01:00:50.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-puyfio",
-    "titulo": "Entrevista a Silverio: almuerzo solidario en honor a Teresita Fernández",
-    "resumen": "El domingo 20 de diciembre de 2026 fue un gran día de celebración en El Mejunje, en homenaje a Teresita Fernández.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/entrevista-a-silverio-almuerzo-solidario-en-honor-a-teresita-fernandez/",
-    "fecha": "2026-12-21T23:38:17.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1smnjq6",
-    "titulo": "“Raoni, presente”: Brasil se despide de líder que proyectó la lucha indígena al mundo",
-    "resumen": "El líder indígena más destacado de Brasil murió a los 94 años por cáncer",
-    "seccion": "derechos",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/21/raoni-presente-brasil-se-despide-de-lider-que-proyecto-la-lucha-indigena-al-mundo/",
-    "fecha": "2026-12-21T23:00:58.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-krh0bv",
-    "titulo": "Brasil anuncia la creación de Instituto Nacional de Inteligencia Artificial",
-    "resumen": "El Gobierno de Brasil anunció este lunes la creación del Instituto Nacional de Inteligencia Artificial (INIA), destinado a desarrollar infraestructura tecnológica propia, fortalecer la investigación científica y reducir la dependencia de…",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/brasil-anuncia-la-creacion-de-instituto-nacional-de-inteligencia-artificial/",
-    "fecha": "2026-12-21T22:23:20.000Z",
     "estado": "pendiente"
   }
 ]
