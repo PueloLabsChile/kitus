@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-10f7ci6",
+    "titulo": "Lo bueno, lo malo y lo feo",
+    "resumen": "La semana pasada falleció, a los 96 años, Clint Eastwood, extraordinario actor y director de cine que alcanzó fama mundial protagonizando los westerns de Sergio Leone, entre ellos el emblemático “El bueno, el malo y el feo”, de 1966. Sirva…",
+    "seccion": "cultura",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2027/01/lo-bueno-lo-malo-y-lo-feo/",
+    "fecha": "2027-01-01T00:04:56.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1mhv00u",
+    "titulo": "Ecuador 2026: un balance necesario",
+    "resumen": "Ecuador despide agobiado el 2026 por el temor ante la violencia y el futuro incierto por la pobreza, en medio de un régimen de extrema derecha, militarizado y neo liberal, en un contexto marcado por la profundización de la crisis, la…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/ecuador-2026-un-balance-necesario/",
+    "fecha": "2026-12-31T22:54:16.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-be75rj",
+    "titulo": "Cuba no está sola, dicen todos los países decentes en Naciones Unidas",
+    "resumen": "Claro que no está sola porque es un ejemplo mundial de dignidad, de coraje, de fraternidad humana.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2026/12/cuba-no-esta-sola-dicen-todos-los-paises-decentes-en-naciones-unidas/",
+    "fecha": "2026-12-31T21:50:30.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-y542z0",
     "titulo": "Centros de datos en el espacio: la asimetría entre el ritmo de la tecnología y el de la sociedad",
     "resumen": "Treinta días para presentar observaciones sobre un proyecto cuyo desarrollo podría prolongarse hasta 2040. Se trata de Starmind(https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf), el proyecto de SpaceX para crear centros de datos en…",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/los-democratas-del-senado-de-ee-uu-bloquean-la-ley-anual-de-defensa-que-incluye-un-gasto-militar-de-115-billones-de-dolares/",
     "fecha": "2026-12-21T22:06:18.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1e8vwi5",
-    "titulo": "No a la violencia, al bloqueo y a cualquier intervención militar contra Cuba",
-    "resumen": "1. La violencia física y económica como herramienta de dominación",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/no-a-la-violencia-al-bloqueo-y-a-cualquier-intervencion-militar-contra-cuba/",
-    "fecha": "2026-12-21T21:41:14.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-utqs9f",
-    "titulo": "Delincuencia en la red: ¿quién se ha llevado mis datos?",
-    "resumen": "En apenas tres semanas, varias entidades españolas han reconocido públicamente que alguien accedió a los datos que les han confiado los ciudadanos. Los grupos médicos privados Sanitas, HM Hospitales y…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/delincuencia-en-la-red-quien-se-ha-llevado-mis-datos-299512",
-    "fecha": "2026-12-21T21:18:42.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "the-conversation-espana-13lyqrm",
-    "titulo": "¿Puede una merienda hacer algo más que alimentar? El proyecto FARO-i",
-    "resumen": "Cuando pensamos en obesidad infantil solemos fijarnos en el aspecto físico o en lo que marca la báscula. Sin embargo, el verdadero problema no siempre es visible, ya que en el interior del organismo pueden estar activándose procesos…",
-    "seccion": "internacional",
-    "medio": "The Conversation España",
-    "enlace": "https://theconversation.com/puede-una-merienda-hacer-algo-mas-que-alimentar-el-proyecto-faro-i-295822",
-    "fecha": "2026-12-21T21:17:01.000Z",
     "estado": "pendiente"
   }
 ]
