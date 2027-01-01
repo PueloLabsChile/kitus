@@ -1,5 +1,15 @@
 [
   {
+    "id": "global-voices-14evcyy",
+    "titulo": "«La memoria se divide para crear el mundo de los antepasados»: Un vistazo a las celebraciones Guede en Haití",
+    "resumen": "En Haití, el sincretismo sigue muy vivo en las prácticas religiosas",
+    "seccion": "internacional",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2027/01/01/la-memoria-se-divide-para-crear-el-mundo-de-los-antepasados-un-vistazo-a-las-celebraciones-guede-en-haiti/",
+    "fecha": "2027-01-01T06:00:43.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-10f7ci6",
     "titulo": "Lo bueno, lo malo y lo feo",
     "resumen": "La semana pasada falleció, a los 96 años, Clint Eastwood, extraordinario actor y director de cine que alcanzó fama mundial protagonizando los westerns de Sergio Leone, entre ellos el emblemático “El bueno, el malo y el feo”, de 1966. Sirva…",
@@ -1187,16 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/brasil-anuncia-la-creacion-de-instituto-nacional-de-inteligencia-artificial/",
     "fecha": "2026-12-21T22:23:20.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-12y5cs6",
-    "titulo": "Los demócratas del Senado de EE.UU. bloquean la ley anual de defensa que incluye un gasto militar de 1,15 billones de dólares",
-    "resumen": "Los demócratas del Senado de Estados Unidos han bloqueado el avance de la Ley de Autorización de Defensa Nacional, negándose a someter a votación este proyecto de ley de defensa que propone un gasto militar de 1,15 billones de dólares, a…",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/los-democratas-del-senado-de-ee-uu-bloquean-la-ley-anual-de-defensa-que-incluye-un-gasto-militar-de-115-billones-de-dolares/",
-    "fecha": "2026-12-21T22:06:18.000Z",
     "estado": "pendiente"
   }
 ]
