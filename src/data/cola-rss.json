@@ -1,5 +1,25 @@
 [
   {
+    "id": "pressenza-1r6lp",
+    "titulo": "¿Multipolaridad o una variante más del negocio de la guerra?",
+    "resumen": "Si el mundo bipolar mantuvo en tensión la historia, ¿será la multipolaridad la solución? Se discute quiénes serán los nuevos polos de poder, pero se evita discutir lo esencial: quién gana dinero produciendo armas y quién paga el costo de…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2027/01/multipolaridad-o-una-variante-mas-del-negocio-de-la-guerra/",
+    "fecha": "2027-01-02T01:06:29.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-1uiy4bk",
+    "titulo": "Operación fallida del Mossad en Irán: qué se sabe de la célula que buscaba armar nuevas protestas",
+    "resumen": "La Inteligencia de la Guardia Revolucionaria iraní detuvo a los 18 integrantes de la célula antes de que lograran repartir el armamento.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2027/01/operacion-fallida-del-mossad-en-iran-que-se-sabe-de-la-celula-que-buscaba-armar-nuevas-protestas/",
+    "fecha": "2027-01-02T00:51:27.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-haiplb",
     "titulo": "Declaración del Programa Martiano a propósito del Aniversario 68 del triunfo de la Revolución",
     "resumen": "Organizaciones, instituciones, organismos, redes y plataformas miembros del Programa Nacional de Estudio y Promoción del Ideario Martiano saludamos el aniversario 68 del triunfo de la Revolución Cubana en un contexto nacional, continental…",
@@ -1177,26 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/peru-reescribiendo-la-historia/",
     "fecha": "2026-12-22T03:10:27.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1dt5qd9",
-    "titulo": "Fuera de la Portada celebra la Navidad compartiendo cultura, creatividad y participación comunitaria",
-    "resumen": "El Centro Cívico Suárez Naranjo acogió el 17 de diciembre una fiesta abierta a la participación, con música, teatro, exposiciones, audiovisuales y actividades colectivas. Radio Guiniguada y ArenalEs Tu Radio con el Taller Radio Carola se…",
-    "seccion": "cultura",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/fuera-de-la-portada-celebra-la-navidad-compartiendo-cultura-creatividad-y-participacion-comunitaria/",
-    "fecha": "2026-12-22T01:50:06.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-hfoaod",
-    "titulo": "Ecuador fue pionero en Latinoamérica en etiquetado de alimentos; ahora ya dar el siguiente paso",
-    "resumen": "Un experto de la OPS explica cómo la presión de la industria y las políticas gubernamentales influyen en los sistemas alimentarios de Latinoamérica",
-    "seccion": "internacional",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/22/ecuador-fue-pionero-en-latinoamerica-en-etiquetado-de-alimentos-ahora-ya-dar-el-siguiente-paso/",
-    "fecha": "2026-12-22T01:00:50.000Z",
     "estado": "pendiente"
   }
 ]
