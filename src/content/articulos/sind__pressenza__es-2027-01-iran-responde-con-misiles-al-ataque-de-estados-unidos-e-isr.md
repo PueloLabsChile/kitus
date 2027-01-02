@@ -13,6 +13,8 @@ fuenteUrl: "https://www.pressenza.com/es/"
 original: "https://www.pressenza.com/es/2027/01/iran-responde-con-misiles-al-ataque-de-estados-unidos-e-israel/"
 licencia: "CC BY 4.0"
 licenciaUrl: "https://creativecommons.org/licenses/by/4.0/deed.es"
+portada: "/uploads/sind-pressenza-18ncx3x.webp"
+creditoPortada: "Foto: Pressenza"
 ---
 > La ofensiva conjunta comenzó en la madrugada del 2 de enero. Los primeros informes ya cuentan niños muertos. Por Claudia Aranda
 
