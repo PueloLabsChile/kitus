@@ -1,5 +1,35 @@
 [
   {
+    "id": "pressenza-b5tg3n",
+    "titulo": "Andrey X, periodista y militante pacifista ruso-judío, detenido y posteriormente liberado en Tirana",
+    "resumen": "Horas de angustia para Andrey X, periodista independiente con ciudadanía de la Federación Rusa e israelí y dos veces objetor de conciencia en ambos países, y conocido en Italia por haber ofrecido una serie de conferencias. Había sido…",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2027/01/andrey-x-periodista-y-militante-pacifista-ruso-judio-detenido-y-posteriormente-liberado-en-tirana/",
+    "fecha": "2027-01-02T09:07:27.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "pressenza-18ncx3x",
+    "titulo": "Irán responde con misiles al ataque de Estados Unidos e Israel",
+    "resumen": "Estados Unidos e Israel atacaron primero. Sea cual sea la razón que invoquen, los informes preliminares ya cuentan niños muertos en Irán.",
+    "seccion": "internacional",
+    "medio": "Pressenza",
+    "enlace": "https://www.pressenza.com/es/2027/01/iran-responde-con-misiles-al-ataque-de-estados-unidos-e-israel/",
+    "fecha": "2027-01-02T06:08:04.000Z",
+    "estado": "pendiente"
+  },
+  {
+    "id": "global-voices-l1ilpd",
+    "titulo": "Pescadoras de Bangladesh están sin protección del Estado",
+    "resumen": "Pese a que las mujeres contribuyen con el sector pesquero, su registro oficial sigue siendo limitado, lo que las priva de beneficios y apoyo estatal",
+    "seccion": "derechos",
+    "medio": "Global Voices",
+    "enlace": "https://es.globalvoices.org/2027/01/02/pescadoras-de-bangladesh-estan-sin-proteccion-del-estado/",
+    "fecha": "2027-01-02T06:00:43.000Z",
+    "estado": "pendiente"
+  },
+  {
     "id": "pressenza-1r6lp",
     "titulo": "¿Multipolaridad o una variante más del negocio de la guerra?",
     "resumen": "Si el mundo bipolar mantuvo en tensión la historia, ¿será la multipolaridad la solución? Se discute quiénes serán los nuevos polos de poder, pero se evita discutir lo esencial: quién gana dinero produciendo armas y quién paga el costo de…",
@@ -1167,36 +1197,6 @@
     "medio": "Pressenza",
     "enlace": "https://www.pressenza.com/es/2026/12/etiopia-211-escuelas-y-centros-de-salud-recibiran-energia-solar-para-mejorar-los-servicios-publicos-en-comunidades-rurales/",
     "fecha": "2026-12-22T12:42:41.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-1vkg0hj",
-    "titulo": "La xenofobia ya no da tregua a los ucranianos: quienes eludan el reclutamiento podrían acabar enviados al frente",
-    "resumen": "De los insultos por la calle en Polonia, Alemania y Chequia a las directrices de la UE del 10 de diciembre que excluyen a quien no está en regla con la leva. Y la Italia pacifista dice no.",
-    "seccion": "internacional",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/la-xenofobia-ya-no-da-tregua-a-los-ucranianos-quienes-eludan-el-reclutamiento-podrian-acabar-enviados-al-frente/",
-    "fecha": "2026-12-22T09:22:19.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "global-voices-1wpyz1f",
-    "titulo": "Comunidades pesqueras de Uganda esperan que se asuman responsabilidades por proyecto de conservación que provocó violencia y muertes",
-    "resumen": "El proyecto, financiado por el Banco Africano de Desarrollo, llevó a pérdidas de medios de subsistencia, violencia de género e incluso asesinatos",
-    "seccion": "derechos",
-    "medio": "Global Voices",
-    "enlace": "https://es.globalvoices.org/2026/12/22/comunidades-pesqueras-de-uganda-esperan-que-se-asuman-responsabilidades-por-proyecto-de-conservacion-que-provoco-violencia-y-muertes/",
-    "fecha": "2026-12-22T06:00:08.000Z",
-    "estado": "pendiente"
-  },
-  {
-    "id": "pressenza-43eoi4",
-    "titulo": "Perú: ¿Reescribiendo la historia?",
-    "resumen": "El gobierno de Keiko Fujimori anunció reformas en el sistema educativo, que a partir del 2027 enseñará a los alumnos la historia de la subversión y el terrorismo. Mediante el curso de Educación Cívica se instruirá sobre el periodo de…",
-    "seccion": "politica",
-    "medio": "Pressenza",
-    "enlace": "https://www.pressenza.com/es/2026/12/peru-reescribiendo-la-historia/",
-    "fecha": "2026-12-22T03:10:27.000Z",
     "estado": "pendiente"
   }
 ]
